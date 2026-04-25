@@ -9,17 +9,22 @@ const Index = () => {
   return (
     <div className="min-h-screen font-sans selection:bg-blue-500 selection:text-white bg-blue-950">
       {/* Hero Section */}
-      <section className="relative min-h-[100vh] lg:min-h-[120vh] overflow-hidden flex flex-col">
+      <section className="relative min-h-[100vh] lg:min-h-[110vh] overflow-hidden flex flex-col">
         {/* Background Image & Overlay */}
-        <div className="absolute inset-0 z-0">
+        <motion.div 
+          initial={{ scale: 1.1 }}
+          animate={{ scale: 1 }}
+          transition={{ duration: 10, ease: "easeOut" }}
+          className="absolute inset-0 z-0"
+        >
           <img
             src="https://images.unsplash.com/photo-1506929113674-bf464010178c?auto=format&fit=crop&q=80&w=2000"
-            alt="Tropical Island"
+            alt="Tropical Island Aerial"
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-blue-950/80 via-blue-950/60 to-blue-950" />
-          <div className="absolute inset-0 bg-gradient-to-r from-blue-950/90 via-blue-950/40 to-transparent" />
-        </div>
+          <div className="absolute inset-0 bg-gradient-to-b from-blue-950/90 via-blue-950/60 to-transparent mix-blend-multiply" />
+          <div className="absolute inset-0 bg-blue-900/40 backdrop-blur-[2px]" />
+        </motion.div>
 
         {/* Navbar */}
         <nav className="relative z-50 flex items-center justify-between px-6 py-8 max-w-7xl mx-auto w-full">
