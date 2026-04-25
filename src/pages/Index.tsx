@@ -72,7 +72,7 @@ const Index = () => {
               {["Home", "About Us", "Destinations", "Pages", "Blog", "Contact"].map((item) => (
                 <a key={item} href="#" className="text-white text-lg font-semibold">{item}</a>
               ))}
-              <Button className="bg-blue-600 w-full rounded-full py-7 text-lg">Book Now</Button>
+              <Button className="bg-gradient-to-r from-blue-600 to-blue-400 w-full rounded-full py-7 text-lg shadow-[0_0_15px_rgba(59,130,246,0.3)]">Book Now</Button>
             </div>
           </motion.div>
         )}
