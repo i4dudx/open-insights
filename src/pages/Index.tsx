@@ -47,7 +47,7 @@ const Index = () => {
                 {item}
               </a>
             ))}
-            <Button className="bg-blue-600 hover:bg-blue-700 text-white rounded-full px-10 py-6 text-base font-bold transition-all hover:scale-105 active:scale-95 shadow-xl shadow-blue-600/20">
+            <Button className="bg-gradient-to-r from-blue-600 to-blue-400 hover:from-blue-500 hover:to-blue-300 text-white rounded-full px-10 py-6 text-base font-bold transition-all hover:scale-105 active:scale-95 shadow-[0_0_20px_rgba(59,130,246,0.4)] border-none">
               Book Now
             </Button>
           </div>
