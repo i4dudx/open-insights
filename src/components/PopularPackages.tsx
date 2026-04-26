@@ -44,7 +44,7 @@ export const PopularPackages = () => {
             viewport={{ once: true }}
             className="text-white text-5xl md:text-6xl font-serif mb-6"
           >
-            Oferecendo os Melhores Pacotes
+            Oferecendo os Melhores Destinos
           </motion.h2>
           <motion.p 
             initial={{ opacity: 0, y: 20 }}
