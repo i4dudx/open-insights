@@ -148,13 +148,13 @@ const Index = () => {
             {/* CTA Buttons */}
             <div className="flex flex-wrap gap-4">
               <Button className="bg-blue-500 hover:bg-blue-600 text-white rounded-md px-10 py-7 text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 active:scale-95 border-none">
-                Learn More
+                Saiba Mais
               </Button>
               <Button
                 variant="outline"
                 className="border-2 border-white/40 text-white bg-transparent hover:bg-white/10 rounded-md px-10 py-7 text-sm font-bold tracking-wider uppercase transition-all"
               >
-                Book Your Trip
+                Reserve Sua Viagem
               </Button>
             </div>
           </motion.div>
