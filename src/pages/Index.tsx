@@ -87,6 +87,8 @@ const Index = () => {
 
       {/* Choose Your Trip Section */}
       <TripSearch />
+      
+      <Footer />
     </div>
   );
 };
