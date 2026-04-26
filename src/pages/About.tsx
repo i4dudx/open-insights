@@ -63,7 +63,7 @@ const About = () => {
             <div className="w-10 h-10 rounded-full bg-[#2E5BFF] flex items-center justify-center">
               <Globe2 size={22} className="text-white" strokeWidth={2.5} />
             </div>
-            <span className="text-3xl font-bold tracking-tight">Travein</span>
+            <span className="text-3xl font-bold tracking-tight">Paradise Turismo</span>
           </motion.div>
 
           {/* Desktop Menu */}
@@ -154,7 +154,7 @@ const About = () => {
               Sua Jornada Começa Conosco !!
             </h2>
             <p className="text-gray-400 text-lg leading-relaxed">
-              Dedicamo-nos a transformar cada viagem numa experiência única e luxuosa. Com anos de experiência no setor de turismo de alto padrão, a Travein orgulha-se de oferecer destinos exclusivos que superam as expectativas. Nossa missão é conectar pessoas a momentos inesquecíveis, com total segurança e conforto.
+              Dedicamo-nos a transformar cada viagem numa experiência única e luxuosa. Com anos de experiência no setor de turismo de alto padrão, a Paradise Turismo orgulha-se de oferecer destinos exclusivos que superam as expectativas. Nossa missão é conectar pessoas a momentos inesquecíveis, com total segurança e conforto.
             </p>
 
             {/* Blockquote */}
