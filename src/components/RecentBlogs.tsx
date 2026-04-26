@@ -88,7 +88,7 @@ export const RecentBlogs = () => {
                 </div>
               </div>
 
-              <h3 className="text-white text-xl lg:text-2xl font-semibold leading-tight group-hover:text-blue-400 transition-colors cursor-pointer">
+              <h3 className="text-white text-xl lg:text-2xl font-semibold font-serif leading-tight group-hover:text-blue-400 transition-colors cursor-pointer">
                 {blog.title}
               </h3>
             </motion.div>
