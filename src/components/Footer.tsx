@@ -1,5 +1,6 @@
 import { Facebook, Twitter, Instagram, Phone, Mail, Globe, MessageCircle } from "lucide-react";
 import { Button } from "./ui/button";
+import { Link } from "react-router-dom";
 
 export const Footer = () => {
   return (
