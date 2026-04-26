@@ -43,7 +43,7 @@ export const RecentBlogs = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.1 }}
-            className="text-white text-4xl lg:text-5xl font-bold mb-6"
+            className="text-white text-4xl lg:text-5xl font-bold font-serif mb-6"
           >
             From Our Journals
           </motion.h2>
