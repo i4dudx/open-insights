@@ -99,6 +99,7 @@ const Index = () => {
       <RecentBlogs />
       <FAQSection />
       <Footer />
+      <VirtualAssistant />
     </div>
   );
 };
