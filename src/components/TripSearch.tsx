@@ -32,7 +32,7 @@ export const TripSearch = () => {
               viewport={{ once: true }}
               className="text-white text-xs md:text-sm font-bold tracking-[0.4em] uppercase mb-8 block"
             >
-              CHOOSE YOUR TRIP
+              ESCOLHA SUA VIAGEM
             </motion.span>
 
             <motion.h2 
@@ -42,7 +42,7 @@ export const TripSearch = () => {
               transition={{ delay: 0.1 }}
               className="text-white text-5xl md:text-8xl font-serif mb-10 leading-[1.1]"
             >
-              Start Your Vacation Now
+              Comece Suas Férias Agora
             </motion.h2>
 
             <motion.p 
@@ -52,7 +52,7 @@ export const TripSearch = () => {
               transition={{ delay: 0.2 }}
               className="text-white/90 text-lg md:text-xl leading-loose max-w-3xl mx-auto font-light"
             >
-              Minim malesuada nullam, dapibus netus morbi, parturient! Ullamco. Commodi pede porta, mauris expedita dolore.
+              Descubra o mundo conosco. Oferecemos as melhores opções de viagens personalizadas para você e sua família aproveitarem cada momento.
             </motion.p>
           </div>
         </div>
@@ -72,8 +72,8 @@ export const TripSearch = () => {
                 <Search className="text-[#2563eb] w-5 h-5" />
               </div>
               <div className="flex flex-col text-left">
-                <span className="text-black font-bold text-base mb-0.5">Search Place..</span>
-                <span className="text-gray-400 text-xs font-medium">Insert Keyword..</span>
+                <span className="text-black font-bold text-base mb-0.5">Pesquisar Lugar..</span>
+                <span className="text-gray-400 text-xs font-medium">Palavra-chave..</span>
               </div>
             </div>
 
@@ -83,8 +83,8 @@ export const TripSearch = () => {
                 <MapPin className="text-[#2563eb] w-5 h-5" />
               </div>
               <div className="flex flex-col text-left flex-1">
-                <span className="text-black font-bold text-base mb-0.5">Destinations..</span>
-                <span className="text-gray-400 text-xs font-medium">Enter Destination..</span>
+                <span className="text-black font-bold text-base mb-0.5">Destinos..</span>
+                <span className="text-gray-400 text-xs font-medium">Inserir Destino..</span>
               </div>
               <ChevronDown className="text-gray-300 w-4 h-4" />
             </div>
@@ -95,8 +95,8 @@ export const TripSearch = () => {
                 <List className="text-[#2563eb] w-5 h-5" />
               </div>
               <div className="flex flex-col text-left flex-1">
-                <span className="text-black font-bold text-base mb-0.5">Categories..</span>
-                <span className="text-gray-400 text-xs font-medium">Choose Categories..</span>
+                <span className="text-black font-bold text-base mb-0.5">Categorias..</span>
+                <span className="text-gray-400 text-xs font-medium">Escolher..</span>
               </div>
               <ChevronDown className="text-gray-300 w-4 h-4" />
             </div>
@@ -104,7 +104,7 @@ export const TripSearch = () => {
             {/* Action Button */}
             <div className="lg:pl-8 p-3 lg:p-0 flex-shrink-0">
               <button className="w-full lg:w-auto bg-[#2563eb] hover:bg-blue-700 text-white font-bold text-sm tracking-[0.15em] px-12 py-6 rounded-xl transition-all hover:shadow-xl hover:translate-y-[-2px] active:translate-y-[0] uppercase">
-                INQUIRY NOW
+                CONSULTE AGORA
               </button>
             </div>
           </motion.div>

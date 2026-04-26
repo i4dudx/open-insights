@@ -4,22 +4,22 @@ import { motion } from "framer-motion";
 const blogs = [
   {
     id: 1,
-    title: "Island Hopping And Weather Tips For Tour",
-    date: "August 27, 2024",
+    title: "Passeios pelas Ilhas e Dicas de Clima para Viagens",
+    date: "27 de Agosto de 2024",
     author: "XPERTEAM",
     image: "https://images.unsplash.com/photo-1506929113614-bb48858a2040?q=80&w=800&auto=format&fit=crop",
   },
   {
     id: 2,
-    title: "The Ultimate Guide to Tropical Paradise",
-    date: "August 28, 2024",
+    title: "O Guia Definitivo para o Paraíso Tropical",
+    date: "28 de Agosto de 2024",
     author: "XPERTEAM",
     image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800&auto=format&fit=crop",
   },
   {
     id: 3,
-    title: "Exploring Hidden Gems in Remote Islands",
-    date: "August 29, 2024",
+    title: "Explorando Joias Escondidas em Ilhas Remotas",
+    date: "29 de Agosto de 2024",
     author: "XPERTEAM",
     image: "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=800&auto=format&fit=crop",
   },
@@ -36,7 +36,7 @@ export const RecentBlogs = () => {
             viewport={{ once: true }}
             className="text-blue-400 text-sm font-bold tracking-[0.2em] uppercase mb-4 block"
           >
-            RECENT BLOGS
+            BLOGS RECENTES
           </motion.span>
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
@@ -45,7 +45,7 @@ export const RecentBlogs = () => {
             transition={{ delay: 0.1 }}
             className="text-white text-4xl lg:text-5xl font-bold font-serif mb-6"
           >
-            From Our Journals
+            De Nossos Diários
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -54,7 +54,7 @@ export const RecentBlogs = () => {
             transition={{ delay: 0.2 }}
             className="text-gray-400 max-w-2xl mx-auto"
           >
-            Stay updated with our latest travel stories, tips, and inspiration for your next dream vacation.
+            Mantenha-se atualizado com nossas histórias de viagens, dicas e inspiração para suas próximas férias dos sonhos.
           </motion.p>
         </div>
 
@@ -79,7 +79,7 @@ export const RecentBlogs = () => {
               <div className="flex items-center gap-4 text-sm text-blue-400/80 mb-4">
                 <div className="flex items-center gap-1.5">
                   <User size={14} />
-                  <span>by {blog.author}</span>
+                  <span>por {blog.author}</span>
                 </div>
                 <div className="w-[1px] h-3 bg-gray-700" />
                 <div className="flex items-center gap-1.5">

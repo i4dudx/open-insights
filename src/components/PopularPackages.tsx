@@ -5,29 +5,29 @@ import { Button } from "./ui/button";
 const packages = [
   {
     id: 1,
-    country: "Switzerland",
+    country: "Suíça",
     image: "https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?auto=format&fit=crop&q=80&w=800",
-    title: "Hiking & Trekking To The Alps Mountains",
+    title: "Caminhadas e Trekking nas Montanhas dos Alpes",
     pax: 12,
-    time: "7 Days",
+    time: "7 Dias",
     price: 1250,
   },
   {
     id: 2,
-    country: "Indonesia",
+    country: "Indonésia",
     image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=800",
-    title: "Explore The Tropical Paradise Of Bali",
+    title: "Explore o Paraíso Tropical de Bali",
     pax: 10,
-    time: "5 Days",
+    time: "5 Dias",
     price: 850,
   },
   {
     id: 3,
-    country: "Vietnam",
+    country: "Vietnã",
     image: "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&q=80&w=800",
-    title: "Discover The Natural Beauty Of Halong Bay",
+    title: "Descubra a Beleza Natural da Baía de Ha Long",
     pax: 15,
-    time: "6 Days",
+    time: "6 Dias",
     price: 980,
   },
 ];
@@ -44,7 +44,7 @@ export const PopularPackages = () => {
             viewport={{ once: true }}
             className="text-white text-5xl md:text-6xl font-serif mb-6"
           >
-            Offering Best Packages
+            Oferecendo os Melhores Pacotes
           </motion.h2>
           <motion.p 
             initial={{ opacity: 0, y: 20 }}
@@ -53,7 +53,7 @@ export const PopularPackages = () => {
             transition={{ delay: 0.1 }}
             className="text-white/60 max-w-2xl mx-auto text-lg leading-relaxed"
           >
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.
+            Planeje sua próxima aventura conosco e descubra destinos incríveis ao redor do mundo com o melhor conforto e segurança.
           </motion.p>
         </div>
 
@@ -100,11 +100,11 @@ export const PopularPackages = () => {
                 <div className="flex items-center gap-6 mb-8 text-slate-500">
                   <div className="flex items-center gap-2">
                     <Users size={18} className="text-blue-500" />
-                    <span className="text-sm">Pax: {pkg.pax}</span>
+                    <span className="text-sm">Pessoas: {pkg.pax}</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <Clock size={18} className="text-blue-500" />
-                    <span className="text-sm">Time: {pkg.time}</span>
+                    <span className="text-sm">Duração: {pkg.time}</span>
                   </div>
                 </div>
 
@@ -112,14 +112,14 @@ export const PopularPackages = () => {
 
                 <div className="flex items-center justify-between">
                   <div className="flex flex-col">
-                    <span className="text-slate-400 text-xs uppercase font-bold tracking-widest">From:</span>
+                    <span className="text-slate-400 text-xs uppercase font-bold tracking-widest">A partir de:</span>
                     <span className="text-blue-600 text-2xl font-bold">${pkg.price}</span>
                   </div>
                   <a 
                     href="#" 
                     className="flex items-center gap-2 text-blue-600 font-bold text-sm uppercase tracking-wider hover:gap-3 transition-all group/btn"
                   >
-                    BOOK NOW <ArrowRight size={16} className="text-blue-500 group-hover/btn:translate-x-1 transition-transform" />
+                    RESERVE AGORA <ArrowRight size={16} className="text-blue-500 group-hover/btn:translate-x-1 transition-transform" />
                   </a>
                 </div>
               </div>
@@ -134,7 +134,7 @@ export const PopularPackages = () => {
           viewport={{ once: true }}
           className="border-2 border-dashed border-white/20 rounded-2xl p-8 flex flex-col md:flex-row items-center justify-center gap-8"
         >
-          <span className="text-white text-xl font-serif">Didn't Find Any Packages?</span>
+          <span className="text-white text-xl font-serif">Não encontrou o pacote ideal?</span>
           
           <div className="flex flex-wrap items-center justify-center gap-6">
             <Button className="bg-white hover:bg-slate-100 text-blue-950 font-bold px-8 py-6 rounded-md flex items-center gap-3 shadow-xl">
@@ -142,10 +142,10 @@ export const PopularPackages = () => {
               +254-890-0055
             </Button>
             
-            <span className="text-white/40 font-bold">OR</span>
+            <span className="text-white/40 font-bold">OU</span>
             
             <Button className="bg-blue-500 hover:bg-blue-600 text-white font-bold px-8 py-6 rounded-md shadow-xl uppercase tracking-wider">
-              MORE PACKAGES
+              MAIS PACOTES
             </Button>
           </div>
         </motion.div>

@@ -4,36 +4,36 @@ import { Button } from "./ui/button";
 
 const categories = [
   {
-    name: "Hiking",
-    destinations: "10 Destination",
+    name: "Trilhas",
+    destinations: "10 Destinos",
     price: "$450",
     icon: <Mountain className="text-blue-600 w-6 h-6" />,
     image: "https://images.unsplash.com/photo-1551632432-c735e7a030ce?q=80&w=2070&auto=format&fit=crop"
   },
   {
-    name: "Beaches",
-    destinations: "10 Destination",
+    name: "Praias",
+    destinations: "10 Destinos",
     price: "$450",
     icon: <Waves className="text-blue-600 w-6 h-6" />,
     image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=2073&auto=format&fit=crop"
   },
   {
-    name: "Cruises",
-    destinations: "10 Destination",
+    name: "Cruzeiros",
+    destinations: "10 Destinos",
     price: "$450",
     icon: <Ship className="text-blue-600 w-6 h-6" />,
     image: "https://images.unsplash.com/photo-1548574505-5e239809ee19?q=80&w=2032&auto=format&fit=crop"
   },
   {
-    name: "Cycling",
-    destinations: "10 Destination",
+    name: "Ciclismo",
+    destinations: "10 Destinos",
     price: "$450",
     icon: <Bike className="text-blue-600 w-6 h-6" />,
     image: "https://images.unsplash.com/photo-1541625602330-2277a4c4bb99?q=80&w=2070&auto=format&fit=crop"
   },
   {
-    name: "Camping",
-    destinations: "10 Destination",
+    name: "Acampamento",
+    destinations: "10 Destinos",
     price: "$450",
     icon: <Tent className="text-blue-600 w-6 h-6" />,
     image: "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?q=80&w=2070&auto=format&fit=crop"
@@ -52,7 +52,7 @@ export const TourCategories = () => {
               viewport={{ once: true }}
               className="text-[#38bdf8] text-xs font-bold tracking-[0.4em] uppercase block mb-4"
             >
-              TOUR CATEGORIES
+              CATEGORIAS DE TURISMO
             </motion.span>
             <motion.h2 
               initial={{ opacity: 0, y: 20 }}
@@ -61,7 +61,7 @@ export const TourCategories = () => {
               transition={{ delay: 0.1 }}
               className="text-white text-4xl md:text-5xl lg:text-6xl font-serif leading-tight"
             >
-              Plan Your Perfect <br className="hidden md:block" /> Holiday With Us
+              Planeje Suas Férias <br className="hidden md:block" /> Perfeitas Conosco
             </motion.h2>
           </div>
           <motion.div
@@ -71,7 +71,7 @@ export const TourCategories = () => {
             transition={{ delay: 0.2 }}
           >
             <Button className="bg-[#2563eb] hover:bg-blue-700 text-white font-bold text-xs tracking-[0.2em] px-10 py-7 rounded-none transition-all uppercase h-auto">
-              MORE CATEGORIES
+              MAIS CATEGORIAS
             </Button>
           </motion.div>
         </div>
@@ -106,7 +106,7 @@ export const TourCategories = () => {
                 <h3 className="text-white font-bold text-2xl mb-2">{cat.name}</h3>
                 <div className="space-y-1">
                   <p className="text-gray-400 text-sm font-medium">{cat.destinations}</p>
-                  <p className="text-gray-500 text-sm">(Start from {cat.price})</p>
+                  <p className="text-gray-500 text-sm">(A partir de {cat.price})</p>
                 </div>
               </div>
             </motion.div>

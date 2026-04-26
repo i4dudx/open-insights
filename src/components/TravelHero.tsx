@@ -29,28 +29,28 @@ export const TravelHero = () => {
             <div className="inline-flex items-center gap-2 bg-blue-400/10 border border-blue-400/20 px-4 py-2 rounded-full mb-6">
               <span className="w-2 h-2 rounded-full bg-blue-400 animate-pulse" />
               <span className="text-blue-400 font-bold tracking-[0.2em] text-[10px] lg:text-xs uppercase">
-                TRAVEL & TOUR BUSINESS
+                NEGÓCIOS DE VIAGENS E TURISMO
               </span>
             </div>
             
             <h1 className="text-5xl lg:text-8xl font-black text-white leading-[1] mb-8 tracking-tight">
-              Great Tour & <br /> Journey <br /> 
+              Sua Grande Viagem e <br /> Jornada <br /> 
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-blue-200 to-white">
-                Begins With Us !!
+                Começa Conosco !!
               </span>
             </h1>
             
             <p className="text-white/70 text-lg lg:text-xl mb-12 max-w-lg leading-relaxed font-medium">
-              Unlock extraordinary experiences across the globe. We curate bespoke journeys that blend luxury, adventure, and cultural immersion.
+              Desbloqueie experiências extraordinárias em todo o mundo. Curamos jornadas personalizadas que misturam luxo, aventura e imersão cultural.
             </p>
             
             <div className="flex flex-wrap gap-6 items-center">
               <div className="flex gap-4">
                 <Button className="bg-blue-600 hover:bg-blue-700 text-white rounded-full px-10 py-8 text-lg font-extrabold transition-all hover:translate-y-[-4px] shadow-2xl shadow-blue-600/40">
-                  Learn More
+                  Saiba Mais
                 </Button>
                 <Button variant="outline" className="border-white/30 text-white bg-white/5 hover:bg-white/10 rounded-full px-10 py-8 text-lg font-extrabold backdrop-blur-md transition-all hover:translate-y-[-4px]">
-                  Book Your Trip
+                  Reserve Sua Viagem
                 </Button>
               </div>
 
@@ -70,12 +70,12 @@ export const TravelHero = () => {
                   </div>
                 </div>
                 <div>
-                  <p className="text-white font-extrabold text-base leading-tight">2.5K+ Happy Customers</p>
+                  <p className="text-white font-extrabold text-base leading-tight">2.5K+ Clientes Felizes</p>
                   <div className="flex items-center gap-2">
                     <div className="flex text-yellow-400">
                       {[1, 2, 3, 4, 5].map((s) => <Star key={s} size={16} fill="currentColor" strokeWidth={0} />)}
                     </div>
-                    <span className="text-white/60 text-sm font-medium">Positive Reviews</span>
+                    <span className="text-white/60 text-sm font-medium">Avaliações Positivas</span>
                   </div>
                 </div>
               </div>
