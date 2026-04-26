@@ -4,36 +4,36 @@ import { Button } from "./ui/button";
 
 const categories = [
   {
-    name: "Hiking",
-    destinations: "10 Destination",
+    name: "Trilhas",
+    destinations: "10 Destinos",
     price: "$450",
     icon: <Mountain className="text-blue-600 w-6 h-6" />,
     image: "https://images.unsplash.com/photo-1551632432-c735e7a030ce?q=80&w=2070&auto=format&fit=crop"
   },
   {
-    name: "Beaches",
-    destinations: "10 Destination",
+    name: "Praias",
+    destinations: "10 Destinos",
     price: "$450",
     icon: <Waves className="text-blue-600 w-6 h-6" />,
     image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=2073&auto=format&fit=crop"
   },
   {
-    name: "Cruises",
-    destinations: "10 Destination",
+    name: "Cruzeiros",
+    destinations: "10 Destinos",
     price: "$450",
     icon: <Ship className="text-blue-600 w-6 h-6" />,
     image: "https://images.unsplash.com/photo-1548574505-5e239809ee19?q=80&w=2032&auto=format&fit=crop"
   },
   {
-    name: "Cycling",
-    destinations: "10 Destination",
+    name: "Ciclismo",
+    destinations: "10 Destinos",
     price: "$450",
     icon: <Bike className="text-blue-600 w-6 h-6" />,
     image: "https://images.unsplash.com/photo-1541625602330-2277a4c4bb99?q=80&w=2070&auto=format&fit=crop"
   },
   {
-    name: "Camping",
-    destinations: "10 Destination",
+    name: "Acampamento",
+    destinations: "10 Destinos",
     price: "$450",
     icon: <Tent className="text-blue-600 w-6 h-6" />,
     image: "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?q=80&w=2070&auto=format&fit=crop"
@@ -106,7 +106,7 @@ export const TourCategories = () => {
                 <h3 className="text-white font-bold text-2xl mb-2">{cat.name}</h3>
                 <div className="space-y-1">
                   <p className="text-gray-400 text-sm font-medium">{cat.destinations}</p>
-                  <p className="text-gray-500 text-sm">(Start from {cat.price})</p>
+                  <p className="text-gray-500 text-sm">(A partir de {cat.price})</p>
                 </div>
               </div>
             </motion.div>
