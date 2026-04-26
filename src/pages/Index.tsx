@@ -5,6 +5,7 @@ import { useState } from "react";
 import { PopularPackages } from "@/components/PopularPackages";
 import { TravelHero } from "@/components/TravelHero";
 import { TripSearch } from "@/components/TripSearch";
+import { Footer } from "@/components/Footer";
 
 const Index = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -86,6 +87,8 @@ const Index = () => {
 
       {/* Choose Your Trip Section */}
       <TripSearch />
+      
+      <Footer />
     </div>
   );
 };
