@@ -61,7 +61,7 @@ const Index = () => {
               <Search size={18} />
             </button>
             <Button className="bg-blue-500 hover:bg-blue-600 text-white rounded-md px-7 py-6 text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 active:scale-95 border-none">
-              Book Now
+              Reserve Agora
             </Button>
           </div>
 
