@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Star, Menu, X, Globe2, Search, User, ChevronDown, Plus, Play } from "lucide-react";
 import { motion } from "framer-motion";
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import { PopularPackages } from "@/components/PopularPackages";
 import { TravelHero } from "@/components/TravelHero";
 import { TripSearch } from "@/components/TripSearch";
@@ -29,13 +30,13 @@ const Index = () => {
           <div className="w-10 h-10 rounded-full bg-blue-600/80 flex items-center justify-center">
             <Globe2 size={22} className="text-white" strokeWidth={2.5} />
           </div>
-          <span className="text-3xl font-bold tracking-tight">Paradise Turismo</span>
+          <span className="text-3xl font-bold tracking-tight">Travein</span>
         </motion.div>
 
         {/* Desktop Menu - Pill */}
         <div className="hidden lg:flex items-center gap-8 bg-white/5 backdrop-blur-md border border-white/10 rounded-full px-10 py-4">
           <a href="#home" className="text-blue-400 text-sm font-bold tracking-wider uppercase">Início</a>
-          <a href="#about" className="text-white/90 hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Sobre Nós</a>
+          <Link to="/about" className="text-white/90 hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Sobre Nós</Link>
           <a href="#destination" className="text-white/90 hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</a>
           <a href="#pages" className="text-white/90 hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors flex items-center gap-1">
             Páginas <ChevronDown size={14} />
@@ -75,7 +76,7 @@ const Index = () => {
         >
           <div className="flex flex-col gap-6 text-center">
             {["Início", "Sobre Nós", "Destinos", "Páginas", "Blog", "Contato"].map((item) => (
-              <a key={item} href="#" className="text-white text-lg font-semibold uppercase tracking-wider">{item}</a>
+              <Link key={item} to={item === "Sobre Nós" ? "/about" : "/"} className="text-white text-lg font-semibold uppercase tracking-wider">{item}</Link>
             ))}
             <Button className="bg-[#2563eb] hover:bg-blue-700 w-full rounded-md py-6 text-sm font-bold uppercase tracking-wider">Reserve Agora</Button>
           </div>

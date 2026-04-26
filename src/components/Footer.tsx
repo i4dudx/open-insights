@@ -1,5 +1,6 @@
 import { Facebook, Twitter, Instagram, Phone, Mail, Globe, MessageCircle } from "lucide-react";
 import { Button } from "./ui/button";
+import { Link } from "react-router-dom";
 
 export const Footer = () => {
   return (
@@ -21,7 +22,7 @@ export const Footer = () => {
           <div className="space-y-8">
             <h3 className="text-3xl font-serif font-bold tracking-tight text-white">Sobre a Empresa</h3>
             <p className="text-white/70 leading-relaxed font-light text-lg">
-              A Paradise Turismo é sua companheira de viagem definitiva, dedicada a criar jornadas inesquecíveis e experiências perfeitas. Acreditamos que cada viagem é uma história esperando para ser contada.
+              A Travein é sua companheira de viagem definitiva, dedicada a criar jornadas inesquecíveis e experiências perfeitas. Acreditamos que cada viagem é uma história esperando para ser contada.
             </p>
             <div className="flex gap-4">
               {[
@@ -96,7 +97,7 @@ export const Footer = () => {
         <div className="max-w-7xl mx-auto px-6 py-10 flex flex-col lg:flex-row justify-between items-center gap-8 text-center lg:text-left">
           <div className="flex flex-col gap-2">
             <p className="text-white/60 text-base tracking-wide">
-              Copyright © 2024 <span className="font-bold text-white uppercase tracking-tighter">Paradise Turismo</span>. Todos os direitos reservados.
+              Copyright © 2024 <span className="font-bold text-white uppercase tracking-tighter">Travein</span>. Todos os direitos reservados.
             </p>
             <div className="text-white/50 text-xs space-y-1">
               <p>LB DE GUSMAO FILHO – AGENCIA DE VIAGENS | CNPJ: 34.166.438/0001-66</p>
@@ -112,10 +113,10 @@ export const Footer = () => {
               { label: 'FAQ', key: 'Faq' },
               { label: 'Termos e Condições', key: 'Terms & Conditions' }
             ].map((link) => (
-              <a key={link.key} href="#" className="hover:text-white transition-colors relative group">
+              <Link key={link.key} to={link.key === 'About us' ? '/about' : '#'} className="hover:text-white transition-colors relative group">
                 {link.label}
                 <span className="absolute -bottom-1.5 left-0 w-0 h-0.5 bg-white transition-all duration-300 group-hover:w-full" />
-              </a>
+              </Link>
             ))}
           </div>
         </div>
