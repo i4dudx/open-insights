@@ -267,8 +267,11 @@ const Index = () => {
           </motion.div>
         </div>
       </section>
-      
+
+      {/* Popular Packages Section */}
+      <PopularPackages />
     </div>
+
   );
 };
 
