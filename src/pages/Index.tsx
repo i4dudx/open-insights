@@ -9,6 +9,7 @@ import { TourCategories } from "@/components/TourCategories";
 import { GalleryCollection } from "@/components/GalleryCollection";
 import { TestimonialsSection } from "@/components/TestimonialsSection";
 import { Footer } from "@/components/Footer";
+import { RecentBlogs } from "@/components/RecentBlogs";
 
 const Index = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -93,6 +94,7 @@ const Index = () => {
       <TourCategories />
       <GalleryCollection />
       <TestimonialsSection />
+      <RecentBlogs />
       <Footer />
     </div>
   );
