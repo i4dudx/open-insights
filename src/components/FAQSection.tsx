@@ -14,7 +14,7 @@ const faqData = [
   },
   {
     question: "Animais de estimação são permitidos nas viagens?",
-    answer: "Depende do destino e do pacote escolhido! Muitos de nossos parceiros são pet-friendly. Pedimos que nos informe seu interesse para que possamos selecionar as melhores opções para você e seu amigo peludo."
+    answer: "Depende do destino escolhido! Muitos de nossos parceiros são pet-friendly. Pedimos que nos informe seu interesse para que possamos selecionar as melhores opções para você e seu amigo peludo."
   },
   {
     question: "Posso personalizar meu próprio roteiro?",
