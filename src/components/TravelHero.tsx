@@ -29,19 +29,19 @@ export const TravelHero = () => {
             <div className="inline-flex items-center gap-2 bg-blue-400/10 border border-blue-400/20 px-4 py-2 rounded-full mb-6">
               <span className="w-2 h-2 rounded-full bg-blue-400 animate-pulse" />
               <span className="text-blue-400 font-bold tracking-[0.2em] text-[10px] lg:text-xs uppercase">
-                TRAVEL & TOUR BUSINESS
+                NEGÓCIOS DE VIAGENS E TURISMO
               </span>
             </div>
             
             <h1 className="text-5xl lg:text-8xl font-black text-white leading-[1] mb-8 tracking-tight">
-              Great Tour & <br /> Journey <br /> 
+              Sua Grande Viagem e <br /> Jornada <br /> 
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-blue-200 to-white">
-                Begins With Us !!
+                Começa Conosco !!
               </span>
             </h1>
             
             <p className="text-white/70 text-lg lg:text-xl mb-12 max-w-lg leading-relaxed font-medium">
-              Unlock extraordinary experiences across the globe. We curate bespoke journeys that blend luxury, adventure, and cultural immersion.
+              Desbloqueie experiências extraordinárias em todo o mundo. Curamos jornadas personalizadas que misturam luxo, aventura e imersão cultural.
             </p>
             
             <div className="flex flex-wrap gap-6 items-center">
