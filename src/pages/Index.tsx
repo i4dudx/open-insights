@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Star, Menu, X, Globe2, Search, User, ChevronDown, Plus } from "lucide-react";
+import { Star, Menu, X, Globe2, Search, User, ChevronDown, Plus, Play } from "lucide-react";
 import { motion } from "framer-motion";
 import { useState } from "react";
 
