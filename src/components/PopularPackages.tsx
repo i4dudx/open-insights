@@ -100,11 +100,11 @@ export const PopularPackages = () => {
                 <div className="flex items-center gap-6 mb-8 text-slate-500">
                   <div className="flex items-center gap-2">
                     <Users size={18} className="text-blue-500" />
-                    <span className="text-sm">Pax: {pkg.pax}</span>
+                    <span className="text-sm">Pessoas: {pkg.pax}</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <Clock size={18} className="text-blue-500" />
-                    <span className="text-sm">Time: {pkg.time}</span>
+                    <span className="text-sm">Duração: {pkg.time}</span>
                   </div>
                 </div>
 
@@ -112,14 +112,14 @@ export const PopularPackages = () => {
 
                 <div className="flex items-center justify-between">
                   <div className="flex flex-col">
-                    <span className="text-slate-400 text-xs uppercase font-bold tracking-widest">From:</span>
+                    <span className="text-slate-400 text-xs uppercase font-bold tracking-widest">A partir de:</span>
                     <span className="text-blue-600 text-2xl font-bold">${pkg.price}</span>
                   </div>
                   <a 
                     href="#" 
                     className="flex items-center gap-2 text-blue-600 font-bold text-sm uppercase tracking-wider hover:gap-3 transition-all group/btn"
                   >
-                    BOOK NOW <ArrowRight size={16} className="text-blue-500 group-hover/btn:translate-x-1 transition-transform" />
+                    RESERVE AGORA <ArrowRight size={16} className="text-blue-500 group-hover/btn:translate-x-1 transition-transform" />
                   </a>
                 </div>
               </div>
