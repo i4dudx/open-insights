@@ -80,7 +80,7 @@ export const GalleryCollection = () => {
               <div className="absolute inset-0 flex items-center justify-center">
                 <div className="border-2 border-dashed border-white/60 p-6 md:p-8 backdrop-blur-sm">
                   <span className="text-white text-2xl md:text-3xl font-black tracking-tighter">
-                    GET UPTO 15% OFF
+                    GANHE ATÉ 15% OFF
                   </span>
                 </div>
               </div>
@@ -100,10 +100,10 @@ export const GalleryCollection = () => {
               </div>
               
               <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">
-                Stay & Enjoy Holiday !!
+                Aproveite Suas Férias !!
               </h3>
               <p className="text-white/80 text-sm max-w-xs">
-                Book your dream vacation now and experience the world like never before.
+                Reserve sua viagem dos sonhos agora e experimente o mundo como nunca antes.
               </p>
             </div>
           </motion.div>
