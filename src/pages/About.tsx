@@ -63,7 +63,7 @@ const About = () => {
             <div className="w-10 h-10 rounded-full bg-[#2E5BFF] flex items-center justify-center">
               <Globe2 size={22} className="text-white" strokeWidth={2.5} />
             </div>
-            <span className="text-3xl font-bold tracking-tight">Travein</span>
+            <span className="text-3xl font-bold tracking-tight">Paradise Turismo</span>
           </motion.div>
 
           {/* Desktop Menu */}
