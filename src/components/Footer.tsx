@@ -20,11 +20,6 @@ export const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-16 lg:gap-24">
           {/* Column 1: About Company */}
           <div className="space-y-8">
-            <img 
-              src="/logo.png" 
-              alt="Paradise Turismo Logo" 
-              className="h-16 w-auto object-contain brightness-0 invert"
-            />
             <h3 className="text-3xl font-serif font-bold tracking-tight text-white">Sobre a Empresa</h3>
             <p className="text-white/70 leading-relaxed font-light text-lg">
               A Paradise Turismo é sua companheira de viagem definitiva, dedicada a criar jornadas inesquecíveis e experiências perfeitas. Acreditamos que cada viagem é uma história esperando para ser contada.
