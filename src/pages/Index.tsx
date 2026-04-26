@@ -82,10 +82,10 @@ const Index = () => {
             className="lg:hidden absolute top-24 left-6 right-6 z-50 bg-blue-900/95 backdrop-blur-xl p-8 rounded-3xl border border-white/10 shadow-2xl"
           >
             <div className="flex flex-col gap-6 text-center">
-              {["Home", "About Us", "Destination", "Pages", "Blog", "Contact"].map((item) => (
+              {["Início", "Sobre Nós", "Destinos", "Páginas", "Blog", "Contato"].map((item) => (
                 <a key={item} href="#" className="text-white text-lg font-semibold uppercase tracking-wider">{item}</a>
               ))}
-              <Button className="bg-blue-500 hover:bg-blue-600 w-full rounded-md py-6 text-sm font-bold uppercase tracking-wider">Book Now</Button>
+              <Button className="bg-blue-500 hover:bg-blue-600 w-full rounded-md py-6 text-sm font-bold uppercase tracking-wider">Reserve Agora</Button>
             </div>
           </motion.div>
         )}
