@@ -37,9 +37,9 @@ const FAQItem = ({ question, answer }: { question: string; answer: string }) => 
       <div className="flex items-center gap-4 lg:gap-6">
         <div className="flex-shrink-0 w-8 h-8 lg:w-10 lg:h-10 rounded-full bg-[#00D1FF] flex items-center justify-center transition-transform duration-300">
           {isOpen ? (
-            <X className="text-white w-4 h-4 lg:w-5 lg:h-5" />
-          ) : (
             <Plus className="text-white w-4 h-4 lg:w-5 lg:h-5" />
+          ) : (
+            <X className="text-white w-4 h-4 lg:w-5 lg:h-5" />
           )}
         </div>
         <h3 className="text-[#020617] font-bold text-base lg:text-lg leading-tight">
