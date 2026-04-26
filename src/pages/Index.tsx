@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { useState } from "react";
 import { PopularPackages } from "@/components/PopularPackages";
 import { TravelHero } from "@/components/TravelHero";
+import { TripSearch } from "@/components/TripSearch";
 
 const Index = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -78,7 +79,7 @@ const Index = () => {
       <TravelHero />
 
       {/* Featured Trio + Stats Section */}
-      <section className="relative bg-[#020617] pt-32 lg:pt-48 pb-24 overflow-hidden">
+      <section className="relative bg-[#020617] pt-12 lg:pt-20 pb-24 overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 lg:px-12">
           {/* Three arched images */}
           <div className="relative flex items-end justify-center gap-4 lg:gap-8 mb-[-80px] lg:mb-[-120px] z-20">
@@ -185,8 +186,10 @@ const Index = () => {
 
       {/* Popular Packages Section */}
       <PopularPackages />
-    </div>
 
+      {/* Choose Your Trip Section */}
+      <TripSearch />
+    </div>
   );
 };
 
