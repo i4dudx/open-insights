@@ -42,14 +42,14 @@ const Index = () => {
 
           {/* Desktop Menu - Pill */}
           <div className="hidden lg:flex items-center gap-8 bg-white/5 backdrop-blur-md border border-white/10 rounded-full px-10 py-4">
-            <a href="#home" className="text-blue-400 text-sm font-bold tracking-wider uppercase">Home</a>
-            <a href="#about" className="text-white/90 hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">About Us</a>
-            <a href="#destination" className="text-white/90 hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Destination</a>
+            <a href="#home" className="text-blue-400 text-sm font-bold tracking-wider uppercase">Início</a>
+            <a href="#about" className="text-white/90 hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Sobre Nós</a>
+            <a href="#destination" className="text-white/90 hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</a>
             <a href="#pages" className="text-white/90 hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors flex items-center gap-1">
-              Pages <ChevronDown size={14} />
+              Páginas <ChevronDown size={14} />
             </a>
             <a href="#blog" className="text-white/90 hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Blog</a>
-            <a href="#contact" className="text-white/90 hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Contact</a>
+            <a href="#contact" className="text-white/90 hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Contato</a>
           </div>
 
           {/* Right Actions */}
@@ -61,7 +61,7 @@ const Index = () => {
               <Search size={18} />
             </button>
             <Button className="bg-blue-500 hover:bg-blue-600 text-white rounded-md px-7 py-6 text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 active:scale-95 border-none">
-              Book Now
+              Reserve Agora
             </Button>
           </div>
 
@@ -82,10 +82,10 @@ const Index = () => {
             className="lg:hidden absolute top-24 left-6 right-6 z-50 bg-blue-900/95 backdrop-blur-xl p-8 rounded-3xl border border-white/10 shadow-2xl"
           >
             <div className="flex flex-col gap-6 text-center">
-              {["Home", "About Us", "Destination", "Pages", "Blog", "Contact"].map((item) => (
+              {["Início", "Sobre Nós", "Destinos", "Páginas", "Blog", "Contato"].map((item) => (
                 <a key={item} href="#" className="text-white text-lg font-semibold uppercase tracking-wider">{item}</a>
               ))}
-              <Button className="bg-blue-500 hover:bg-blue-600 w-full rounded-md py-6 text-sm font-bold uppercase tracking-wider">Book Now</Button>
+              <Button className="bg-blue-500 hover:bg-blue-600 w-full rounded-md py-6 text-sm font-bold uppercase tracking-wider">Reserve Agora</Button>
             </div>
           </motion.div>
         )}
@@ -100,19 +100,19 @@ const Index = () => {
           >
             {/* Eyebrow */}
             <p className="text-white font-semibold tracking-[0.3em] text-sm mb-8 uppercase">
-              Travel &amp; Tour Business
+              Negócio de Viagens e Turismo
             </p>
 
             {/* Headline - Serif */}
             <h1 className="font-serif text-white text-6xl md:text-8xl lg:text-[9rem] leading-[1.05] mb-16 font-normal">
-              Great Tour &amp; Journey<br />
-              Begins With Us !!
+              Sua Grande Jornada<br />
+              Começa Conosco !!
             </h1>
 
             {/* Description + Social Proof Row */}
             <div className="grid lg:grid-cols-2 gap-12 items-center mb-12">
               <p className="text-white/80 text-base lg:text-lg leading-relaxed max-w-md">
-                Commodo natoque nihil netus expedita odit unde erat cum fuga habitant culpa, eros, id ut corporis! Nostra taciti, dolorem urna, felis dapibus, delectus quasi, cubilia, risus dolorum faucibus excepturi.
+                Sua próxima aventura começa aqui. Oferecemos as melhores experiências de viagem com conforto e segurança para você e sua família explorarem o mundo.
               </p>
 
               {/* Social Proof */}
@@ -133,13 +133,13 @@ const Index = () => {
                 <div className="flex flex-col">
                   <div className="flex items-baseline gap-2">
                     <span className="text-white font-bold text-3xl">25k+</span>
-                    <span className="text-white font-semibold text-base">Happy Customers</span>
+                    <span className="text-white font-semibold text-base">Clientes Felizes</span>
                   </div>
                   <div className="flex items-center gap-2 mt-1">
                     <div className="flex text-yellow-400">
                       {[1, 2, 3, 4, 5].map((s) => <Star key={s} size={16} fill="currentColor" strokeWidth={0} />)}
                     </div>
-                    <span className="text-white/80 text-sm">(Positive Reviews)</span>
+                    <span className="text-white/80 text-sm">(Avaliações Positivas)</span>
                   </div>
                 </div>
               </div>
@@ -148,13 +148,13 @@ const Index = () => {
             {/* CTA Buttons */}
             <div className="flex flex-wrap gap-4">
               <Button className="bg-blue-500 hover:bg-blue-600 text-white rounded-md px-10 py-7 text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 active:scale-95 border-none">
-                Learn More
+                Saiba Mais
               </Button>
               <Button
                 variant="outline"
                 className="border-2 border-white/40 text-white bg-transparent hover:bg-white/10 rounded-md px-10 py-7 text-sm font-bold tracking-wider uppercase transition-all"
               >
-                Book Your Trip
+                Reserve Sua Viagem
               </Button>
             </div>
           </motion.div>
@@ -246,9 +246,9 @@ const Index = () => {
             <div className="flex items-center gap-6 md:pl-4 lg:pl-8">
               <CircularStat value={90} />
               <div>
-                <h3 className="font-serif text-white text-3xl lg:text-4xl mb-2">Best Experiences</h3>
+                <h3 className="font-serif text-white text-3xl lg:text-4xl mb-2">Melhores Experiências</h3>
                 <p className="text-white/85 text-sm lg:text-base leading-relaxed max-w-xs">
-                  Magnis facilisis quis. Uidem urna aliquip pede init.
+                  Proporcionamos momentos inesquecíveis em cada destino que você escolher.
                 </p>
               </div>
             </div>
@@ -257,9 +257,9 @@ const Index = () => {
             <div className="flex items-center gap-6 md:justify-end md:pr-4 lg:pr-8">
               <CircularStat value={95} />
               <div>
-                <h3 className="font-serif text-white text-3xl lg:text-4xl mb-2">Affordable Price</h3>
+                <h3 className="font-serif text-white text-3xl lg:text-4xl mb-2">Preços Acessíveis</h3>
                 <p className="text-white/85 text-sm lg:text-base leading-relaxed max-w-xs">
-                  Magnis facilisis quis. Uidem urna aliquip pede init.
+                  Oferecemos os melhores pacotes com custos que cabem no seu orçamento.
                 </p>
               </div>
             </div>
