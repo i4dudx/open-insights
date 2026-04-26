@@ -117,7 +117,7 @@ export const PopularPackages = () => {
                   </div>
                   <a 
                     href="#" 
-                    className="flex items-center gap-2 text-blue-950 font-bold text-sm uppercase tracking-wider hover:gap-3 transition-all group/btn"
+                    className="flex items-center gap-2 text-blue-600 font-bold text-sm uppercase tracking-wider hover:gap-3 transition-all group/btn"
                   >
                     BOOK NOW <ArrowRight size={16} className="text-blue-500 group-hover/btn:translate-x-1 transition-transform" />
                   </a>
