@@ -5,24 +5,24 @@ import { Button } from "./ui/button";
 
 const faqData = [
   {
-    question: "What is GaribaldHouse? What do you offer?",
-    answer: "GaribaldHouse is a premium glamping destination that combines the luxury of a hotel with the beauty of nature. We offer high-end accommodations, breathtaking views, and personalized services to ensure an unforgettable stay."
+    question: "O que é a Travin? O que vocês oferecem?",
+    answer: "A Travin é um destino de glamping premium que combina o luxo de um hotel com a beleza da natureza. Oferecemos acomodações de alto padrão, vistas deslumbrantes e serviços personalizados para garantir uma estadia inesquecível."
   },
   {
-    question: "What things will you need to take with you for vacation?",
-    answer: "We recommend bringing comfortable clothing, sturdy walking shoes, personal toiletries, and your favorite camera. We provide linens, towels, and basic amenities, but feel free to bring any specific items that make you feel at home."
+    question: "O que preciso levar para as férias?",
+    answer: "Recomendamos trazer roupas confortáveis, calçados resistentes para caminhada, itens de higiene pessoal e sua câmera favorita. Fornecemos lençóis, toalhas e comodidades básicas, mas sinta-se à vontade para trazer qualquer item específico que o faça se sentir em casa."
   },
   {
-    question: "Are pets allowed at GaribaldHouse?",
-    answer: "Yes, we are a pet-friendly glamping! We understand that pets are part of the family. We just ask that you inform us in advance so we can prepare for your furry friend's arrival."
+    question: "Animais de estimação são permitidos na Travin?",
+    answer: "Sim, somos um glamping amigo dos pets! Entendemos que os animais fazem parte da família. Pedimos apenas que nos informe com antecedência para que possamos nos preparar para a chegada do seu amigo peludo."
   },
   {
-    question: "Can I bring my own food and cook at GaribaldHouse?",
-    answer: "Absolutely! Each unit comes with basic cooking facilities. However, we also offer a gourmet dining service if you'd prefer to let our chefs handle the meals while you relax."
+    question: "Posso levar minha própria comida e cozinhar na Travin?",
+    answer: "Com certeza! Cada unidade vem com instalações básicas de cozinha. No entanto, também oferecemos um serviço de jantar gourmet se você preferir deixar nossos chefs cuidarem das refeições enquanto relaxa."
   },
   {
-    question: "What activities are available at the glamping?",
-    answer: "There are plenty of activities to enjoy, including hiking trails, stargazing sessions, yoga classes, and guided nature tours. We also have communal areas for campfires and socializing."
+    question: "Quais atividades estão disponíveis no glamping?",
+    answer: "Há muitas atividades para aproveitar, incluindo trilhas, sessões de observação de estrelas, aulas de ioga e passeios guiados pela natureza. Também temos áreas comuns para fogueiras e socialização."
   }
 ];
 
@@ -73,15 +73,15 @@ export const FAQSection = () => {
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-16 lg:mb-20">
           <div className="max-w-2xl text-center lg:text-left">
             <h2 className="text-[#020617] text-4xl lg:text-6xl font-serif leading-tight">
-              Questions you send us most frequently
+              Perguntas que você nos envia com mais frequência
             </h2>
           </div>
           <div className="flex flex-col items-center lg:items-end gap-6">
             <p className="text-gray-500 text-sm lg:text-base text-center lg:text-right max-w-xs lg:max-w-sm">
-              Did not find an answer to your question? Leave a request and we will call you back within 5 minutes
+              Não encontrou uma resposta para sua pergunta? Deixe uma solicitação e ligaremos de volta em 5 minutos
             </p>
             <Button className="bg-[#00D1FF] hover:bg-[#00b8e6] text-white rounded-full px-8 py-6 text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 active:scale-95 border-none">
-              ASK YOUR QUESTION
+              FAÇA SUA PERGUNTA
             </Button>
           </div>
         </div>
