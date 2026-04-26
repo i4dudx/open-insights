@@ -94,6 +94,7 @@ const Index = () => {
       <TourCategories />
       <GalleryCollection />
       <TestimonialsSection />
+      <RecentBlogs />
       <Footer />
     </div>
   );
