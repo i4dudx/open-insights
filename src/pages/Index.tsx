@@ -90,6 +90,7 @@ const Index = () => {
       {/* Choose Your Trip Section */}
       <TripSearch />
       <TourCategories />
+      <GalleryCollection />
       
       <Footer />
     </div>
