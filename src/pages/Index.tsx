@@ -96,6 +96,7 @@ const Index = () => {
       <GalleryCollection />
       <TestimonialsSection />
       <RecentBlogs />
+      <FAQSection />
       <Footer />
     </div>
   );
