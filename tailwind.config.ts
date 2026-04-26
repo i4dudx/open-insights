@@ -59,7 +59,7 @@ export default {
         },
       },
       fontFamily: {
-        serif: ['"DM Serif Display"', 'Georgia', 'serif'],
+        serif: ['"Cormorant Garamond"', '"DM Serif Display"', 'Georgia', 'serif'],
       },
       borderRadius: {
         lg: "var(--radius)",
