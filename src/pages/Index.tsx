@@ -92,7 +92,7 @@ const Index = () => {
       <TripSearch />
       <TourCategories />
       <GalleryCollection />
-      
+      <TestimonialsSection />
       <Footer />
     </div>
   );
