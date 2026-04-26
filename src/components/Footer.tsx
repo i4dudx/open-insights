@@ -97,7 +97,7 @@ export const Footer = () => {
         <div className="max-w-7xl mx-auto px-6 py-10 flex flex-col lg:flex-row justify-between items-center gap-8 text-center lg:text-left">
           <div className="flex flex-col gap-2">
             <p className="text-white/60 text-base tracking-wide">
-              Copyright © 2024 <span className="font-bold text-white uppercase tracking-tighter">Travein</span>. Todos os direitos reservados.
+              Copyright © 2024 <span className="font-bold text-white uppercase tracking-tighter">Paradise Turismo</span>. Todos os direitos reservados.
             </p>
             <div className="text-white/50 text-xs space-y-1">
               <p>LB DE GUSMAO FILHO – AGENCIA DE VIAGENS | CNPJ: 34.166.438/0001-66</p>
