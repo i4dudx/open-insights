@@ -67,17 +67,17 @@ const FAQItem = ({ question, answer }: { question: string; answer: string }) => 
 
 export const FAQSection = () => {
   return (
-    <section className="bg-[#020617] py-20 px-6 lg:py-32">
+    <section className="bg-white py-20 px-6 lg:py-32">
       <div className="max-w-[1400px] mx-auto">
         {/* Header */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-16 lg:mb-20">
           <div className="max-w-2xl text-center lg:text-left">
-            <h2 className="text-white text-4xl lg:text-6xl font-serif leading-tight">
+            <h2 className="text-[#020617] text-4xl lg:text-6xl font-serif leading-tight">
               Questions you send us most frequently
             </h2>
           </div>
           <div className="flex flex-col items-center lg:items-end gap-6">
-            <p className="text-gray-400 text-sm lg:text-base text-center lg:text-right max-w-xs lg:max-w-sm">
+            <p className="text-gray-500 text-sm lg:text-base text-center lg:text-right max-w-xs lg:max-w-sm">
               Did not find an answer to your question? Leave a request and we will call you back within 5 minutes
             </p>
             <Button className="bg-[#00D1FF] hover:bg-[#00b8e6] text-white rounded-full px-8 py-6 text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 active:scale-95 border-none">
