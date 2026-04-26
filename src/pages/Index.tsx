@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Star, Menu, X, Globe2, Search, User, ChevronDown, Plus, Play, Box, LineChart, Bell } from "lucide-react";
+import { Star, Menu, X, Globe2, Search, User, ChevronDown, Plus, Play } from "lucide-react";
 import { motion } from "framer-motion";
 import { useState } from "react";
 
@@ -267,69 +267,6 @@ const Index = () => {
         </div>
       </section>
       
-      {/* New Fleet Management Features Section */}
-      <section className="bg-white py-24 px-6 lg:px-12">
-        <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-serif text-blue-950 mb-4 max-w-3xl mx-auto leading-tight">
-              A maneira fácil de gerenciar e otimizar sua frota
-            </h2>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
-            {/* Feature 1 */}
-            <motion.div 
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.1 }}
-              className="flex flex-col items-center text-center"
-            >
-              <div className="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mb-6 text-blue-500">
-                <Box size={32} />
-              </div>
-              <h3 className="text-xl font-bold text-blue-950 mb-3">Gestão de Veículos</h3>
-              <p className="text-slate-600 leading-relaxed">
-                Centralize os dados do seu veículo e o histórico de manutenção em uma plataforma fácil de usar.
-              </p>
-            </motion.div>
-
-            {/* Feature 2 */}
-            <motion.div 
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.2 }}
-              className="flex flex-col items-center text-center"
-            >
-              <div className="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mb-6 text-blue-500">
-                <LineChart size={32} />
-              </div>
-              <h3 className="text-xl font-bold text-blue-950 mb-3">Rastreamento em Tempo Real</h3>
-              <p className="text-slate-600 leading-relaxed">
-                Monitore o desempenho e a localização da sua frota com nosso avançado sistema de rastreamento.
-              </p>
-            </motion.div>
-
-            {/* Feature 3 */}
-            <motion.div 
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.3 }}
-              className="flex flex-col items-center text-center"
-            >
-              <div className="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mb-6 text-blue-500">
-                <Bell size={32} />
-              </div>
-              <h3 className="text-xl font-bold text-blue-950 mb-3">Alertas Inteligentes</h3>
-              <p className="text-slate-600 leading-relaxed">
-                Fique à frente de problemas potenciais com alertas automatizados para manutenção e eficiência.
-              </p>
-            </motion.div>
-          </div>
-        </div>
-      </section>
     </div>
   );
 };
