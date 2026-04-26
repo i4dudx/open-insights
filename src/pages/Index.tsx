@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Star, Menu, X, Globe2, Search, User, ChevronDown, Plus, Play } from "lucide-react";
 import { motion } from "framer-motion";
 import { useState } from "react";
+import { PopularPackages } from "@/components/PopularPackages";
 
 const Index = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
