@@ -12,7 +12,7 @@ export const GalleryCollection = () => {
             transition={{ duration: 0.5 }}
             className="text-blue-500 font-bold tracking-widest text-sm uppercase mb-3 block"
           >
-            IMAGE GALLERY
+            GALERIA DE IMAGENS
           </motion.span>
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
@@ -20,7 +20,7 @@ export const GalleryCollection = () => {
             transition={{ duration: 0.5, delay: 0.1 }}
             className="text-4xl md:text-5xl font-bold text-white mb-6"
           >
-            Gallery Collection
+            Nossa Coleção
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -28,7 +28,7 @@ export const GalleryCollection = () => {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="text-gray-400 max-w-2xl mx-auto"
           >
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
+            Capture os melhores momentos de suas viagens. Nossa galeria mostra a beleza e a emoção de explorar novos horizontes.
           </motion.p>
         </div>
 
