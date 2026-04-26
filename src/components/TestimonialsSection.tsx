@@ -1,6 +1,6 @@
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronLeft, ChevronRight, Star, ArrowUpRight } from "lucide-react";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 const testimonials = [
   {
@@ -23,7 +23,7 @@ const testimonials = [
     stars: 5,
     date: "August 2023",
     title: "Perfect romantic getaway",
-    text: "Everything was perfect. The tent was super comfortable and the view of the sunset was breathtaking. Highly recommended for couples."
+    text: "Everything was perfect. The tent was super comfortable and the view of the sunset was breathtaking. Highly recommended for couples who love nature."
   },
   {
     id: 3,
@@ -46,11 +46,30 @@ const testimonials = [
     date: "June 2023",
     title: "Simply magical",
     text: "The stargazer dome exceeded all expectations. Crystal clear views of the Milky Way. A truly premium glamping experience in every way."
+  },
+  {
+    id: 5,
+    author: "Sarah Johnson",
+    authorImage: "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=150&h=150&fit=crop",
+    accommodation: "Eco Cabin",
+    accommodationImage: "https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=150&h=150&fit=crop",
+    stars: 5,
+    date: "May 2023",
+    title: "Eco-friendly luxury",
+    text: "I loved the sustainability focus without compromising on luxury. The design is beautiful and the energy of the place is so refreshing."
   }
 ];
 
 export const TestimonialsSection = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
+  const [isMobile, setIsMobile] = useState(false);
+
+  useEffect(() => {
+    const checkMobile = () => setIsMobile(window.innerWidth < 1024);
+    checkMobile();
+    window.addEventListener('resize', checkMobile);
+    return () => window.removeEventListener('resize', checkMobile);
+  }, []);
 
   const next = () => {
     setCurrentIndex((prev) => (prev + 1) % testimonials.length);
@@ -60,149 +79,143 @@ export const TestimonialsSection = () => {
     setCurrentIndex((prev) => (prev - 1 + testimonials.length) % testimonials.length);
   };
 
-  const getVisibleIndices = () => {
-    const prev = (currentIndex - 1 + testimonials.length) % testimonials.length;
-    const nextIndex = (currentIndex + 1) % testimonials.length;
-    const afterNext = (currentIndex + 2) % testimonials.length;
-    return [prev, currentIndex, nextIndex, afterNext];
-  };
-
-  const visibleIndices = getVisibleIndices();
+  const cardWidth = isMobile ? 320 : 450;
+  const gap = 32;
+  const containerWidth = isMobile ? cardWidth : (cardWidth * 2 + gap);
 
   return (
-    <section className="relative w-full h-[800px] overflow-hidden flex flex-col justify-between py-20 px-8 lg:px-20">
-      {/* Background Image */}
+    <section className="relative w-full min-h-[850px] overflow-hidden flex flex-col pt-24 pb-16 px-6 lg:px-24">
+      {/* Background Image with Overlay */}
       <div 
-        className="absolute inset-0 z-0 bg-cover bg-center"
+        className="absolute inset-0 z-0 bg-cover bg-center transition-all duration-700"
         style={{ 
-          backgroundImage: 'url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?q=80&w=2070&auto=format&fit=crop")',
+          backgroundImage: 'url("https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?q=80&w=2066&auto=format&fit=crop")',
         }}
       >
-        <div className="absolute inset-0 bg-black/40 backdrop-blur-[2px]" />
+        <div className="absolute inset-0 bg-black/50" />
       </div>
 
-      {/* Header */}
-      <div className="relative z-10 flex flex-col lg:flex-row justify-between items-start gap-6">
-        <h2 className="text-white text-4xl lg:text-5xl font-serif max-w-xl leading-tight" style={{ fontFamily: "'Cormorant Garamond', serif" }}>
+      {/* Header Content */}
+      <div className="relative z-10 flex flex-col lg:flex-row justify-between items-start lg:items-center mb-16 gap-8">
+        <h2 className="text-white text-4xl lg:text-6xl font-serif max-w-2xl leading-[1.1]" style={{ fontFamily: "'Cormorant Garamond', serif" }}>
           We are improving and really appreciate your feedback
         </h2>
-        <a href="#" className="flex items-center gap-1 text-white text-sm uppercase tracking-widest font-semibold hover:underline">
-          Leave a review <ArrowUpRight size={18} />
+        <a href="#" className="flex items-center gap-2 text-white text-sm lg:text-base font-medium tracking-wider hover:opacity-80 transition-opacity border-b border-white/30 pb-1 group">
+          Leave a review <ArrowUpRight size={18} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
         </a>
       </div>
 
-      {/* Carousel */}
-      <div className="relative z-10 flex-grow mt-12 flex items-center justify-center overflow-visible">
-        <div className="relative w-full max-w-7xl h-[450px] flex items-center justify-center">
-          <AnimatePresence mode="popLayout">
-            <div className="flex gap-6 items-center justify-center w-full px-4">
-              {/* Desktop View (2 cards) or Mobile View (1 card) logic simplified by mapping */}
-              <div className="hidden lg:flex gap-8 items-center justify-center w-full">
-                {visibleIndices.map((idx, i) => {
-                  const isMain = i === 1 || i === 2;
-                  const testimonial = testimonials[idx];
-                  
-                  return (
-                    <motion.div
-                      key={`${idx}-${i}`}
-                      initial={{ opacity: 0, scale: 0.9, x: 50 }}
-                      animate={{ 
-                        opacity: isMain ? 1 : 0.4, 
-                        scale: isMain ? 1 : 0.9,
-                        x: 0,
-                        filter: isMain ? "blur(0px)" : "blur(4px)"
-                      }}
-                      exit={{ opacity: 0, scale: 0.9, x: -50 }}
-                      transition={{ duration: 0.5, ease: "easeInOut" }}
-                      className={`relative shrink-0 w-[450px] bg-white rounded-[40px] p-10 shadow-2xl flex flex-col gap-6 ${!isMain ? 'pointer-events-none' : ''}`}
-                    >
-                      {/* Card Header */}
+      {/* Carousel Container */}
+      <div className="relative z-10 flex-grow flex items-center justify-center">
+        <div className="relative w-full max-w-7xl">
+          {/* Main Slider Area */}
+          <div className="overflow-visible flex justify-center items-center">
+            <div 
+              className="flex gap-8 transition-transform duration-500 ease-out"
+              style={{ 
+                transform: `translateX(calc(50% - ${currentIndex * (cardWidth + gap) + (cardWidth + (isMobile ? 0 : gap/2)) / 2}px))`
+              }}
+            >
+              {testimonials.map((testimonial, index) => {
+                const isActive = index === currentIndex || (!isMobile && index === (currentIndex + 1) % testimonials.length);
+                
+                return (
+                  <div
+                    key={testimonial.id}
+                    className="transition-all duration-500 shrink-0"
+                    style={{ 
+                      width: `${cardWidth}px`,
+                      opacity: isActive ? 1 : 0.4,
+                      filter: isActive ? "blur(0px)" : "blur(4px)",
+                      transform: isActive ? "scale(1)" : "scale(0.92)"
+                    }}
+                  >
+                    <div className="bg-white rounded-[40px] p-10 lg:p-12 shadow-2xl h-full flex flex-col gap-8 min-h-[420px]">
+                      {/* Card Top: Author and Accommodation */}
                       <div className="flex justify-between items-start">
                         <div className="flex items-center gap-4">
-                          <img src={testimonial.authorImage} alt={testimonial.author} className="w-14 h-14 rounded-full object-cover" />
-                          <div className="flex flex-col">
-                            <span className="font-bold text-slate-900">{testimonial.author}</span>
+                          <div className="w-14 h-14 rounded-full overflow-hidden border-2 border-slate-50 shadow-sm">
+                            <img src={testimonial.authorImage} alt="" className="w-full h-full object-cover" />
                           </div>
+                          <span className="font-bold text-slate-900 text-lg leading-tight">{testimonial.author}</span>
                         </div>
-                        <div className="flex items-center gap-3">
+                        <div className="flex items-center gap-3 bg-slate-50/50 p-2 rounded-2xl">
                           <div className="flex flex-col items-end">
-                            <span className="text-xs text-slate-400 font-semibold">{testimonial.accommodation}</span>
+                            <span className="text-[10px] uppercase tracking-wider text-slate-400 font-bold leading-none mb-1">Accommodation</span>
+                            <span className="text-xs text-slate-700 font-semibold line-clamp-1">{testimonial.accommodation.split(' - ')[0]}</span>
                           </div>
-                          <img src={testimonial.accommodationImage} alt={testimonial.accommodation} className="w-12 h-12 rounded-2xl object-cover" />
+                          <div className="w-11 h-11 rounded-xl overflow-hidden shadow-sm">
+                            <img src={testimonial.accommodationImage} alt="" className="w-full h-full object-cover" />
+                          </div>
                         </div>
                       </div>
 
-                      {/* Content */}
-                      <div className="flex flex-col gap-4">
-                        <div className="flex items-center gap-2">
-                          <div className="flex text-yellow-400">
+                      {/* Card Middle: Rating and Date */}
+                      <div className="flex flex-col gap-5">
+                        <div className="flex items-center gap-3">
+                          <div className="flex text-amber-400">
                             {[...Array(5)].map((_, i) => (
-                              <Star key={i} size={16} fill="currentColor" />
+                              <Star key={i} size={18} fill="currentColor" strokeWidth={0} />
                             ))}
                           </div>
-                          <span className="text-sm text-slate-400 font-medium">{testimonial.date}</span>
+                          <div className="h-1 w-1 rounded-full bg-slate-300" />
+                          <span className="text-sm text-slate-400 font-semibold uppercase tracking-wide">{testimonial.date}</span>
                         </div>
-                        <h3 className="text-xl font-bold text-slate-900">"{testimonial.title}"</h3>
-                        <p className="text-slate-600 leading-relaxed line-clamp-3">
-                          {testimonial.text}
-                        </p>
+
+                        {/* Card Bottom: Review Content */}
+                        <div className="flex flex-col gap-3">
+                          <h3 className="text-2xl font-extrabold text-slate-900 tracking-tight leading-tight">
+                            "{testimonial.title}"
+                          </h3>
+                          <p className="text-slate-600 leading-relaxed text-base">
+                            {testimonial.text}
+                          </p>
+                        </div>
                       </div>
-                    </motion.div>
-                  );
-                })}
-              </div>
-
-              {/* Mobile View */}
-              <div className="lg:hidden flex items-center justify-center w-full">
-                <motion.div
-                  key={currentIndex}
-                  initial={{ opacity: 0, x: 100 }}
-                  animate={{ opacity: 1, x: 0 }}
-                  exit={{ opacity: 0, x: -100 }}
-                  className="w-full max-w-sm bg-white rounded-[40px] p-8 shadow-2xl flex flex-col gap-6"
-                >
-                  <div className="flex justify-between items-start">
-                    <div className="flex items-center gap-3">
-                      <img src={testimonials[currentIndex].authorImage} alt="" className="w-12 h-12 rounded-full object-cover" />
-                      <span className="font-bold text-slate-900 text-sm">{testimonials[currentIndex].author}</span>
                     </div>
-                    <img src={testimonials[currentIndex].accommodationImage} alt="" className="w-10 h-10 rounded-xl object-cover" />
                   </div>
-                  <div className="flex flex-col gap-3">
-                    <div className="flex text-yellow-400">
-                      {[...Array(5)].map((_, i) => <Star key={i} size={14} fill="currentColor" />)}
-                    </div>
-                    <h3 className="font-bold text-slate-900">"{testimonials[currentIndex].title}"</h3>
-                    <p className="text-slate-600 text-sm leading-relaxed">{testimonials[currentIndex].text}</p>
-                  </div>
-                </motion.div>
-              </div>
+                );
+              })}
             </div>
-          </AnimatePresence>
+          </div>
 
-          {/* Navigation Arrows */}
-          <button 
-            onClick={prev}
-            className="absolute -left-4 lg:left-0 z-20 w-12 h-12 rounded-full bg-white flex items-center justify-center shadow-lg text-slate-900 hover:scale-110 transition-transform"
+          {/* Navigation Arrows - Circular White, positioned at edges of center cards */}
+          <div 
+            className="absolute top-1/2 -translate-y-1/2 z-20 w-full flex justify-between pointer-events-none px-4"
+            style={{ 
+              maxWidth: isMobile ? '100%' : `${containerWidth + 80}px`,
+              left: '50%',
+              transform: 'translate(-50%, -50%)'
+            }}
           >
-            <ChevronLeft size={24} />
-          </button>
-          <button 
-            onClick={next}
-            className="absolute -right-4 lg:right-0 z-20 w-12 h-12 rounded-full bg-white flex items-center justify-center shadow-lg text-slate-900 hover:scale-110 transition-transform"
-          >
-            <ChevronRight size={24} />
-          </button>
+            <button 
+              onClick={prev}
+              className="w-14 h-14 rounded-full bg-white flex items-center justify-center shadow-xl text-slate-900 hover:scale-110 active:scale-95 transition-all pointer-events-auto"
+              aria-label="Previous review"
+            >
+              <ChevronLeft size={28} />
+            </button>
+            <button 
+              onClick={next}
+              className="w-14 h-14 rounded-full bg-white flex items-center justify-center shadow-xl text-slate-900 hover:scale-110 active:scale-95 transition-all pointer-events-auto"
+              aria-label="Next review"
+            >
+              <ChevronRight size={28} />
+            </button>
+          </div>
         </div>
       </div>
 
       {/* Pagination Dots */}
-      <div className="relative z-10 flex justify-center gap-2 mt-8">
+      <div className="relative z-10 flex justify-center items-center gap-3 mt-12">
         {testimonials.map((_, i) => (
           <button
             key={i}
             onClick={() => setCurrentIndex(i)}
-            className={`w-2 h-2 rounded-full transition-all ${currentIndex === i ? 'bg-white w-6' : 'bg-white/40'}`}
+            className={`transition-all duration-300 rounded-full h-2 ${
+              currentIndex === i ? 'bg-white w-8' : 'bg-white/30 w-2 hover:bg-white/50'
+            }`}
+            aria-label={`Go to slide ${i + 1}`}
           />
         ))}
       </div>
