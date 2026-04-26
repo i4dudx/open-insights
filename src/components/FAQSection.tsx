@@ -31,7 +31,7 @@ const FAQItem = ({ question, answer }: { question: string; answer: string }) => 
 
   return (
     <div 
-      className="bg-white rounded-[2rem] p-6 lg:p-8 cursor-pointer shadow-sm transition-all duration-300"
+      className="bg-gray-50 border border-gray-100 rounded-[2rem] p-6 lg:p-8 cursor-pointer shadow-sm transition-all duration-300 hover:shadow-md"
       onClick={() => setIsOpen(!isOpen)}
     >
       <div className="flex items-center gap-4 lg:gap-6">
