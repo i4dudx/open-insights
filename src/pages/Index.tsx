@@ -100,19 +100,19 @@ const Index = () => {
           >
             {/* Eyebrow */}
             <p className="text-white font-semibold tracking-[0.3em] text-sm mb-8 uppercase">
-              Travel &amp; Tour Business
+              Negócio de Viagens e Turismo
             </p>
 
             {/* Headline - Serif */}
             <h1 className="font-serif text-white text-6xl md:text-8xl lg:text-[9rem] leading-[1.05] mb-16 font-normal">
-              Great Tour &amp; Journey<br />
-              Begins With Us !!
+              Sua Grande Jornada<br />
+              Começa Conosco !!
             </h1>
 
             {/* Description + Social Proof Row */}
             <div className="grid lg:grid-cols-2 gap-12 items-center mb-12">
               <p className="text-white/80 text-base lg:text-lg leading-relaxed max-w-md">
-                Commodo natoque nihil netus expedita odit unde erat cum fuga habitant culpa, eros, id ut corporis! Nostra taciti, dolorem urna, felis dapibus, delectus quasi, cubilia, risus dolorum faucibus excepturi.
+                Sua próxima aventura começa aqui. Oferecemos as melhores experiências de viagem com conforto e segurança para você e sua família explorarem o mundo.
               </p>
 
               {/* Social Proof */}
