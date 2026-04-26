@@ -56,7 +56,7 @@ export const Footer = () => {
                 </div>
                 <div>
                   <p className="text-white/60 text-xs uppercase tracking-widest font-bold mb-0.5">Número de Telefone</p>
-                  <p className="text-xl font-medium">+254-890-0055</p>
+                  <p className="text-xl font-medium">81- 982296400</p>
                 </div>
               </div>
               <div className="flex items-center gap-5 group cursor-pointer">
