@@ -19,9 +19,9 @@ export const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-16 lg:gap-24">
           {/* Column 1: About Company */}
           <div className="space-y-8">
-            <h3 className="text-3xl font-serif font-bold tracking-tight text-white">About Company</h3>
+            <h3 className="text-3xl font-serif font-bold tracking-tight text-white">Sobre a Empresa</h3>
             <p className="text-white/70 leading-relaxed font-light text-lg">
-              Travein is your ultimate travel companion, dedicated to crafting unforgettable journeys and seamless experiences. We believe every trip is a story waiting to be told.
+              A Travin é sua companheira de viagem definitiva, dedicada a criar jornadas inesquecíveis e experiências perfeitas. Acreditamos que cada viagem é uma história esperando para ser contada.
             </p>
             <div className="flex gap-4">
               {[
@@ -45,9 +45,9 @@ export const Footer = () => {
 
           {/* Column 2: Customer Support */}
           <div className="space-y-8">
-            <h3 className="text-3xl font-serif font-bold tracking-tight text-white">Customer Support</h3>
+            <h3 className="text-3xl font-serif font-bold tracking-tight text-white">Suporte ao Cliente</h3>
             <p className="text-white/70 leading-relaxed font-light text-lg">
-              Our dedicated support team is available around the clock to ensure your travels are smooth and worry-free.
+              Nossa dedicada equipe de suporte está disponível 24 horas por dia para garantir que suas viagens sejam tranquilas e sem preocupações.
             </p>
             <div className="space-y-6">
               <div className="flex items-center gap-5 group cursor-pointer">
@@ -55,7 +55,7 @@ export const Footer = () => {
                   <Phone size={20} />
                 </div>
                 <div>
-                  <p className="text-white/60 text-xs uppercase tracking-widest font-bold mb-0.5">Phone Number</p>
+                  <p className="text-white/60 text-xs uppercase tracking-widest font-bold mb-0.5">Número de Telefone</p>
                   <p className="text-xl font-medium">+254-890-0055</p>
                 </div>
               </div>
@@ -64,8 +64,8 @@ export const Footer = () => {
                   <Mail size={20} />
                 </div>
                 <div>
-                  <p className="text-white/60 text-xs uppercase tracking-widest font-bold mb-0.5">Email Address</p>
-                  <p className="text-xl font-medium">xyz@yourdomain.com</p>
+                  <p className="text-white/60 text-xs uppercase tracking-widest font-bold mb-0.5">Endereço de E-mail</p>
+                  <p className="text-xl font-medium">contato@travin.com</p>
                 </div>
               </div>
             </div>
@@ -73,18 +73,18 @@ export const Footer = () => {
 
           {/* Column 3: Get Updates & More */}
           <div className="space-y-8">
-            <h3 className="text-3xl font-serif font-bold tracking-tight text-white">Get Updates & More</h3>
+            <h3 className="text-3xl font-serif font-bold tracking-tight text-white">Receba Atualizações</h3>
             <p className="text-white/70 leading-relaxed font-light text-lg">
-              Join our community and get a <span className="text-white font-bold underline decoration-white/30 underline-offset-4">15% discount</span> on your next adventure when you sign up today.
+              Junte-se à nossa comunidade e ganhe <span className="text-white font-bold underline decoration-white/30 underline-offset-4">15% de desconto</span> em sua próxima aventura ao se inscrever hoje.
             </p>
             <div className="space-y-4">
               <input 
                 type="email" 
-                placeholder="Your email address.." 
+                placeholder="Seu endereço de e-mail.." 
                 className="w-full px-7 py-5 rounded-full bg-white text-gray-900 focus:outline-none focus:ring-4 focus:ring-white/20 placeholder:text-gray-400 transition-all text-lg"
               />
               <Button className="w-full bg-transparent border border-white/60 hover:bg-white hover:text-[#2563eb] rounded-full py-8 text-base font-black tracking-widest transition-all uppercase shadow-lg hover:shadow-white/10">
-                SIGN UP NOW
+                INSCREVA-SE AGORA
               </Button>
             </div>
           </div>
@@ -95,12 +95,18 @@ export const Footer = () => {
       <div className="bg-[#1e40af] relative z-10 border-t border-white/10">
         <div className="max-w-7xl mx-auto px-6 py-10 flex flex-col lg:flex-row justify-between items-center gap-8 text-center lg:text-left">
           <p className="text-white/60 text-base tracking-wide">
-            Copyright © 2024 <span className="font-bold text-white uppercase tracking-tighter">Travein</span>. All right reserved.
+            Copyright © 2024 <span className="font-bold text-white uppercase tracking-tighter">Travin</span>. Todos os direitos reservados.
           </p>
           <div className="flex flex-wrap justify-center gap-x-10 gap-y-4 text-white/60 text-sm font-semibold uppercase tracking-widest">
-            {['Privacy Policy', 'About us', 'Support', 'Faq', 'Terms & Conditions'].map((link) => (
-              <a key={link} href="#" className="hover:text-white transition-colors relative group">
-                {link}
+            {[
+              { label: 'Política de Privacidade', key: 'Privacy Policy' },
+              { label: 'Sobre nós', key: 'About us' },
+              { label: 'Suporte', key: 'Support' },
+              { label: 'FAQ', key: 'Faq' },
+              { label: 'Termos e Condições', key: 'Terms & Conditions' }
+            ].map((link) => (
+              <a key={link.key} href="#" className="hover:text-white transition-colors relative group">
+                {link.label}
                 <span className="absolute -bottom-1.5 left-0 w-0 h-0.5 bg-white transition-all duration-300 group-hover:w-full" />
               </a>
             ))}
