@@ -65,11 +65,11 @@ const BlogArchive = () => {
         <div className="hidden lg:flex items-center gap-8 bg-white/5 backdrop-blur-md border border-white/10 rounded-full px-10 py-4">
           <Link to="/" className="text-white/90 hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Início</Link>
           <Link to="/about" className="text-white/90 hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Sobre Nós</Link>
-          <a href="#" className="text-white/90 hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</a>
-          <a href="#" className="text-blue-400 text-sm font-bold tracking-wider uppercase flex items-center gap-1">
+          <Link to="/" className="text-white/90 hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</Link>
+          <Link to="/blog" className="text-blue-400 text-sm font-bold tracking-wider uppercase flex items-center gap-1">
             Blog <ChevronDown size={14} />
-          </a>
-          <a href="#" className="text-white/90 hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Contato</a>
+          </Link>
+          <Link to="/" className="text-white/90 hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Contato</Link>
         </div>
 
         <div className="hidden lg:flex items-center gap-3">
