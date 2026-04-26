@@ -62,7 +62,7 @@ export const VirtualAssistant = () => {
       return "Temos roteiros incríveis para diversos destinos! Qual região você tem interesse em explorar?";
     }
     if (lowerInput.includes("preço") || lowerInput.includes("valor") || lowerInput.includes("quanto")) {
-      return "Os valores variam de acordo com o destino e duração. Você pode conferir nossos pacotes populares na página inicial ou me dizer um destino específico!";
+      return "Os valores variam de acordo com o destino e duração. Você pode conferir nossos destinos populares na página inicial ou me dizer um destino específico!";
     }
     if (lowerInput.includes("ajuda") || lowerInput.includes("contato")) {
       return "Você pode entrar em contato conosco pelo telefone (11) 9999-9999 ou através do nosso formulário de contato abaixo.";
