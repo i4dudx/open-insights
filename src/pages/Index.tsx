@@ -81,14 +81,115 @@ const Index = () => {
       {/* Featured Trio + Stats Section */}
       <section className="relative bg-[#020617] pt-12 lg:pt-20 pb-24 overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 lg:px-12">
-...
+          {/* Three arched images */}
+          <div className="relative flex items-end justify-center gap-4 lg:gap-8 mb-[-80px] lg:mb-[-120px] z-20">
+            {/* Left arched image */}
+            <motion.div
+              initial={{ opacity: 0, y: 60 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.1, duration: 0.8 }}
+              className="relative w-[22%] aspect-[3/4] hidden md:block"
+              style={{ borderTopLeftRadius: "9999px", borderTopRightRadius: "9999px", borderBottomLeftRadius: "1.5rem", borderBottomRightRadius: "1.5rem" }}
+            >
+              <div className="absolute inset-0 p-2 bg-[#020617]" style={{ borderTopLeftRadius: "9999px", borderTopRightRadius: "9999px", borderBottomLeftRadius: "1.5rem", borderBottomRightRadius: "1.5rem" }}>
+                <img
+                  src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&q=80&w=800"
+                  alt="Japanese pagoda temple"
+                  className="w-full h-full object-cover"
+                  style={{ borderTopLeftRadius: "9999px", borderTopRightRadius: "9999px", borderBottomLeftRadius: "1rem", borderBottomRightRadius: "1rem" }}
+                />
+              </div>
+            </motion.div>
+
+            {/* Center main arched image */}
+            <motion.div
+              initial={{ opacity: 0, y: 80 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.2, duration: 0.9 }}
+              className="relative w-full md:w-[36%] aspect-[3/4] group"
+              style={{ borderTopLeftRadius: "9999px", borderTopRightRadius: "9999px", borderBottomLeftRadius: "2rem", borderBottomRightRadius: "2rem" }}
+            >
+              <div
+                className="absolute inset-0 p-2 bg-[#020617]"
+                style={{ borderTopLeftRadius: "9999px", borderTopRightRadius: "9999px", borderBottomLeftRadius: "2rem", borderBottomRightRadius: "2rem" }}
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1501555088652-021faa106b9b?auto=format&fit=crop&q=80&w=1200"
+                  alt="Adventure couple with backpacks"
+                  className="w-full h-full object-cover"
+                  style={{ borderTopLeftRadius: "9999px", borderTopRightRadius: "9999px", borderBottomLeftRadius: "1.5rem", borderBottomRightRadius: "1.5rem" }}
+                />
+              </div>
+              {/* Play button */}
+              <button
+                aria-label="Play video"
+                className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-20 h-20 bg-white rounded-full flex items-center justify-center shadow-2xl transition-transform hover:scale-110 active:scale-95 z-10"
+              >
+                <Play size={28} className="text-[#2563eb] ml-1" fill="currentColor" strokeWidth={0} />
+              </button>
+            </motion.div>
+
+            {/* Right arched image */}
+            <motion.div
+              initial={{ opacity: 0, y: 60 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.3, duration: 0.8 }}
+              className="relative w-[22%] aspect-[3/4] hidden md:block"
+              style={{ borderTopLeftRadius: "9999px", borderTopRightRadius: "9999px", borderBottomLeftRadius: "1.5rem", borderBottomRightRadius: "1.5rem" }}
+            >
+              <div className="absolute inset-0 p-2 bg-[#020617]" style={{ borderTopLeftRadius: "9999px", borderTopRightRadius: "9999px", borderBottomLeftRadius: "1.5rem", borderBottomRightRadius: "1.5rem" }}>
+                <img
+                  src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&q=80&w=800"
+                  alt="Eiffel Tower in Paris"
+                  className="w-full h-full object-cover"
+                  style={{ borderTopLeftRadius: "9999px", borderTopRightRadius: "9999px", borderBottomLeftRadius: "1rem", borderBottomRightRadius: "1rem" }}
+                />
+              </div>
+            </motion.div>
+          </div>
+
+          {/* Stats blue bar */}
+          <motion.div
+            initial={{ opacity: 0, y: 40 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8 }}
+            className="relative z-10 bg-[#2563eb] rounded-[2rem] px-8 lg:px-16 py-10 lg:py-12 grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-0"
+          >
+            {/* Best Experiences */}
+            <div className="flex items-center gap-6 md:pl-4 lg:pl-8">
+              <CircularStat value={90} />
+              <div>
+                <h3 className="font-serif text-white text-3xl lg:text-4xl mb-2">Melhores Experiências</h3>
+                <p className="text-white/85 text-sm lg:text-base leading-relaxed max-w-xs">
+                  Proporcionamos momentos inesquecíveis em cada destino que você escolher.
+                </p>
+              </div>
+            </div>
+
+            {/* Affordable Price */}
+            <div className="flex items-center gap-6 md:justify-end md:pr-4 lg:pr-8">
+              <CircularStat value={95} />
+              <div>
+                <h3 className="font-serif text-white text-3xl lg:text-4xl mb-2">Preços Acessíveis</h3>
+                <p className="text-white/85 text-sm lg:text-base leading-relaxed max-w-xs">
+                  Oferecemos os melhores pacotes com custos que cabem no seu orçamento.
+                </p>
+              </div>
+            </div>
+          </motion.div>
+        </div>
+      </section>
+
       {/* Popular Packages Section */}
       <PopularPackages />
 
       {/* Choose Your Trip Section */}
       <TripSearch />
     </div>
-
   );
 };
 
