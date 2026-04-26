@@ -75,9 +75,10 @@ const Index = () => {
           className="lg:hidden absolute top-24 left-6 right-6 z-50 bg-[#020617]/95 backdrop-blur-xl p-8 rounded-3xl border border-white/10 shadow-2xl"
         >
           <div className="flex flex-col gap-6 text-center">
-            {["Início", "Sobre Nós", "Destinos", "Páginas", "Blog", "Contato"].map((item) => (
-              <Link key={item} to={item === "Sobre Nós" ? "/about" : "/"} className="text-white text-lg font-semibold uppercase tracking-wider">{item}</Link>
-            ))}
+            {["Início", "Sobre Nós", "Destinos", "Páginas", "Blog", "Contato"].map((item) => {
+              const to = item === "Sobre Nós" ? "/about" : item === "Blog" ? "/blog" : "/";
+              return <Link key={item} to={to} className="text-white text-lg font-semibold uppercase tracking-wider">{item}</Link>
+            })}
             <Button className="bg-[#2563eb] hover:bg-blue-700 w-full rounded-md py-6 text-sm font-bold uppercase tracking-wider">Reserve Agora</Button>
           </div>
         </motion.div>
