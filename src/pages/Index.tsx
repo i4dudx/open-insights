@@ -5,6 +5,7 @@ import { useState } from "react";
 import { PopularPackages } from "@/components/PopularPackages";
 import { TravelHero } from "@/components/TravelHero";
 import { TripSearch } from "@/components/TripSearch";
+import { TourCategories } from "@/components/TourCategories";
 import { Footer } from "@/components/Footer";
 
 const Index = () => {
@@ -87,6 +88,7 @@ const Index = () => {
 
       {/* Choose Your Trip Section */}
       <TripSearch />
+      <TourCategories />
       
       <Footer />
     </div>
