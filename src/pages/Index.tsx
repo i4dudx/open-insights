@@ -133,13 +133,13 @@ const Index = () => {
                 <div className="flex flex-col">
                   <div className="flex items-baseline gap-2">
                     <span className="text-white font-bold text-3xl">25k+</span>
-                    <span className="text-white font-semibold text-base">Happy Customers</span>
+                    <span className="text-white font-semibold text-base">Clientes Felizes</span>
                   </div>
                   <div className="flex items-center gap-2 mt-1">
                     <div className="flex text-yellow-400">
                       {[1, 2, 3, 4, 5].map((s) => <Star key={s} size={16} fill="currentColor" strokeWidth={0} />)}
                     </div>
-                    <span className="text-white/80 text-sm">(Positive Reviews)</span>
+                    <span className="text-white/80 text-sm">(Avaliações Positivas)</span>
                   </div>
                 </div>
               </div>
