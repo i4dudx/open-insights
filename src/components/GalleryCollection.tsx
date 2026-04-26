@@ -67,7 +67,7 @@ export const GalleryCollection = () => {
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            className="relative rounded-2xl overflow-hidden flex flex-col min-h-[550px] bg-blue-600"
+            className="relative rounded-2xl overflow-hidden flex flex-col min-h-[550px] bg-[#2563eb]"
           >
             {/* Top Image */}
             <div className="h-1/2 overflow-hidden relative">
@@ -87,15 +87,15 @@ export const GalleryCollection = () => {
             </div>
 
             {/* Bottom Content with Wave */}
-            <div className="relative flex-1 flex flex-col items-center justify-center p-8 text-center bg-blue-600">
+            <div className="relative flex-1 flex flex-col items-center justify-center p-8 text-center bg-[#2563eb]">
               {/* Wave Divider SVG */}
-              <div className="absolute top-0 left-0 w-full -translate-y-full">
+              <div className="absolute top-0 left-0 w-full -translate-y-[99%]">
                 <svg
                   viewBox="0 0 500 150"
                   preserveAspectRatio="none"
-                  className="w-full h-16 fill-blue-600"
+                  className="w-full h-20 fill-[#2563eb]"
                 >
-                  <path d="M0,50 C150,150 350,0 500,50 L500,150 L0,150 Z"></path>
+                  <path d="M0,80 C150,180 350,0 500,80 L500,150 L0,150 Z"></path>
                 </svg>
               </div>
               
