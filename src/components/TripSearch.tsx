@@ -32,7 +32,7 @@ export const TripSearch = () => {
               viewport={{ once: true }}
               className="text-white text-xs md:text-sm font-bold tracking-[0.4em] uppercase mb-8 block"
             >
-              CHOOSE YOUR TRIP
+              ESCOLHA SUA VIAGEM
             </motion.span>
 
             <motion.h2 
@@ -42,7 +42,7 @@ export const TripSearch = () => {
               transition={{ delay: 0.1 }}
               className="text-white text-5xl md:text-8xl font-serif mb-10 leading-[1.1]"
             >
-              Start Your Vacation Now
+              Comece Suas Férias Agora
             </motion.h2>
 
             <motion.p 
@@ -52,7 +52,7 @@ export const TripSearch = () => {
               transition={{ delay: 0.2 }}
               className="text-white/90 text-lg md:text-xl leading-loose max-w-3xl mx-auto font-light"
             >
-              Minim malesuada nullam, dapibus netus morbi, parturient! Ullamco. Commodi pede porta, mauris expedita dolore.
+              Descubra o mundo conosco. Oferecemos as melhores opções de viagens personalizadas para você e sua família aproveitarem cada momento.
             </motion.p>
           </div>
         </div>
