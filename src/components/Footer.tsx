@@ -65,7 +65,7 @@ export const Footer = () => {
                 </div>
                 <div>
                   <p className="text-white/60 text-xs uppercase tracking-widest font-bold mb-0.5">Endereço de E-mail</p>
-                  <p className="text-xl font-medium">contato@travin.com</p>
+                  <p className="text-xl font-medium">CONTATO@PARADISETURISMO.COM.BR</p>
                 </div>
               </div>
             </div>
