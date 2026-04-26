@@ -1,0 +1,142 @@
+import { motion } from "framer-motion";
+
+export const GalleryCollection = () => {
+  return (
+    <section className="bg-[#020617] py-24 px-6 md:px-12">
+      <div className="max-w-[1400px] mx-auto">
+        {/* Header */}
+        <div className="text-center mb-16">
+          <motion.span
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5 }}
+            className="text-blue-500 font-bold tracking-widest text-sm uppercase mb-3 block"
+          >
+            IMAGE GALLERY
+          </motion.span>
+          <motion.h2
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.1 }}
+            className="text-4xl md:text-5xl font-bold text-white mb-6"
+          >
+            Gallery Collection
+          </motion.h2>
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.2 }}
+            className="text-gray-400 max-w-2xl mx-auto"
+          >
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
+          </motion.p>
+        </div>
+
+        {/* Grid Layout */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          {/* Column 1: Left */}
+          <div className="flex flex-col gap-6">
+            <motion.div
+              initial={{ opacity: 0, scale: 0.95 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5 }}
+              className="rounded-2xl overflow-hidden h-64"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&q=80"
+                alt="Travel"
+                className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
+              />
+            </motion.div>
+            <motion.div
+              initial={{ opacity: 0, scale: 0.95 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5, delay: 0.1 }}
+              className="rounded-2xl overflow-hidden h-64"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&q=80"
+                alt="Nature"
+                className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
+              />
+            </motion.div>
+          </div>
+
+          {/* Column 2: Center (Promo Card) */}
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6 }}
+            className="relative rounded-2xl overflow-hidden flex flex-col min-h-[550px] bg-[#2563eb]"
+          >
+            {/* Top Image */}
+            <div className="h-1/2 overflow-hidden relative">
+              <img
+                src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&q=80"
+                alt="Landscape"
+                className="w-full h-full object-cover"
+              />
+              {/* Overlay Text */}
+              <div className="absolute inset-0 flex items-center justify-center">
+                <div className="border-2 border-dashed border-white/60 p-6 md:p-8 backdrop-blur-sm">
+                  <span className="text-white text-2xl md:text-3xl font-black tracking-tighter">
+                    GET UPTO 15% OFF
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            {/* Bottom Content with Wave */}
+            <div className="relative flex-1 flex flex-col items-center justify-center p-8 text-center bg-[#2563eb]">
+              {/* Wave Divider SVG */}
+              <div className="absolute top-0 left-0 w-full -translate-y-[99%]">
+                <svg
+                  viewBox="0 0 500 150"
+                  preserveAspectRatio="none"
+                  className="w-full h-20 fill-[#2563eb]"
+                >
+                  <path d="M0,80 C150,180 350,0 500,80 L500,150 L0,150 Z"></path>
+                </svg>
+              </div>
+              
+              <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">
+                Stay & Enjoy Holiday !!
+              </h3>
+              <p className="text-white/80 text-sm max-w-xs">
+                Book your dream vacation now and experience the world like never before.
+              </p>
+            </div>
+          </motion.div>
+
+          {/* Column 3: Right */}
+          <div className="flex flex-col gap-6">
+            <motion.div
+              initial={{ opacity: 0, scale: 0.95 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5, delay: 0.2 }}
+              className="rounded-2xl overflow-hidden h-[360px]"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80"
+                alt="Diving"
+                className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
+              />
+            </motion.div>
+            <motion.div
+              initial={{ opacity: 0, scale: 0.95 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5, delay: 0.3 }}
+              className="rounded-2xl overflow-hidden h-[172px]"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1528181304800-2f140819898f?auto=format&fit=crop&q=80"
+                alt="Temple"
+                className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
+              />
+            </motion.div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};

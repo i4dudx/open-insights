@@ -6,6 +6,7 @@ import { PopularPackages } from "@/components/PopularPackages";
 import { TravelHero } from "@/components/TravelHero";
 import { TripSearch } from "@/components/TripSearch";
 import { TourCategories } from "@/components/TourCategories";
+import { GalleryCollection } from "@/components/GalleryCollection";
 import { Footer } from "@/components/Footer";
 
 const Index = () => {
@@ -89,6 +90,7 @@ const Index = () => {
       {/* Choose Your Trip Section */}
       <TripSearch />
       <TourCategories />
+      <GalleryCollection />
       
       <Footer />
     </div>
