@@ -44,7 +44,7 @@ export const PopularPackages = () => {
             viewport={{ once: true }}
             className="text-white text-5xl md:text-6xl font-serif mb-6"
           >
-            Offering Best Packages
+            Oferecendo os Melhores Pacotes
           </motion.h2>
           <motion.p 
             initial={{ opacity: 0, y: 20 }}
@@ -53,7 +53,7 @@ export const PopularPackages = () => {
             transition={{ delay: 0.1 }}
             className="text-white/60 max-w-2xl mx-auto text-lg leading-relaxed"
           >
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.
+            Planeje sua próxima aventura conosco e descubra destinos incríveis ao redor do mundo com o melhor conforto e segurança.
           </motion.p>
         </div>
 
