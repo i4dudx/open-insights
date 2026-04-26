@@ -257,9 +257,9 @@ const Index = () => {
             <div className="flex items-center gap-6 md:justify-end md:pr-4 lg:pr-8">
               <CircularStat value={95} />
               <div>
-                <h3 className="font-serif text-white text-3xl lg:text-4xl mb-2">Affordable Price</h3>
+                <h3 className="font-serif text-white text-3xl lg:text-4xl mb-2">Preços Acessíveis</h3>
                 <p className="text-white/85 text-sm lg:text-base leading-relaxed max-w-xs">
-                  Magnis facilisis quis. Uidem urna aliquip pede init.
+                  Oferecemos os melhores pacotes com custos que cabem no seu orçamento.
                 </p>
               </div>
             </div>
