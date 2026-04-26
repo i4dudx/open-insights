@@ -1,5 +1,6 @@
 import { User, Clock } from "lucide-react";
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 
 const blogs = [
   {
@@ -68,29 +69,31 @@ export const RecentBlogs = () => {
               transition={{ delay: index * 0.1 }}
               className="group"
             >
-              <div className="overflow-hidden rounded-2xl mb-6">
-                <img
-                  src={blog.image}
-                  alt={blog.title}
-                  className="w-full aspect-[4/3] object-cover transition-transform duration-500 group-hover:scale-110 group-hover:brightness-110"
-                />
-              </div>
-              
-              <div className="flex items-center gap-4 text-sm text-blue-400/80 mb-4">
-                <div className="flex items-center gap-1.5">
-                  <User size={14} />
-                  <span>por {blog.author}</span>
+              <Link to={`/blog/${blog.id}`}>
+                <div className="overflow-hidden rounded-2xl mb-6">
+                  <img
+                    src={blog.image}
+                    alt={blog.title}
+                    className="w-full aspect-[4/3] object-cover transition-transform duration-500 group-hover:scale-110 group-hover:brightness-110"
+                  />
                 </div>
-                <div className="w-[1px] h-3 bg-gray-700" />
-                <div className="flex items-center gap-1.5">
-                  <Clock size={14} />
-                  <span>{blog.date}</span>
+                
+                <div className="flex items-center gap-4 text-sm text-blue-400/80 mb-4">
+                  <div className="flex items-center gap-1.5">
+                    <User size={14} />
+                    <span>por {blog.author}</span>
+                  </div>
+                  <div className="w-[1px] h-3 bg-gray-700" />
+                  <div className="flex items-center gap-1.5">
+                    <Clock size={14} />
+                    <span>{blog.date}</span>
+                  </div>
                 </div>
-              </div>
 
-              <h3 className="text-white text-xl lg:text-2xl font-semibold font-serif leading-tight group-hover:text-blue-400 transition-colors cursor-pointer">
-                {blog.title}
-              </h3>
+                <h3 className="text-white text-xl lg:text-2xl font-semibold font-serif leading-tight group-hover:text-blue-400 transition-colors cursor-pointer">
+                  {blog.title}
+                </h3>
+              </Link>
             </motion.div>
           ))}
         </div>
