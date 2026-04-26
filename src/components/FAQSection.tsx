@@ -6,7 +6,7 @@ import { Button } from "./ui/button";
 const faqData = [
   {
     question: "O que é a Travein? O que vocês oferecem?",
-    answer: "A Travein é uma agência de viagens premium dedicada a criar jornadas inesquecíveis e experiências personalizadas. Oferecemos pacotes exclusivos, suporte completo e serviços de alto padrão para garantir sua viagem dos sonhos."
+    answer: "A Travein é uma agência de viagens premium dedicada a criar jornadas inesquecíveis e experiências personalizadas. Oferecemos destinos exclusivos, suporte completo e serviços de alto padrão para garantir sua viagem dos sonhos."
   },
   {
     question: "O que preciso levar para as férias?",
@@ -14,7 +14,7 @@ const faqData = [
   },
   {
     question: "Animais de estimação são permitidos nas viagens?",
-    answer: "Depende do destino e do pacote escolhido! Muitos de nossos parceiros são pet-friendly. Pedimos que nos informe seu interesse para que possamos selecionar as melhores opções para você e seu amigo peludo."
+    answer: "Depende do destino escolhido! Muitos de nossos parceiros são pet-friendly. Pedimos que nos informe seu interesse para que possamos selecionar as melhores opções para você e seu amigo peludo."
   },
   {
     question: "Posso personalizar meu próprio roteiro?",

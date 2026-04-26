@@ -171,6 +171,20 @@ const BlogPost = () => {
               return null;
             })}
 
+            {/* CTA to Destination Page */}
+            <div className="bg-gradient-to-r from-blue-600 to-blue-400 p-10 rounded-3xl flex flex-col md:flex-row items-center justify-between gap-8 my-12 shadow-2xl shadow-blue-600/20">
+              <div className="text-center md:text-left">
+                <h3 className="text-2xl font-bold text-white mb-2">Inspirado por Bali?</h3>
+                <p className="text-white/80">Confira nosso guia completo de destino e planeje sua viagem.</p>
+              </div>
+              <Link to="/destinos/bali">
+                <Button className="bg-white text-blue-600 hover:bg-slate-100 font-bold px-8 py-6 rounded-xl flex items-center gap-2">
+                  VER DETALHES DO DESTINO
+                  <ChevronRight size={18} />
+                </Button>
+              </Link>
+            </div>
+
             {/* Gallery */}
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 my-12">
               {POST_DATA.gallery.map((img, i) => (

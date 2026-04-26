@@ -222,7 +222,7 @@ const About = () => {
             viewport={{ once: true }}
             className="text-[#0A0E1A] text-5xl md:text-6xl font-serif font-bold mb-16"
           >
-            Oferecemos os Melhores Pacotes
+            Oferecemos os Melhores Destinos
           </motion.h2>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
