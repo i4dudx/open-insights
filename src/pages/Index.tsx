@@ -11,6 +11,7 @@ import { TestimonialsSection } from "@/components/TestimonialsSection";
 import { Footer } from "@/components/Footer";
 import { RecentBlogs } from "@/components/RecentBlogs";
 import { FAQSection } from "@/components/FAQSection";
+import { VirtualAssistant } from "@/components/VirtualAssistant";
 
 const Index = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
