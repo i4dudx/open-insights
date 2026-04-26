@@ -66,11 +66,12 @@ const BlogPost = () => {
     <div className="min-h-screen bg-[#020617] text-white font-sans selection:bg-blue-600">
       {/* Navbar - Reused */}
       <nav className="relative z-50 flex items-center justify-between px-8 lg:px-12 py-6 max-w-[1600px] mx-auto w-full bg-transparent">
-        <Link to="/" className="flex items-center gap-2 text-white">
-          <div className="w-10 h-10 rounded-full bg-blue-600/80 flex items-center justify-center">
-            <Globe2 size={22} className="text-white" strokeWidth={2.5} />
-          </div>
-          <span className="text-3xl font-bold tracking-tight">Paradise Turismo</span>
+        <Link to="/" className="flex items-center">
+          <img 
+            src="/logo.png" 
+            alt="Paradise Turismo Logo" 
+            className="h-20 w-auto object-contain"
+          />
         </Link>
 
         <div className="hidden lg:flex items-center gap-8 bg-white/5 backdrop-blur-md border border-white/10 rounded-full px-10 py-4">

@@ -25,12 +25,13 @@ const Index = () => {
         <motion.div
           initial={{ opacity: 0, x: -20 }}
           animate={{ opacity: 1, x: 0 }}
-          className="flex items-center gap-2 text-white"
+          className="flex items-center"
         >
-          <div className="w-10 h-10 rounded-full bg-blue-600/80 flex items-center justify-center">
-            <Globe2 size={22} className="text-white" strokeWidth={2.5} />
-          </div>
-          <span className="text-3xl font-bold tracking-tight">Paradise Turismo</span>
+          <img 
+            src="/logo.png" 
+            alt="Paradise Turismo Logo" 
+            className="h-20 w-auto object-contain"
+          />
         </motion.div>
 
         {/* Desktop Menu - Pill */}
