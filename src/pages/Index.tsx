@@ -18,8 +18,8 @@ const Index = () => {
           className="absolute inset-0 z-0"
         >
           <img
-            src="https://images.unsplash.com/photo-1506929113674-bf464010178c?auto=format&fit=crop&q=80&w=2400"
-            alt="Tropical Island Aerial"
+            src="https://images.unsplash.com/photo-1610641818989-c2051b5e2cfd?auto=format&fit=crop&q=80&w=2400"
+            alt="Paisagem aérea de Fernando de Noronha com Morro Dois Irmãos"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-blue-950/55" />
