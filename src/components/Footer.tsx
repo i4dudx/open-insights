@@ -22,7 +22,7 @@ export const Footer = () => {
           <div className="space-y-8">
             <h3 className="text-3xl font-serif font-bold tracking-tight text-white">Sobre a Empresa</h3>
             <p className="text-white/70 leading-relaxed font-light text-lg">
-              A Travein é sua companheira de viagem definitiva, dedicada a criar jornadas inesquecíveis e experiências perfeitas. Acreditamos que cada viagem é uma história esperando para ser contada.
+              A Paradise Turismo é sua companheira de viagem definitiva, dedicada a criar jornadas inesquecíveis e experiências perfeitas. Acreditamos que cada viagem é uma história esperando para ser contada.
             </p>
             <div className="flex gap-4">
               {[
