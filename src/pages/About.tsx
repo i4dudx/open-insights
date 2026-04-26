@@ -154,7 +154,7 @@ const About = () => {
               Sua Jornada Começa Conosco !!
             </h2>
             <p className="text-gray-400 text-lg leading-relaxed">
-              Dedicamo-nos a transformar cada viagem numa experiência única e luxuosa. Com anos de experiência no setor de turismo de alto padrão, a Travein orgulha-se de oferecer destinos exclusivos que superam as expectativas. Nossa missão é conectar pessoas a momentos inesquecíveis, com total segurança e conforto.
+              Dedicamo-nos a transformar cada viagem numa experiência única e luxuosa. Com anos de experiência no setor de turismo de alto padrão, a Paradise Turismo orgulha-se de oferecer destinos exclusivos que superam as expectativas. Nossa missão é conectar pessoas a momentos inesquecíveis, com total segurança e conforto.
             </p>
 
             {/* Blockquote */}
