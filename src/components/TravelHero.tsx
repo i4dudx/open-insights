@@ -6,17 +6,17 @@ export const TravelHero = () => {
     <section className="relative pt-32 pb-48 px-6 md:px-12 bg-[#020617] overflow-visible">
       <div className="max-w-7xl mx-auto">
         {/* Main Cobalt Blue Container */}
-        <div className="relative bg-[#1D4ED8] rounded-[50px] overflow-hidden px-8 py-24 md:py-32 text-center shadow-2xl">
+        <div className="relative bg-[#2563eb] rounded-[50px] overflow-hidden px-8 py-20 md:py-40 text-center shadow-2xl">
           {/* Dotted World Map Background Pattern */}
           <div 
-            className="absolute inset-0 opacity-20 pointer-events-none mix-blend-overlay"
+            className="absolute inset-0 opacity-25 pointer-events-none mix-blend-overlay"
             style={{
-              backgroundImage: `radial-gradient(circle, white 1.2px, transparent 1.2px)`,
-              backgroundSize: '24px 24px',
+              backgroundImage: `radial-gradient(circle, white 1px, transparent 1px)`,
+              backgroundSize: '20px 20px',
               maskImage: 'url("https://www.transparenttextures.com/patterns/world-map.png")',
               WebkitMaskImage: 'url("https://www.transparenttextures.com/patterns/world-map.png")',
-              maskSize: '100% 100%',
-              WebkitMaskSize: '100% 100%',
+              maskSize: 'contain',
+              WebkitMaskSize: 'contain',
               maskRepeat: 'no-repeat',
               WebkitMaskRepeat: 'no-repeat',
               maskPosition: 'center',
@@ -25,11 +25,11 @@ export const TravelHero = () => {
           />
 
           {/* Text Content */}
-          <div className="relative z-10 max-w-3xl mx-auto">
+          <div className="relative z-10 max-w-4xl mx-auto">
             <motion.span 
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
-              className="text-white text-xs md:text-sm font-bold tracking-[0.4em] uppercase mb-6 block"
+              className="text-white text-xs md:text-sm font-bold tracking-[0.5em] uppercase mb-8 block"
             >
               CHOOSE YOUR TRIP
             </motion.span>
@@ -38,7 +38,7 @@ export const TravelHero = () => {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.1 }}
-              className="text-white text-5xl md:text-7xl lg:text-8xl font-serif mb-8 leading-tight"
+              className="text-white text-5xl md:text-7xl lg:text-9xl font-serif mb-10 leading-[1.1] italic lg:not-italic"
             >
               Start Your Vacation Now
             </motion.h1>
@@ -47,7 +47,7 @@ export const TravelHero = () => {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.2 }}
-              className="text-white/80 text-lg md:text-xl leading-relaxed max-w-2xl mx-auto font-light"
+              className="text-white/90 text-lg md:text-xl leading-relaxed max-w-2xl mx-auto font-light"
             >
               Minim malesuada nullam, dapibus netus morbi. Rutrum dictumst non litora pulvinar platea curabitur platea litora.
             </motion.p>
@@ -55,7 +55,7 @@ export const TravelHero = () => {
         </div>
 
         {/* Overlapping Search Bar Card */}
-        <div className="relative -mt-16 px-4 z-20">
+        <div className="relative -mt-12 md:-mt-16 px-4 z-20">
           <motion.div 
             initial={{ opacity: 0, y: 40 }}
             animate={{ opacity: 1, y: 0 }}
