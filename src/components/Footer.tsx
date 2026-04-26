@@ -21,7 +21,7 @@ export const Footer = () => {
           <div className="space-y-8">
             <h3 className="text-3xl font-serif font-bold tracking-tight text-white">Sobre a Empresa</h3>
             <p className="text-white/70 leading-relaxed font-light text-lg">
-              A Travin é sua companheira de viagem definitiva, dedicada a criar jornadas inesquecíveis e experiências perfeitas. Acreditamos que cada viagem é uma história esperando para ser contada.
+              A Paradise Turismo é sua companheira de viagem definitiva, dedicada a criar jornadas inesquecíveis e experiências perfeitas. Acreditamos que cada viagem é uma história esperando para ser contada.
             </p>
             <div className="flex gap-4">
               {[
@@ -56,7 +56,7 @@ export const Footer = () => {
                 </div>
                 <div>
                   <p className="text-white/60 text-xs uppercase tracking-widest font-bold mb-0.5">Número de Telefone</p>
-                  <p className="text-xl font-medium">+254-890-0055</p>
+                  <p className="text-xl font-medium">81- 982296400</p>
                 </div>
               </div>
               <div className="flex items-center gap-5 group cursor-pointer">
@@ -65,7 +65,7 @@ export const Footer = () => {
                 </div>
                 <div>
                   <p className="text-white/60 text-xs uppercase tracking-widest font-bold mb-0.5">Endereço de E-mail</p>
-                  <p className="text-xl font-medium">contato@travin.com</p>
+                  <p className="text-xl font-medium">CONTATO@PARADISETURISMO.COM.BR</p>
                 </div>
               </div>
             </div>
@@ -94,9 +94,16 @@ export const Footer = () => {
       {/* Bottom Bar */}
       <div className="bg-[#1e40af] relative z-10 border-t border-white/10">
         <div className="max-w-7xl mx-auto px-6 py-10 flex flex-col lg:flex-row justify-between items-center gap-8 text-center lg:text-left">
-          <p className="text-white/60 text-base tracking-wide">
-            Copyright © 2024 <span className="font-bold text-white uppercase tracking-tighter">Travin</span>. Todos os direitos reservados.
-          </p>
+          <div className="flex flex-col gap-2">
+            <p className="text-white/60 text-base tracking-wide">
+              Copyright © 2024 <span className="font-bold text-white uppercase tracking-tighter">Paradise Turismo</span>. Todos os direitos reservados.
+            </p>
+            <div className="text-white/50 text-xs space-y-1">
+              <p>LB DE GUSMAO FILHO – AGENCIA DE VIAGENS | CNPJ: 34.166.438/0001-66</p>
+              <p>RUA PROFESSOR SILVIO RABELO 1115 – CANDEIAS – JABOATÃO DOS GUARARAPES-PE</p>
+              <p>Responsável: LUIZ BUARQUE DE GUSMÃO FILHO</p>
+            </div>
+          </div>
           <div className="flex flex-wrap justify-center gap-x-10 gap-y-4 text-white/60 text-sm font-semibold uppercase tracking-widest">
             {[
               { label: 'Política de Privacidade', key: 'Privacy Policy' },

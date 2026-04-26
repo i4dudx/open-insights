@@ -5,20 +5,20 @@ import { Button } from "./ui/button";
 
 const faqData = [
   {
-    question: "O que é a Travin? O que vocês oferecem?",
-    answer: "A Travin é um destino de glamping premium que combina o luxo de um hotel com a beleza da natureza. Oferecemos acomodações de alto padrão, vistas deslumbrantes e serviços personalizados para garantir uma estadia inesquecível."
+    question: "O que é a Paradise Turismo? O que vocês oferecem?",
+    answer: "A Paradise Turismo é uma agência de viagens premium dedicada a criar jornadas inesquecíveis e experiências personalizadas. Oferecemos pacotes exclusivos, suporte completo e serviços de alto padrão para garantir sua viagem dos sonhos."
   },
   {
     question: "O que preciso levar para as férias?",
-    answer: "Recomendamos trazer roupas confortáveis, calçados resistentes para caminhada, itens de higiene pessoal e sua câmera favorita. Fornecemos lençóis, toalhas e comodidades básicas, mas sinta-se à vontade para trazer qualquer item específico que o faça se sentir em casa."
+    answer: "Recomendamos trazer roupas confortáveis, calçados adequados para suas atividades, itens de higiene pessoal e seus documentos de viagem. Para destinos específicos, forneceremos um guia detalhado do que levar."
   },
   {
-    question: "Animais de estimação são permitidos na Travin?",
-    answer: "Sim, somos um glamping amigo dos pets! Entendemos que os animais fazem parte da família. Pedimos apenas que nos informe com antecedência para que possamos nos preparar para a chegada do seu amigo peludo."
+    question: "Animais de estimação são permitidos nas viagens?",
+    answer: "Depende do destino e do pacote escolhido! Muitos de nossos parceiros são pet-friendly. Pedimos que nos informe seu interesse para que possamos selecionar as melhores opções para você e seu amigo peludo."
   },
   {
-    question: "Posso levar minha própria comida e cozinhar na Travin?",
-    answer: "Com certeza! Cada unidade vem com instalações básicas de cozinha. No entanto, também oferecemos um serviço de jantar gourmet se você preferir deixar nossos chefs cuidarem das refeições enquanto relaxa."
+    question: "Posso personalizar meu próprio roteiro?",
+    answer: "Com certeza! Somos especialistas em viagens personalizadas. Nossa equipe trabalhará com você para criar um roteiro que atenda a todos os seus desejos e necessidades específicos."
   },
   {
     question: "Quais atividades estão disponíveis no glamping?",
