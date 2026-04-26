@@ -52,7 +52,7 @@ export const TourCategories = () => {
               viewport={{ once: true }}
               className="text-[#38bdf8] text-xs font-bold tracking-[0.4em] uppercase block mb-4"
             >
-              TOUR CATEGORIES
+              CATEGORIAS DE TURISMO
             </motion.span>
             <motion.h2 
               initial={{ opacity: 0, y: 20 }}
@@ -61,7 +61,7 @@ export const TourCategories = () => {
               transition={{ delay: 0.1 }}
               className="text-white text-4xl md:text-5xl lg:text-6xl font-serif leading-tight"
             >
-              Plan Your Perfect <br className="hidden md:block" /> Holiday With Us
+              Planeje Suas Férias <br className="hidden md:block" /> Perfeitas Conosco
             </motion.h2>
           </div>
           <motion.div
@@ -71,7 +71,7 @@ export const TourCategories = () => {
             transition={{ delay: 0.2 }}
           >
             <Button className="bg-[#2563eb] hover:bg-blue-700 text-white font-bold text-xs tracking-[0.2em] px-10 py-7 rounded-none transition-all uppercase h-auto">
-              MORE CATEGORIES
+              MAIS CATEGORIAS
             </Button>
           </motion.div>
         </div>
