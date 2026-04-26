@@ -134,7 +134,7 @@ export const PopularPackages = () => {
           viewport={{ once: true }}
           className="border-2 border-dashed border-white/20 rounded-2xl p-8 flex flex-col md:flex-row items-center justify-center gap-8"
         >
-          <span className="text-white text-xl font-serif">Didn't Find Any Packages?</span>
+          <span className="text-white text-xl font-serif">Não encontrou o pacote ideal?</span>
           
           <div className="flex flex-wrap items-center justify-center gap-6">
             <Button className="bg-white hover:bg-slate-100 text-blue-950 font-bold px-8 py-6 rounded-md flex items-center gap-3 shadow-xl">
@@ -142,10 +142,10 @@ export const PopularPackages = () => {
               +254-890-0055
             </Button>
             
-            <span className="text-white/40 font-bold">OR</span>
+            <span className="text-white/40 font-bold">OU</span>
             
             <Button className="bg-blue-500 hover:bg-blue-600 text-white font-bold px-8 py-6 rounded-md shadow-xl uppercase tracking-wider">
-              MORE PACKAGES
+              MAIS PACOTES
             </Button>
           </div>
         </motion.div>
