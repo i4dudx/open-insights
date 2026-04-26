@@ -3,6 +3,7 @@ import { Star, Menu, X, Globe2, Search, User, ChevronDown, CheckCircle2, Play, P
 import { motion } from "framer-motion";
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import { Footer } from "@/components/Footer";
 
 const About = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
