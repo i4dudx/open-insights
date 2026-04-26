@@ -47,10 +47,10 @@ export const TravelHero = () => {
             <div className="flex flex-wrap gap-6 items-center">
               <div className="flex gap-4">
                 <Button className="bg-blue-600 hover:bg-blue-700 text-white rounded-full px-10 py-8 text-lg font-extrabold transition-all hover:translate-y-[-4px] shadow-2xl shadow-blue-600/40">
-                  Learn More
+                  Saiba Mais
                 </Button>
                 <Button variant="outline" className="border-white/30 text-white bg-white/5 hover:bg-white/10 rounded-full px-10 py-8 text-lg font-extrabold backdrop-blur-md transition-all hover:translate-y-[-4px]">
-                  Book Your Trip
+                  Reserve Sua Viagem
                 </Button>
               </div>
 
@@ -70,12 +70,12 @@ export const TravelHero = () => {
                   </div>
                 </div>
                 <div>
-                  <p className="text-white font-extrabold text-base leading-tight">2.5K+ Happy Customers</p>
+                  <p className="text-white font-extrabold text-base leading-tight">2.5K+ Clientes Felizes</p>
                   <div className="flex items-center gap-2">
                     <div className="flex text-yellow-400">
                       {[1, 2, 3, 4, 5].map((s) => <Star key={s} size={16} fill="currentColor" strokeWidth={0} />)}
                     </div>
-                    <span className="text-white/60 text-sm font-medium">Positive Reviews</span>
+                    <span className="text-white/60 text-sm font-medium">Avaliações Positivas</span>
                   </div>
                 </div>
               </div>
