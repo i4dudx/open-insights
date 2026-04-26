@@ -1,0 +1,118 @@
+import { motion } from "framer-motion";
+import { Mountain, Waves, Ship, Bike, Tent } from "lucide-react";
+import { Button } from "./ui/button";
+
+const categories = [
+  {
+    name: "Hiking",
+    destinations: "10 Destination",
+    price: "$450",
+    icon: <Mountain className="text-blue-600 w-6 h-6" />,
+    image: "https://images.unsplash.com/photo-1551632432-c735e7a030ce?q=80&w=2070&auto=format&fit=crop"
+  },
+  {
+    name: "Beaches",
+    destinations: "10 Destination",
+    price: "$450",
+    icon: <Waves className="text-blue-600 w-6 h-6" />,
+    image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=2073&auto=format&fit=crop"
+  },
+  {
+    name: "Cruises",
+    destinations: "10 Destination",
+    price: "$450",
+    icon: <Ship className="text-blue-600 w-6 h-6" />,
+    image: "https://images.unsplash.com/photo-1548574505-5e239809ee19?q=80&w=2032&auto=format&fit=crop"
+  },
+  {
+    name: "Cycling",
+    destinations: "10 Destination",
+    price: "$450",
+    icon: <Bike className="text-blue-600 w-6 h-6" />,
+    image: "https://images.unsplash.com/photo-1541625602330-2277a4c4bb99?q=80&w=2070&auto=format&fit=crop"
+  },
+  {
+    name: "Camping",
+    destinations: "10 Destination",
+    price: "$450",
+    icon: <Tent className="text-blue-600 w-6 h-6" />,
+    image: "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?q=80&w=2070&auto=format&fit=crop"
+  }
+];
+
+export const TourCategories = () => {
+  return (
+    <section className="bg-[#020617] py-24 px-6 md:px-12">
+      <div className="max-w-7xl mx-auto">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-20">
+          <div className="text-left">
+            <motion.span 
+              initial={{ opacity: 0, x: -20 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              className="text-[#38bdf8] text-xs font-bold tracking-[0.4em] uppercase block mb-4"
+            >
+              TOUR CATEGORIES
+            </motion.span>
+            <motion.h2 
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.1 }}
+              className="text-white text-4xl md:text-5xl lg:text-6xl font-serif leading-tight"
+            >
+              Plan Your Perfect <br className="hidden md:block" /> Holiday With Us
+            </motion.h2>
+          </div>
+          <motion.div
+            initial={{ opacity: 0, x: 20 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.2 }}
+          >
+            <Button className="bg-[#2563eb] hover:bg-blue-700 text-white font-bold text-xs tracking-[0.2em] px-10 py-7 rounded-none transition-all uppercase h-auto">
+              MORE CATEGORIES
+            </Button>
+          </motion.div>
+        </div>
+
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-x-8 gap-y-16">
+          {categories.map((cat, index) => (
+            <motion.div
+              key={cat.name}
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: index * 0.1 }}
+              className="flex flex-col items-center group"
+            >
+              {/* Vertical Pill Image */}
+              <div className="relative w-full aspect-[2/3.5] rounded-full overflow-visible mb-12 border-[6px] border-white/5 group-hover:border-[#2563eb]/30 transition-all duration-500">
+                <div className="w-full h-full rounded-full overflow-hidden">
+                  <img 
+                    src={cat.image} 
+                    alt={cat.name}
+                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                  />
+                </div>
+                {/* Floating Icon */}
+                <div className="absolute -bottom-8 left-1/2 -translate-x-1/2 w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-2xl z-20 border-4 border-[#020617] group-hover:scale-110 transition-transform duration-300">
+                  {cat.icon}
+                </div>
+              </div>
+              
+              {/* Category Info */}
+              <div className="text-center">
+                <h3 className="text-white font-bold text-2xl mb-2">{cat.name}</h3>
+                <div className="space-y-1">
+                  <p className="text-gray-400 text-sm font-medium">{cat.destinations}</p>
+                  <p className="text-gray-500 text-sm">(Start from {cat.price})</p>
+                </div>
+              </div>
+            </motion.div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+};
