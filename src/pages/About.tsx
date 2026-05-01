@@ -61,7 +61,7 @@ const About = () => {
           {/* Desktop Menu */}
           <div className="hidden lg:flex items-center gap-8 text-white/90">
             <Link to="/" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Início</Link>
-            <Link to="/about" className="text-[#2E5BFF] text-sm font-bold tracking-wider uppercase transition-colors">Sobre Nós</Link>
+            <Link to="/about" className="text-primary text-sm font-bold tracking-wider uppercase transition-colors">Sobre Nós</Link>
             <a href="#" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</a>
             <a href="#" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Blog</a>
             <a href="#" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Contato</a>
