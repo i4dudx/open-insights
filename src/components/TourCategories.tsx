@@ -35,7 +35,7 @@ const categories = [
     name: "Acampamento",
     destinations: "10 Destinos",
     price: "$450",
-    icon: <Tent className="text-blue-600 w-6 h-6" />,
+    icon: <Tent className="text-paradise-green w-6 h-6" />,
     image: "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?q=80&w=2070&auto=format&fit=crop"
   }
 ];
