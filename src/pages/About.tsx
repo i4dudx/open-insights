@@ -112,7 +112,7 @@ const About = () => {
       </section>
 
       {/* 2. Seção de Introdução */}
-      <section className="bg-[#0A0E1A] py-24 px-6 lg:px-12">
+      <section className="bg-background py-24 px-6 lg:px-12">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           {/* Left Side: Images */}
           <motion.div 
