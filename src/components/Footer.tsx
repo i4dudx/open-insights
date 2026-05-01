@@ -36,7 +36,7 @@ export const Footer = () => {
                   key={i} 
                   href="#" 
                   aria-label={label}
-                  className="w-11 h-11 rounded-full border border-white/30 flex items-center justify-center transition-all hover:bg-white hover:text-[#2563eb] hover:scale-110 active:scale-95 bg-transparent"
+                  className="w-11 h-11 rounded-full border border-white/30 flex items-center justify-center transition-all hover:bg-white hover:text-primary hover:scale-110 active:scale-95 bg-transparent"
                 >
                   <Icon size={18} />
                 </a>
