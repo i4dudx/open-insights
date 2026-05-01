@@ -72,7 +72,7 @@ const About = () => {
             <button className="text-white hover:text-secondary transition-colors">
               <User size={20} />
             </button>
-            <Button className="bg-[#2E5BFF] hover:bg-[#1a44e6] text-white rounded-full px-8 py-6 text-sm font-bold tracking-wider uppercase transition-all shadow-lg hover:shadow-[#2E5BFF]/20">
+            <Button className="bg-secondary hover:bg-secondary/90 text-white rounded-full px-8 py-6 text-sm font-bold tracking-wider uppercase transition-all shadow-lg hover:shadow-secondary/20">
               Reserve Agora
             </Button>
           </div>
