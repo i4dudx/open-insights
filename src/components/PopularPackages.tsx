@@ -113,7 +113,7 @@ export const PopularPackages = () => {
                 <div className="flex items-center justify-between">
                   <div className="flex flex-col">
                     <span className="text-slate-400 text-xs uppercase font-bold tracking-widest">A partir de:</span>
-                    <span className="text-blue-600 text-2xl font-bold">${pkg.price}</span>
+                    <span className="text-secondary text-2xl font-bold">${pkg.price}</span>
                   </div>
                   <a 
                     href="#" 
