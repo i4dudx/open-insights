@@ -112,7 +112,7 @@ const BlogArchive = () => {
           {/* Sidebar (Left) */}
           <aside className="w-full lg:w-1/3 space-y-12">
             {/* Search */}
-            <div className="bg-white p-8 rounded-3xl border border-border shadow-sm">
+            <div className="bg-slate-50 p-8 rounded-3xl border border-border shadow-sm">
               <h3 className="text-xl font-bold mb-6">Buscar no Blog</h3>
               <div className="relative">
                 <Input 
@@ -126,7 +126,7 @@ const BlogArchive = () => {
             </div>
 
             {/* Categories */}
-            <div className="bg-white p-8 rounded-3xl border border-border shadow-sm">
+            <div className="bg-slate-50 p-8 rounded-3xl border border-border shadow-sm">
               <h3 className="text-xl font-bold mb-6">Categorias de Posts</h3>
               <ul className="space-y-4">
                 {CATEGORIES.map((cat) => (
@@ -141,7 +141,7 @@ const BlogArchive = () => {
             </div>
 
             {/* Recent Posts */}
-            <div className="bg-white p-8 rounded-3xl border border-border shadow-sm">
+            <div className="bg-slate-50 p-8 rounded-3xl border border-border shadow-sm">
               <h3 className="text-xl font-bold mb-6">Posts Recentes</h3>
               <div className="space-y-6">
                 {RECENT_POSTS.map((post) => (
@@ -209,9 +209,9 @@ const BlogArchive = () => {
 
             {/* Pagination Placeholder */}
             <div className="mt-16 flex items-center justify-center gap-3">
-              <Button variant="outline" className="w-12 h-12 rounded-full border-border bg-white text-foreground hover:bg-primary hover:text-white hover:border-primary transition-all">1</Button>
-              <Button variant="outline" className="w-12 h-12 rounded-full border-border bg-white text-foreground hover:bg-primary hover:text-white hover:border-primary transition-all">2</Button>
-              <Button variant="outline" className="w-12 h-12 rounded-full border-border bg-white text-foreground hover:bg-primary hover:text-white hover:border-primary transition-all">
+              <Button variant="outline" className="w-12 h-12 rounded-full border-border bg-slate-50 text-foreground hover:bg-primary hover:text-white hover:border-primary transition-all">1</Button>
+              <Button variant="outline" className="w-12 h-12 rounded-full border-border bg-slate-50 text-foreground hover:bg-primary hover:text-white hover:border-primary transition-all">2</Button>
+              <Button variant="outline" className="w-12 h-12 rounded-full border-border bg-slate-50 text-foreground hover:bg-primary hover:text-white hover:border-primary transition-all">
                 <ChevronRight size={20} />
               </Button>
             </div>
