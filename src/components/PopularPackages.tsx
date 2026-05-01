@@ -142,7 +142,7 @@ export const PopularPackages = () => {
               81- 982296400
             </Button>
             
-            <span className="text-white/40 font-bold">OU</span>
+            <span className="text-foreground/30 font-bold">OU</span>
             
             <Button className="bg-blue-500 hover:bg-blue-600 text-white font-bold px-8 py-6 rounded-md shadow-xl uppercase tracking-wider">
               MAIS DESTINOS
