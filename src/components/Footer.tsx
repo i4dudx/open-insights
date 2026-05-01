@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 
 export const Footer = () => {
   return (
-    <footer className="relative bg-[#2563eb] text-white overflow-hidden">
+    <footer className="relative bg-primary text-white overflow-hidden">
       {/* World Map Dots Pattern overlay - Using a repeating radial gradient to simulate dots */}
       <div 
         className="absolute inset-0 opacity-20 pointer-events-none"
