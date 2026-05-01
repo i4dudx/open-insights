@@ -241,7 +241,7 @@ const About = () => {
 
                 {/* Card Body */}
                 <div className="p-8 text-left">
-                  <h3 className="text-[#0A0E1A] text-xl font-bold mb-6 group-hover:text-[#2E5BFF] transition-colors">
+                  <h3 className="text-foreground text-xl font-bold mb-6 group-hover:text-primary transition-colors">
                     {pkg.title}
                   </h3>
                   <div className="flex items-center gap-6 mb-8 text-gray-500">
