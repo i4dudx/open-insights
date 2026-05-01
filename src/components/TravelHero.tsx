@@ -4,7 +4,7 @@ import { Button } from "./ui/button";
 
 export const TravelHero = () => {
   return (
-    <section className="relative bg-background -mt-24 pt-24 pb-32 lg:pb-48 overflow-hidden">
+    <section className="relative bg-background pt-32 pb-32 lg:pt-48 lg:pb-48 overflow-hidden">
       {/* Background Image (aerial tropical island) + Overlays */}
       <div className="absolute inset-0 z-0">
         <img
@@ -18,7 +18,7 @@ export const TravelHero = () => {
       </div>
 
       {/* Top: Headline + CTAs + Social proof */}
-      <div className="relative z-10 max-w-7xl mx-auto px-6 pt-16 lg:pt-24">
+      <div className="relative z-10 max-w-7xl mx-auto px-6">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}

@@ -21,12 +21,12 @@ const Index = () => {
   return (
     <div className="min-h-screen font-sans selection:bg-paradise-orange selection:text-white bg-background">
       {/* Navbar */}
-      <nav className="relative z-50 flex items-center justify-between px-8 lg:px-12 py-6 max-w-[1600px] mx-auto w-full">
+      <nav className="absolute top-0 left-0 right-0 z-50 flex items-center justify-between px-8 lg:px-12 py-6 max-w-[1600px] mx-auto w-full">
         {/* Logo */}
         <Logo />
 
         {/* Desktop Menu - Pill */}
-        <div className="hidden lg:flex items-center gap-8 bg-white shadow-sm border border-border rounded-full px-10 py-4">
+        <div className="hidden lg:flex items-center gap-8 bg-white/95 backdrop-blur-md shadow-sm border border-border/50 rounded-full px-10 py-4">
           <a href="#home" className="text-primary text-sm font-bold tracking-wider uppercase">Início</a>
           <Link to="/about" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Sobre Nós</Link>
           <a href="#destination" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</a>
@@ -39,10 +39,10 @@ const Index = () => {
 
         {/* Right Actions */}
         <div className="hidden lg:flex items-center gap-3">
-          <button className="w-11 h-11 rounded-full border border-border flex items-center justify-center text-foreground hover:bg-muted transition-colors">
+          <button className="w-11 h-11 rounded-full border border-white/20 flex items-center justify-center text-white bg-white/10 backdrop-blur-md hover:bg-white/20 transition-colors">
             <User size={18} />
           </button>
-          <button className="w-11 h-11 rounded-full border border-border flex items-center justify-center text-foreground hover:bg-muted transition-colors">
+          <button className="w-11 h-11 rounded-full border border-white/20 flex items-center justify-center text-white bg-white/10 backdrop-blur-md hover:bg-white/20 transition-colors">
             <Search size={18} />
           </button>
           <Button className="bg-secondary hover:bg-secondary/90 text-white rounded-md px-7 py-6 text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 active:scale-95 border-none">
@@ -52,7 +52,7 @@ const Index = () => {
 
         {/* Mobile Menu Toggle */}
         <button
-          className="lg:hidden text-foreground p-2"
+          className="lg:hidden text-white p-2"
           onClick={() => setIsMenuOpen(!isMenuOpen)}
         >
           {isMenuOpen ? <X size={28} /> : <Menu size={28} />}
