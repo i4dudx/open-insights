@@ -70,7 +70,7 @@ export const TourCategories = () => {
             viewport={{ once: true }}
             transition={{ delay: 0.2 }}
           >
-            <Button className="bg-[#2563eb] hover:bg-blue-700 text-white font-bold text-xs tracking-[0.2em] px-10 py-7 rounded-none transition-all uppercase h-auto">
+            <Button className="bg-secondary hover:bg-secondary/90 text-white font-bold text-xs tracking-[0.2em] px-10 py-7 rounded-none transition-all uppercase h-auto">
               MAIS CATEGORIAS
             </Button>
           </motion.div>
