@@ -236,11 +236,11 @@ const BlogPost = () => {
                       <img src={post.image} alt={post.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
                     </div>
                     <div>
-                      <h4 className="font-bold text-sm leading-tight group-hover:text-blue-400 transition-colors mb-2">
+                      <h4 className="font-bold text-sm leading-tight group-hover:text-primary transition-colors mb-2">
                         {post.title}
                       </h4>
-                      <p className="text-white/50 text-xs flex items-center gap-1.5">
-                        <Calendar size={12} className="text-blue-500" /> {post.date}
+                      <p className="text-muted-foreground text-xs flex items-center gap-1.5">
+                        <Calendar size={12} className="text-primary" /> {post.date}
                       </p>
                     </div>
                   </Link>
