@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 
 export const GalleryCollection = () => {
   return (
-    <section className="bg-[#020617] py-24 px-6 md:px-12">
+    <section className="bg-background py-24 px-6 md:px-12">
       <div className="max-w-[1400px] mx-auto">
         {/* Header */}
         <div className="text-center mb-16">
