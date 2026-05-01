@@ -203,10 +203,10 @@ const BlogPost = () => {
                 </div>
               </div>
               <div className="flex gap-4">
-                <Button variant="outline" className="rounded-full border-white/10 bg-white/5 hover:bg-white/10 px-8">
+                <Button variant="outline" className="rounded-full border-border bg-white text-foreground hover:bg-muted px-8">
                   Post Anterior
                 </Button>
-                <Button variant="outline" className="rounded-full border-white/10 bg-white/5 hover:bg-white/10 px-8">
+                <Button variant="outline" className="rounded-full border-border bg-white text-foreground hover:bg-muted px-8">
                   Próximo Post
                 </Button>
               </div>
