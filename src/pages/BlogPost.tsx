@@ -177,7 +177,7 @@ const BlogPost = () => {
             {/* Gallery */}
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 my-12">
               {POST_DATA.gallery.map((img, i) => (
-                <div key={i} className={`overflow-hidden rounded-3xl border border-white/10 ${i === 0 ? 'md:col-span-2' : ''}`}>
+                <div key={i} className={`overflow-hidden rounded-3xl border border-border ${i === 0 ? 'md:col-span-2' : ''}`}>
                   <img src={img} alt="Gallery item" className="w-full h-64 object-cover hover:scale-105 transition-transform duration-500" />
                 </div>
               ))}
