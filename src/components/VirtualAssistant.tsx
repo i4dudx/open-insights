@@ -1,5 +1,5 @@
 import { useState, useRef, useEffect } from "react";
-import { MessageCircle, X, Send, Bot, User } from "lucide-react";
+import { MessageCircle, X, Send, Bot, User, Palmtree } from "lucide-react";
 import { Button } from "./ui/button";
 import { motion, AnimatePresence } from "framer-motion";
 
@@ -84,7 +84,7 @@ export const VirtualAssistant = () => {
             <div className="bg-primary p-4 flex items-center justify-between text-white">
               <div className="flex items-center gap-3">
                 <div className="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center">
-                  <Bot size={20} />
+                  <Palmtree size={20} />
                 </div>
                 <div>
                   <h3 className="font-bold text-sm">Suporte 24h</h3>
@@ -152,7 +152,7 @@ export const VirtualAssistant = () => {
         onClick={() => setIsOpen(!isOpen)}
         className="w-14 h-14 rounded-full bg-paradise-green text-white shadow-lg flex items-center justify-center hover:bg-paradise-green/90 transition-colors"
       >
-        {isOpen ? <X size={28} /> : <MessageCircle size={28} />}
+        {isOpen ? <X size={28} /> : <Palmtree size={28} />}
       </motion.button>
     </div>
   );
