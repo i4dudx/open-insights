@@ -145,8 +145,8 @@ const BlogPost = () => {
                 </div>
               );
               if (block.type === "list") return (
-                <div key={idx} className="bg-white/5 p-8 rounded-3xl border border-white/10 space-y-4">
-                  <h4 className="text-xl font-bold text-blue-400">{block.title}</h4>
+                <div key={idx} className="bg-white p-8 rounded-3xl border border-border shadow-sm space-y-4">
+                  <h4 className="text-xl font-bold text-primary">{block.title}</h4>
                   <ul className="space-y-4">
                     {block.items?.map((item, i) => (
                       <li key={i} className="flex items-start gap-3 text-white/80">
