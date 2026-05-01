@@ -153,7 +153,7 @@ const BlogArchive = () => {
                       <h4 className="font-bold text-sm leading-tight group-hover:text-primary transition-colors mb-1">
                         {post.title}
                       </h4>
-                      <p className="text-white/50 text-xs flex items-center gap-1">
+                      <p className="text-muted-foreground text-xs flex items-center gap-1">
                         <Calendar size={12} /> {post.date}
                       </p>
                     </div>
