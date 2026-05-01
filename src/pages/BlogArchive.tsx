@@ -180,7 +180,7 @@ const BlogArchive = () => {
                         className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                       />
                       <div className="absolute top-6 left-6">
-                        <span className="bg-blue-600 text-white text-[10px] font-bold uppercase tracking-widest px-4 py-2 rounded-full">
+                        <span className="bg-primary text-white text-[10px] font-bold uppercase tracking-widest px-4 py-2 rounded-full">
                           {post.category}
                         </span>
                       </div>
