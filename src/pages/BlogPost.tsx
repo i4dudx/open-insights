@@ -219,8 +219,8 @@ const BlogPost = () => {
             <div className="bg-white p-8 rounded-3xl border border-border shadow-sm">
               <h3 className="text-xl font-bold mb-6">Buscar no Blog</h3>
               <div className="relative">
-                <Input placeholder="Pesquisar..." className="bg-white/5 border-white/10 rounded-full py-6 pl-6 pr-12 text-white" />
-                <button className="absolute right-4 top-1/2 -translate-y-1/2 text-blue-400">
+                <Input placeholder="Pesquisar..." className="bg-muted border-border rounded-full py-6 pl-6 pr-12 text-foreground focus:ring-primary" />
+                <button className="absolute right-4 top-1/2 -translate-y-1/2 text-primary">
                   <Search size={20} />
                 </button>
               </div>
