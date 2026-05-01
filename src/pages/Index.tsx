@@ -21,7 +21,7 @@ const Index = () => {
   return (
     <div className="min-h-screen font-sans selection:bg-paradise-orange selection:text-white bg-background">
       {/* Navbar */}
-      <nav className="relative z-50 flex items-center justify-between px-8 lg:px-12 py-6 max-w-[1600px] mx-auto w-full">
+      <nav className="relative z-50 flex items-center justify-between px-8 lg:px-12 py-6 max-w-[1600px] mx-auto w-full mb-[-96px]">
         {/* Logo */}
         <Logo />
 
