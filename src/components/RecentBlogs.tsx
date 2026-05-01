@@ -35,7 +35,7 @@ export const RecentBlogs = () => {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-blue-400 text-sm font-bold tracking-[0.2em] uppercase mb-4 block"
+            className="text-paradise-green text-sm font-bold tracking-[0.2em] uppercase mb-4 block"
           >
             BLOGS RECENTES
           </motion.span>
