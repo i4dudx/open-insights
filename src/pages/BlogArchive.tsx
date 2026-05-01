@@ -209,9 +209,9 @@ const BlogArchive = () => {
 
             {/* Pagination Placeholder */}
             <div className="mt-16 flex items-center justify-center gap-3">
-              <Button variant="outline" className="w-12 h-12 rounded-full border-white/10 bg-white/5 hover:bg-blue-600 hover:border-blue-600 transition-all">1</Button>
-              <Button variant="outline" className="w-12 h-12 rounded-full border-white/10 bg-white/5 hover:bg-blue-600 hover:border-blue-600 transition-all">2</Button>
-              <Button variant="outline" className="w-12 h-12 rounded-full border-white/10 bg-white/5 hover:bg-blue-600 hover:border-blue-600 transition-all">
+              <Button variant="outline" className="w-12 h-12 rounded-full border-border bg-white text-foreground hover:bg-primary hover:text-white hover:border-primary transition-all">1</Button>
+              <Button variant="outline" className="w-12 h-12 rounded-full border-border bg-white text-foreground hover:bg-primary hover:text-white hover:border-primary transition-all">2</Button>
+              <Button variant="outline" className="w-12 h-12 rounded-full border-border bg-white text-foreground hover:bg-primary hover:text-white hover:border-primary transition-all">
                 <ChevronRight size={20} />
               </Button>
             </div>
