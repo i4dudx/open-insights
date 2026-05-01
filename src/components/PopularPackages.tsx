@@ -87,7 +87,7 @@ export const PopularPackages = () => {
               {/* Body */}
               <div className="bg-white p-8 pt-10 relative">
                 {/* Rating Badge */}
-                <div className="absolute -top-6 right-8 bg-blue-500 rounded-full px-4 py-2 flex items-center gap-1 shadow-lg">
+                <div className="absolute -top-6 right-8 bg-paradise-green rounded-full px-4 py-2 flex items-center gap-1 shadow-lg">
                   {[1, 2, 3, 4, 5].map((s) => (
                     <Star key={s} size={12} fill="white" className="text-white" />
                   ))}
