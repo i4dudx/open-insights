@@ -51,7 +51,7 @@ export const PopularPackages = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.1 }}
-            className="text-white/60 max-w-2xl mx-auto text-lg leading-relaxed"
+            className="text-muted-foreground max-w-2xl mx-auto text-lg leading-relaxed"
           >
             Planeje sua próxima aventura conosco e descubra destinos incríveis ao redor do mundo com o melhor conforto e segurança.
           </motion.p>
