@@ -259,7 +259,7 @@ const About = () => {
                       <p className="text-gray-400 text-xs uppercase font-bold tracking-widest">A partir de:</p>
                       <p className="text-primary text-2xl font-bold">${pkg.price}</p>
                     </div>
-                    <a href="#" className="flex items-center gap-2 text-[#0A0E1A] font-bold text-sm uppercase tracking-wider group/link hover:text-[#2E5BFF] transition-colors">
+                    <a href="#" className="flex items-center gap-2 text-foreground font-bold text-sm uppercase tracking-wider group/link hover:text-primary transition-colors">
                       RESERVAR AGORA <ArrowRight size={18} className="group-hover/link:translate-x-1 transition-transform" />
                     </a>
                   </div>
