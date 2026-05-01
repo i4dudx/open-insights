@@ -281,7 +281,7 @@ const BlogPost = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {RECENT_POSTS.map((post) => (
               <div key={post.id} className="group cursor-pointer">
-                <div className="aspect-video rounded-3xl overflow-hidden mb-6 border border-white/5">
+                <div className="aspect-video rounded-3xl overflow-hidden mb-6 border border-border">
                   <img src={post.image.replace('200', '1000')} alt={post.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
                 </div>
                 <h3 className="text-xl font-bold group-hover:text-blue-400 transition-colors">{post.title}</h3>
