@@ -150,7 +150,7 @@ const DestinationDetail = () => {
 
             {/* Other Destinations */}
             <div className="space-y-6">
-              <h3 className="text-xl font-serif border-b border-white/10 pb-4">Outros Destinos Populares</h3>
+              <h3 className="text-xl font-serif border-b border-border pb-4">Outros Destinos Populares</h3>
               <div className="space-y-4">
                 {otherDestinations.map((dest, idx) => (
                   <Link key={idx} to={`/destinos/${dest.slug}`} className="group flex items-center gap-4">
