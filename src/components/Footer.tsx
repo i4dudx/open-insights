@@ -93,7 +93,7 @@ export const Footer = () => {
       </div>
 
       {/* Bottom Bar */}
-      <div className="bg-[#1e40af] relative z-10 border-t border-white/10">
+      <div className="bg-primary-dark relative z-10 border-t border-white/10">
         <div className="max-w-7xl mx-auto px-6 py-10 flex flex-col lg:flex-row justify-between items-center gap-8 text-center lg:text-left">
           <div className="flex flex-col gap-2">
             <p className="text-white/60 text-base tracking-wide">
