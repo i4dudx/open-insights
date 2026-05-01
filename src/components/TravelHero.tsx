@@ -4,7 +4,7 @@ import { Button } from "./ui/button";
 
 export const TravelHero = () => {
   return (
-    <section className="relative bg-background -mt-24 pt-24 pb-32 lg:pb-48 overflow-hidden">
+    <section className="relative bg-background pt-24 pb-32 lg:pb-48 overflow-hidden">
       {/* Background Image (aerial tropical island) + Overlays */}
       <div className="absolute inset-0 z-0">
         <img
