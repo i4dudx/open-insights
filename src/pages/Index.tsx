@@ -26,7 +26,7 @@ const Index = () => {
         <Logo />
 
         {/* Desktop Menu - Pill */}
-        <div className="hidden lg:flex items-center gap-8 bg-white/5 backdrop-blur-md border border-white/10 rounded-full px-10 py-4">
+        <div className="hidden lg:flex items-center gap-8 bg-white shadow-sm border border-border rounded-full px-10 py-4">
           <a href="#home" className="text-primary text-sm font-bold tracking-wider uppercase">Início</a>
           <Link to="/about" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Sobre Nós</Link>
           <a href="#destination" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</a>
