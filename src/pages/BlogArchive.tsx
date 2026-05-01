@@ -112,7 +112,7 @@ const BlogArchive = () => {
           {/* Sidebar (Left) */}
           <aside className="w-full lg:w-1/3 space-y-12">
             {/* Search */}
-            <div className="bg-white/5 p-8 rounded-3xl border border-white/10">
+            <div className="bg-white p-8 rounded-3xl border border-border shadow-sm">
               <h3 className="text-xl font-bold mb-6">Buscar no Blog</h3>
               <div className="relative">
                 <Input 
