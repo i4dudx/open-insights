@@ -87,7 +87,7 @@ export const GalleryCollection = () => {
             </div>
 
             {/* Bottom Content with Wave */}
-            <div className="relative flex-1 flex flex-col items-center justify-center p-8 text-center bg-[#2563eb]">
+            <div className="relative flex-1 flex flex-col items-center justify-center p-8 text-center bg-primary">
               {/* Wave Divider SVG */}
               <div className="absolute top-0 left-0 w-full -translate-y-[99%]">
                 <svg
