@@ -44,7 +44,7 @@ export const TravelHero = () => {
           </p>
 
           <div className="flex flex-wrap items-center gap-6">
-            <Button className="bg-[#2563eb] hover:bg-blue-700 text-white rounded-full px-8 py-6 text-sm font-bold tracking-[0.15em] uppercase shadow-2xl shadow-blue-600/40 transition-all hover:translate-y-[-2px]">
+            <Button className="bg-secondary hover:bg-secondary/90 text-white rounded-full px-8 py-6 text-sm font-bold tracking-[0.15em] uppercase shadow-2xl shadow-secondary/40 transition-all hover:translate-y-[-2px]">
               Saiba Mais
             </Button>
             <Button
