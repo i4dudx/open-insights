@@ -28,7 +28,7 @@ const categories = [
     name: "Ciclismo",
     destinations: "10 Destinos",
     price: "$450",
-    icon: <Bike className="text-blue-600 w-6 h-6" />,
+    icon: <Bike className="text-paradise-green w-6 h-6" />,
     image: "https://images.unsplash.com/photo-1541625602330-2277a4c4bb99?q=80&w=2070&auto=format&fit=crop"
   },
   {
