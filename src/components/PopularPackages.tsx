@@ -117,9 +117,9 @@ export const PopularPackages = () => {
                   </div>
                   <a 
                     href="#" 
-                    className="flex items-center gap-2 text-blue-600 font-bold text-sm uppercase tracking-wider hover:gap-3 transition-all group/btn"
+                    className="flex items-center gap-2 text-primary font-bold text-sm uppercase tracking-wider hover:gap-3 transition-all group/btn"
                   >
-                    RESERVE AGORA <ArrowRight size={16} className="text-blue-500 group-hover/btn:translate-x-1 transition-transform" />
+                    RESERVE AGORA <ArrowRight size={16} className="text-secondary group-hover/btn:translate-x-1 transition-transform" />
                   </a>
                 </div>
               </div>
