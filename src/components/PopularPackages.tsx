@@ -34,7 +34,7 @@ const packages = [
 
 export const PopularPackages = () => {
   return (
-    <section className="bg-[#020617] py-24 px-6 lg:px-12 overflow-hidden">
+    <section className="bg-background py-24 px-6 lg:px-12 overflow-hidden">
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="text-center mb-16">
