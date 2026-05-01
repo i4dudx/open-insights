@@ -87,15 +87,16 @@ export const TravelHero = () => {
         </motion.div>
       </div>
 
-      {/* Three pill-shaped images (arch / vertical pill) */}
-      <div className="relative z-20 max-w-6xl mx-auto px-6 mt-16 lg:mt-24">
-        <div className="flex items-end justify-center gap-4 md:gap-8">
+      {/* Pills + Stats Bar combined (overlapping layout) */}
+      <div className="relative max-w-6xl mx-auto px-6 mt-20 lg:mt-28">
+        {/* Three pill-shaped images */}
+        <div className="relative z-30 flex items-end justify-center gap-3 md:gap-6 lg:gap-8 pb-0">
           {/* Left pill */}
           <motion.div
             initial={{ opacity: 0, y: 60 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.5, duration: 0.9 }}
-            className="hidden sm:block w-[22%] aspect-[3/5] rounded-t-full rounded-b-full overflow-hidden shadow-2xl border-4 border-white/10"
+            className="hidden sm:block w-[26%] aspect-[3/5] rounded-t-full rounded-b-full overflow-hidden shadow-2xl border-4 border-white/10"
           >
             <img
               src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&q=80&w=800"
@@ -104,12 +105,12 @@ export const TravelHero = () => {
             />
           </motion.div>
 
-          {/* Center pill (taller, with play button) */}
+          {/* Center pill (taller, extends above and below) */}
           <motion.div
             initial={{ opacity: 0, y: 80 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.3, duration: 0.9 }}
-            className="relative w-[55%] sm:w-[34%] aspect-[3/5] rounded-t-full rounded-b-full overflow-hidden shadow-[0_30px_70px_-15px_rgba(0,0,0,0.7)] border-4 border-white/20"
+            className="relative w-[58%] sm:w-[36%] aspect-[3/5.2] rounded-t-full rounded-b-full overflow-hidden shadow-[0_30px_70px_-15px_rgba(0,0,0,0.7)] border-4 border-white/20 -mt-12 lg:-mt-20 mb-[-80px] lg:mb-[-120px]"
           >
             <img
               src="https://images.unsplash.com/photo-1501555088652-021faa106b9b?auto=format&fit=crop&q=80&w=1200"
@@ -127,7 +128,7 @@ export const TravelHero = () => {
             initial={{ opacity: 0, y: 60 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.6, duration: 0.9 }}
-            className="hidden sm:block w-[22%] aspect-[3/5] rounded-t-full rounded-b-full overflow-hidden shadow-2xl border-4 border-white/10"
+            className="hidden sm:block w-[26%] aspect-[3/5] rounded-t-full rounded-b-full overflow-hidden shadow-2xl border-4 border-white/10"
           >
             <img
               src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&q=80&w=800"
@@ -136,15 +137,13 @@ export const TravelHero = () => {
             />
           </motion.div>
         </div>
-      </div>
 
-      {/* Stats Bar (Best Experiences / Affordable Price) */}
-      <div className="relative z-30 max-w-6xl mx-auto px-6 mt-12 lg:mt-16">
+        {/* Stats Bar (Best Experiences / Affordable Price) - sits behind/under the center pill */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.8, duration: 0.8 }}
-          className="bg-[#2563eb] rounded-3xl px-8 py-10 lg:px-16 lg:py-12 grid grid-cols-1 md:grid-cols-2 gap-10 shadow-[0_30px_60px_-15px_rgba(37,99,235,0.5)]"
+          className="relative z-20 -mt-8 lg:-mt-12 bg-[#2563eb] rounded-3xl px-8 py-10 lg:px-16 lg:py-14 grid grid-cols-1 md:grid-cols-2 gap-10 shadow-[0_30px_60px_-15px_rgba(37,99,235,0.5)]"
         >
           {/* Item 1 */}
           <div className="flex items-center gap-6">
