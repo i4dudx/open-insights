@@ -80,7 +80,7 @@ const BlogPost = () => {
         </div>
 
         <div className="hidden lg:flex items-center gap-3">
-          <Button className="bg-[#2563eb] hover:bg-blue-700 text-white rounded-md px-7 py-6 text-sm font-bold tracking-wider uppercase transition-all">
+          <Button className="bg-secondary hover:bg-secondary/90 text-white rounded-md px-7 py-6 text-sm font-bold tracking-wider uppercase transition-all">
             Reserve Agora
           </Button>
         </div>
