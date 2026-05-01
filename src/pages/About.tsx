@@ -111,161 +111,137 @@ const About = () => {
         </div>
       </section>
 
-      {/* 2. Seção de Introdução */}
+      {/* 2. História da Paradise Turismo */}
       <section className="bg-white py-24 px-6 lg:px-12">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-          {/* Left Side: Images */}
+          {/* Left Side: History & Mission */}
           <motion.div 
             initial={{ opacity: 0, x: -50 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            className="relative"
+            className="space-y-8"
           >
-            <div className="relative rounded-2xl overflow-hidden aspect-[3/4] max-w-[500px] mx-auto">
-              <img 
-                src="https://images.unsplash.com/photo-1501503069356-3c6b82a17d89?auto=format&fit=crop&q=80&w=800" 
-                alt="Travelers" 
-                className="w-full h-full object-cover"
-              />
-              {/* Play Button */}
-              <button className="absolute inset-0 m-auto w-24 h-24 bg-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform group">
-                <Play size={32} className="text-primary fill-primary group-hover:scale-110 transition-transform ml-1" />
-              </button>
+            <span className="text-secondary font-bold tracking-[0.2em] uppercase block">NOSSA HISTÓRIA</span>
+            <h2 className="text-4xl md:text-6xl font-serif font-bold text-foreground leading-tight">
+              Paradise Turismo: 33 anos de excelência
+            </h2>
+            <p className="text-slate-600 text-lg leading-relaxed">
+              Fundada em 30 de abril de 1993, a Paradise Turismo e Eventos nasceu da visão empreendedora de um jovem turismólogo formado pela UNICAP que identificou, ainda no início da década de 1990, o potencial transformador do setor de turismo no Brasil.
+            </p>
+            <p className="text-slate-600 text-lg leading-relaxed">
+              Consolidada como referência em Pernambuco, combinamos espírito inovador, gestão técnica e foco contínuo na qualidade do atendimento para oferecer experiências de viagem autênticas, seguras e memoráveis.
+            </p>
+
+            <div className="bg-primary-dark p-8 rounded-2xl relative shadow-xl">
+              <Quote className="absolute top-4 left-4 text-white/20 w-12 h-12" />
+              <p className="text-white italic text-xl relative z-10 pl-8">
+                "Nossa missão é oferecer soluções personalizadas que valorizem a cultura local e promovam o desenvolvimento sustentável das comunidades atendidas."
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-4">
+              <div className="flex flex-col gap-2 p-6 bg-slate-50 rounded-xl border border-slate-100">
+                <Globe className="text-secondary mb-2" size={32} />
+                <h4 className="font-bold text-foreground">Portfólio Amplo</h4>
+                <p className="text-sm text-slate-600">Pacotes personalizados, excursões pedagógicas, culturais e ecológicas nacionais e internacionais.</p>
+              </div>
+              <div className="flex flex-col gap-2 p-6 bg-slate-50 rounded-xl border border-slate-100">
+                <CheckCircle2 className="text-paradise-green mb-2" size={32} />
+                <h4 className="font-bold text-foreground">Credibilidade</h4>
+                <p className="text-sm text-slate-600">Credenciada pelo Ministério do Turismo, com rigorosos controles operacionais e governança.</p>
+              </div>
             </div>
           </motion.div>
 
-          {/* Right Side: Text */}
+          {/* Right Side: Team & Management */}
           <motion.div 
             initial={{ opacity: 0, x: 50 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            className="space-y-8"
+            className="space-y-12"
           >
-            <span className="text-secondary font-bold tracking-[0.2em] uppercase block">NOSSA INTRODUÇÃO</span>
-            <h2 className="text-4xl md:text-6xl font-serif font-bold text-foreground leading-tight">
-              Sua Jornada Começa Conosco !!
-            </h2>
-            <p className="text-slate-600 text-lg leading-relaxed">
-              Dedicamo-nos a transformar cada viagem numa experiência única e luxuosa. Com anos de experiência no setor de turismo de alto padrão, a Paradise Turismo orgulha-se de oferecer destinos exclusivos que superam as expectativas. Nossa missão é conectar pessoas a momentos inesquecíveis, com total segurança e conforto.
-            </p>
-
-            {/* Blockquote */}
-            <div className="bg-primary-dark p-8 rounded-2xl relative shadow-xl">
-              <Quote className="absolute top-4 left-4 text-white/20 w-12 h-12" />
-              <p className="text-white italic text-xl relative z-10 pl-8">
-                "Viajar não é apenas ver novos lugares, é ganhar novas perspectivas e criar memórias que durarão para sempre."
-              </p>
-            </div>
-
-            {/* Benefits List */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              {[
-                "Destinos Exclusivos",
-                "Suporte 24/7",
-                "Experiências Luxuosas",
-                "Segurança Garantida"
-              ].map((item) => (
-                <div key={item} className="flex items-center gap-3">
-                  <div className="bg-paradise-green rounded-full p-1">
-                    <CheckCircle2 size={16} className="text-white" />
-                  </div>
-                  <span className="text-slate-700 font-semibold">{item}</span>
-                </div>
-              ))}
-            </div>
-
-            {/* Small Images */}
-            <div className="flex gap-4">
+            <div className="relative rounded-2xl overflow-hidden aspect-[4/3] shadow-2xl">
               <img 
-                src="https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?auto=format&fit=crop&q=80&w=400" 
-                alt="Eiffel Tower" 
-                className="w-1/2 h-40 object-cover rounded-2xl"
+                src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=1200" 
+                alt="Equipe Paradise Turismo" 
+                className="w-full h-full object-cover"
               />
-              <img 
-                src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=400" 
-                alt="Tropical Coast" 
-                className="w-1/2 h-40 object-cover rounded-2xl"
-              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-8">
+                <p className="text-white font-medium text-lg">Gestão técnica orientada por especialistas da UNICAP e profissionais experientes.</p>
+              </div>
             </div>
 
-            {/* Actions */}
-            <div className="flex flex-wrap gap-6 pt-4">
-              <Button className="bg-secondary hover:bg-secondary/90 text-white rounded-full px-10 py-7 text-sm font-bold tracking-wider uppercase shadow-xl">
-                RESERVAR TOUR
-              </Button>
-              <Button variant="outline" className="bg-white hover:bg-slate-50 text-primary-dark border-slate-200 rounded-full px-10 py-7 text-sm font-bold tracking-wider uppercase shadow-xl flex items-center gap-3">
-                <Phone size={20} className="text-secondary" />
-                +254-890-0055
+            <div className="space-y-6">
+              <h3 className="text-3xl font-serif font-bold text-foreground">Nossa Equipe e Diferenciais</h3>
+              <ul className="space-y-4">
+                {[
+                  "Agentes especialistas em montagem de pacotes consultivos.",
+                  "Guias qualificados e cadastrados nos órgãos competentes.",
+                  "Investimento em jovens talentos de instituições pernambucanas.",
+                  "Curadoria de roteiros exclusivos com atenção aos detalhes.",
+                  "Atendimento pós-venda estruturado para total satisfação."
+                ].map((item, index) => (
+                  <li key={index} className="flex items-start gap-4">
+                    <div className="bg-secondary/10 rounded-full p-1 mt-1">
+                      <CheckCircle2 size={18} className="text-secondary" />
+                    </div>
+                    <span className="text-slate-700 font-medium">{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="pt-4">
+              <Button className="bg-secondary hover:bg-secondary/90 text-white rounded-full px-10 py-7 text-sm font-bold tracking-wider uppercase shadow-xl flex items-center gap-3">
+                <MessageCircle size={20} />
+                FALE COM UM CONSULTOR
               </Button>
             </div>
           </motion.div>
         </div>
       </section>
 
-      {/* 3. Seção de Pacotes Populares */}
-       <section className="bg-slate-50 py-24 px-6 lg:px-12">
-        <div className="max-w-7xl mx-auto text-center">
-          <motion.h2 
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="text-foreground text-5xl md:text-6xl font-serif font-bold mb-16"
-          >
-            Oferecemos os Melhores Destinos
-          </motion.h2>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {packages.map((pkg, index) => (
-              <motion.div
-                key={pkg.id}
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
-                className="group bg-white rounded-3xl overflow-hidden shadow-[0_10px_50px_rgba(0,0,0,0.08)] border border-gray-100 hover:y-[-10px] transition-all duration-300"
-              >
-                {/* Card Top Image */}
-                <div className="relative h-64 overflow-hidden">
-                  <img src={pkg.image} alt={pkg.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
-                  <div className="absolute top-4 left-4 bg-primary rounded-full px-4 py-1.5 flex items-center gap-2">
-                    <Globe size={14} className="text-white" />
-                    <span className="text-white text-xs font-bold uppercase tracking-wider">{pkg.country}</span>
-                  </div>
-                  {/* Rating Overlay */}
-                  <div className="absolute bottom-4 right-4 bg-white/20 backdrop-blur-md rounded-full px-3 py-1 flex gap-1">
-                    {[1, 2, 3, 4, 5].map((s) => (
-                      <Star key={s} size={10} fill="gold" className="text-yellow-500" />
-                    ))}
-                  </div>
+      {/* 3. Visão e Resultados */}
+      <section className="bg-slate-50 py-24 px-6 lg:px-12">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
+            <motion.div 
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              className="lg:col-span-2 space-y-8"
+            >
+              <h3 className="text-4xl font-serif font-bold text-foreground">Visão de Futuro e Posicionamento</h3>
+              <p className="text-slate-600 text-lg leading-relaxed">
+                Nossa meta é expandir a atuação por meio de soluções digitais e consolidar a marca como referência em experiências culturais e sustentáveis no Nordeste. Somos uma empresa madura, orientada por métricas de desempenho e pela busca contínua de novas oportunidades de mercado, sempre mantendo o compromisso com o desenvolvimento regional.
+              </p>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div className="space-y-3">
+                  <h4 className="text-xl font-bold text-primary flex items-center gap-2">
+                    <Star size={20} className="fill-primary" /> Atuação
+                  </h4>
+                  <p className="text-slate-600">Sede em Jaboatão dos Guararapes, atendendo toda a região metropolitana do Recife com operações nacionais e internacionais.</p>
                 </div>
-
-                {/* Card Body */}
-                <div className="p-8 text-left">
-                  <h3 className="text-foreground text-xl font-bold mb-6 group-hover:text-primary transition-colors">
-                    {pkg.title}
-                  </h3>
-                  <div className="flex items-center gap-6 mb-8 text-gray-500">
-                    <div className="flex items-center gap-2">
-                      <User size={18} className="text-primary" />
-                      <span className="text-sm">Pax: {pkg.pax}</span>
-                    </div>
-                    <div className="flex items-center gap-2">
-                      <Search size={18} className="text-primary" />
-                      <span className="text-sm">Tempo: {pkg.time}</span>
-                    </div>
-                  </div>
-                  <div className="pt-6 border-t border-gray-100 flex items-center justify-between">
-                    <div>
-                      <p className="text-gray-400 text-xs uppercase font-bold tracking-widest">A partir de:</p>
-                      <p className="text-primary text-2xl font-bold">${pkg.price}</p>
-                    </div>
-                    <a href="#" className="flex items-center gap-2 text-foreground font-bold text-sm uppercase tracking-wider group/link hover:text-primary transition-colors">
-                      RESERVAR AGORA <ArrowRight size={18} className="group-hover/link:translate-x-1 transition-transform" />
-                    </a>
-                  </div>
+                <div className="space-y-3">
+                  <h4 className="text-xl font-bold text-primary flex items-center gap-2">
+                    <Star size={20} className="fill-primary" /> Diferencial
+                  </h4>
+                  <p className="text-slate-600">Transformamos o turismo em um investimento sustentável, criando memórias através de projetos sazonais e roteiros exclusivos.</p>
                 </div>
-              </motion.div>
-            ))}
+              </div>
+            </motion.div>
+
+            <motion.div 
+              initial={{ opacity: 0, scale: 0.95 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true }}
+              className="bg-primary-dark text-white p-10 rounded-3xl shadow-2xl flex flex-col justify-center text-center space-y-6"
+            >
+              <div className="text-6xl font-serif font-bold text-secondary">33+</div>
+              <div className="text-xl font-bold tracking-widest uppercase">Anos de História</div>
+              <div className="h-px bg-white/20 w-1/2 mx-auto" />
+              <p className="text-white/80 italic">"Consolidando parcerias estratégicas com fornecedores, prestadores locais e instituições educacionais."</p>
+            </motion.div>
           </div>
         </div>
       </section>
