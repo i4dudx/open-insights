@@ -103,7 +103,7 @@ export const TourCategories = () => {
               
               {/* Category Info */}
               <div className="text-center">
-                <h3 className="text-white font-bold text-2xl mb-2">{cat.name}</h3>
+                <h3 className="text-foreground font-bold text-2xl mb-2">{cat.name}</h3>
                 <div className="space-y-1">
                   <p className="text-gray-400 text-sm font-medium">{cat.destinations}</p>
                   <p className="text-gray-500 text-sm">(A partir de {cat.price})</p>
