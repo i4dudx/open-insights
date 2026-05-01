@@ -209,7 +209,7 @@ const About = () => {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-[#0A0E1A] text-5xl md:text-6xl font-serif font-bold mb-16"
+            className="text-foreground text-5xl md:text-6xl font-serif font-bold mb-16"
           >
             Oferecemos os Melhores Destinos
           </motion.h2>
