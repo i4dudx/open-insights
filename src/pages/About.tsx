@@ -250,7 +250,7 @@ const About = () => {
                       <span className="text-sm">Pax: {pkg.pax}</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <Search size={18} className="text-[#2E5BFF]" />
+                      <Search size={18} className="text-primary" />
                       <span className="text-sm">Tempo: {pkg.time}</span>
                     </div>
                   </div>
