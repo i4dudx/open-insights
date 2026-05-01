@@ -267,7 +267,7 @@ const BlogPost = () => {
       </main>
 
       {/* Related Posts Section */}
-      <section className="bg-white/5 py-24 border-y border-white/10">
+      <section className="bg-muted/30 py-24 border-y border-border">
         <div className="max-w-[1400px] mx-auto px-6">
           <div className="flex items-end justify-between mb-12">
             <div>
