@@ -249,7 +249,7 @@ const BlogPost = () => {
             </div>
 
             {/* Related Topics / Newsletter */}
-            <div className="bg-gradient-to-br from-blue-600 to-indigo-700 p-8 rounded-[2rem] text-center space-y-6">
+            <div className="bg-gradient-to-br from-primary to-primary-dark p-8 rounded-[2rem] text-center space-y-6">
               <div className="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto">
                 <MessageSquare className="text-white" />
               </div>
