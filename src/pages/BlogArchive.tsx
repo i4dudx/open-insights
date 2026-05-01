@@ -97,7 +97,7 @@ const BlogArchive = () => {
           >
             Arquivo de Blog
           </motion.h1>
-          <div className="flex items-center justify-center gap-2 text-blue-400 font-medium">
+          <div className="flex items-center justify-center gap-2 text-secondary font-medium">
             <Link to="/" className="hover:underline">Início</Link>
             <ChevronRight size={16} />
             <span className="text-white/80">Blog</span>
