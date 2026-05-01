@@ -198,7 +198,7 @@ const BlogArchive = () => {
                       <h2 className="text-2xl font-bold group-hover:text-primary transition-colors leading-snug">
                         {post.title}
                       </h2>
-                      <p className="text-white/60 line-clamp-2 leading-relaxed">
+                      <p className="text-muted-foreground line-clamp-2 leading-relaxed">
                         {post.excerpt}
                       </p>
                     </div>
