@@ -1,138 +1,183 @@
-import { Search, MapPin, List, ChevronDown, Play, Star } from "lucide-react";
+import { Play, Star } from "lucide-react";
 import { motion } from "framer-motion";
 import { Button } from "./ui/button";
 
 export const TravelHero = () => {
   return (
-    <section className="relative min-h-[100vh] lg:min-h-[120vh] overflow-hidden flex flex-col -mt-24">
-      {/* Background Image & Overlay */}
+    <section className="relative bg-[#020617] -mt-24 pt-24 pb-32 lg:pb-48 overflow-hidden">
+      {/* Background Image (aerial tropical island) + Overlays */}
       <div className="absolute inset-0 z-0">
         <img
-          src="https://images.unsplash.com/photo-1506929113674-bf464010178c?auto=format&fit=crop&q=80&w=2000"
-          alt="Tropical Island"
+          src="https://images.unsplash.com/photo-1559128010-7c1ad6e1b6a5?auto=format&fit=crop&q=80&w=2400"
+          alt="Vista aérea de ilha tropical"
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-blue-950/80 via-blue-950/60 to-blue-950" />
-        <div className="absolute inset-0 bg-gradient-to-r from-blue-950/90 via-blue-950/40 to-transparent" />
+        {/* Dark navy gradient overlay to match the reference */}
+        <div className="absolute inset-0 bg-gradient-to-b from-[#020617]/85 via-[#020617]/55 to-[#020617]" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#020617]/90 via-[#020617]/40 to-transparent" />
       </div>
 
-      {/* Hero Content */}
-      <div className="relative z-10 max-w-7xl mx-auto px-6 pt-32 lg:pt-40 flex-grow">
-        <div className="grid lg:grid-cols-2 gap-16 items-start">
-          {/* Left Column */}
+      {/* Top: Headline + CTAs + Social proof */}
+      <div className="relative z-10 max-w-7xl mx-auto px-6 pt-16 lg:pt-24">
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.2, duration: 0.8 }}
+          className="max-w-3xl"
+        >
+          <div className="inline-flex items-center gap-2 mb-6">
+            <span className="w-8 h-px bg-blue-400" />
+            <span className="text-blue-400 font-bold tracking-[0.25em] text-[10px] lg:text-xs uppercase">
+              Negócios de Viagens e Turismo
+            </span>
+          </div>
+
+          <h1 className="text-5xl lg:text-7xl xl:text-8xl font-serif text-white leading-[1.05] mb-8">
+            Sua Grande Viagem & Jornada
+            <br />
+            Começa Conosco !!
+          </h1>
+
+          <p className="text-white/70 text-base lg:text-lg max-w-xl mb-10 leading-relaxed">
+            Desbloqueie experiências extraordinárias em todo o mundo. Curamos jornadas
+            personalizadas que misturam luxo, aventura e imersão cultural.
+          </p>
+
+          <div className="flex flex-wrap items-center gap-6">
+            <Button className="bg-[#2563eb] hover:bg-blue-700 text-white rounded-full px-8 py-6 text-sm font-bold tracking-[0.15em] uppercase shadow-2xl shadow-blue-600/40 transition-all hover:translate-y-[-2px]">
+              Saiba Mais
+            </Button>
+            <Button
+              variant="outline"
+              className="border-white/30 text-white bg-white/5 hover:bg-white/10 rounded-full px-8 py-6 text-sm font-bold tracking-[0.15em] uppercase backdrop-blur-md transition-all hover:translate-y-[-2px]"
+            >
+              Reserve Sua Viagem
+            </Button>
+
+            {/* Social proof */}
+            <div className="flex items-center gap-4 ml-0 sm:ml-4">
+              <div className="flex -space-x-3">
+                {[1, 2, 3, 4].map((i) => (
+                  <img
+                    key={i}
+                    src={`https://i.pravatar.cc/150?u=traveler${i}`}
+                    className="w-11 h-11 rounded-full border-2 border-[#020617] object-cover"
+                    alt="Cliente"
+                  />
+                ))}
+                <div className="w-11 h-11 rounded-full border-2 border-[#020617] bg-[#2563eb] flex items-center justify-center text-white text-[10px] font-bold">
+                  +2k
+                </div>
+              </div>
+              <div>
+                <p className="text-white font-bold text-sm leading-tight">
+                  2.5K+ <span className="text-white/70 font-medium">Clientes Felizes</span>
+                </p>
+                <div className="flex items-center gap-2 mt-1">
+                  <div className="flex text-yellow-400">
+                    {[1, 2, 3, 4, 5].map((s) => (
+                      <Star key={s} size={12} fill="currentColor" strokeWidth={0} />
+                    ))}
+                  </div>
+                  <span className="text-white/60 text-xs">Avaliações Positivas</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </motion.div>
+      </div>
+
+      {/* Three pill-shaped images (arch / vertical pill) */}
+      <div className="relative z-20 max-w-6xl mx-auto px-6 mt-16 lg:mt-24">
+        <div className="flex items-end justify-center gap-4 md:gap-8">
+          {/* Left pill */}
           <motion.div
-            initial={{ opacity: 0, y: 30 }}
+            initial={{ opacity: 0, y: 60 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.2, duration: 0.8 }}
-            className="max-w-2xl"
-          >
-            <div className="inline-flex items-center gap-2 bg-blue-400/10 border border-blue-400/20 px-4 py-2 rounded-full mb-6">
-              <span className="w-2 h-2 rounded-full bg-blue-400 animate-pulse" />
-              <span className="text-blue-400 font-bold tracking-[0.2em] text-[10px] lg:text-xs uppercase">
-                NEGÓCIOS DE VIAGENS E TURISMO
-              </span>
-            </div>
-            
-            <h1 className="text-5xl lg:text-8xl font-black text-white leading-[1] mb-8 tracking-tight">
-              Sua Grande Viagem e <br /> Jornada <br /> 
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-blue-200 to-white">
-                Começa Conosco !!
-              </span>
-            </h1>
-            
-            <p className="text-white/70 text-lg lg:text-xl mb-12 max-w-lg leading-relaxed font-medium">
-              Desbloqueie experiências extraordinárias em todo o mundo. Curamos jornadas personalizadas que misturam luxo, aventura e imersão cultural.
-            </p>
-            
-            <div className="flex flex-wrap gap-6 items-center">
-              <div className="flex gap-4">
-                <Button className="bg-blue-600 hover:bg-blue-700 text-white rounded-full px-10 py-8 text-lg font-extrabold transition-all hover:translate-y-[-4px] shadow-2xl shadow-blue-600/40">
-                  Saiba Mais
-                </Button>
-                <Button variant="outline" className="border-white/30 text-white bg-white/5 hover:bg-white/10 rounded-full px-10 py-8 text-lg font-extrabold backdrop-blur-md transition-all hover:translate-y-[-4px]">
-                  Reserve Sua Viagem
-                </Button>
-              </div>
-
-              {/* Social Proof */}
-              <div className="flex items-center gap-5 pt-4 lg:pt-0">
-                <div className="flex -space-x-3">
-                  {[1, 2, 3, 4].map((i) => (
-                    <img
-                      key={i}
-                      src={`https://i.pravatar.cc/150?u=traveler${i}`}
-                      className="w-14 h-14 rounded-full border-[3px] border-blue-950 bg-blue-800 object-cover shadow-lg"
-                      alt="User"
-                    />
-                  ))}
-                  <div className="w-14 h-14 rounded-full border-[3px] border-blue-950 bg-blue-600 flex items-center justify-center text-white text-xs font-bold shadow-lg">
-                    +2k
-                  </div>
-                </div>
-                <div>
-                  <p className="text-white font-extrabold text-base leading-tight">2.5K+ Clientes Felizes</p>
-                  <div className="flex items-center gap-2">
-                    <div className="flex text-yellow-400">
-                      {[1, 2, 3, 4, 5].map((s) => <Star key={s} size={16} fill="currentColor" strokeWidth={0} />)}
-                    </div>
-                    <span className="text-white/60 text-sm font-medium">Avaliações Positivas</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </motion.div>
-        </div>
-      </div>
-
-      {/* Central Visual Element (Three Images) - Positioned more carefully */}
-      <div className="relative z-20 w-full max-w-6xl mx-auto px-6 mt-12 lg:-mt-20">
-        <div className="flex items-end justify-center gap-6 lg:gap-12 translate-y-20 lg:translate-y-32">
-          {/* Left Image */}
-          <motion.div
-            initial={{ opacity: 0, x: -50, rotate: -8 }}
-            animate={{ opacity: 1, x: 0, rotate: -8 }}
-            transition={{ delay: 0.6, duration: 1 }}
-            className="w-[20%] aspect-[3/4] rounded-[2rem] overflow-hidden border-4 border-white/20 shadow-2xl hidden md:block group"
+            transition={{ delay: 0.5, duration: 0.9 }}
+            className="hidden sm:block w-[22%] aspect-[3/5] rounded-t-full rounded-b-full overflow-hidden shadow-2xl border-4 border-white/10"
           >
             <img
               src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&q=80&w=800"
-              alt="Kyoto Temple"
-              className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+              alt="Templo no Japão"
+              className="w-full h-full object-cover"
             />
           </motion.div>
 
-          {/* Center Main Image */}
+          {/* Center pill (taller, with play button) */}
           <motion.div
-            initial={{ opacity: 0, y: 100 }}
+            initial={{ opacity: 0, y: 80 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.4, duration: 0.8 }}
-            className="relative w-full md:w-[35%] aspect-[4/5] rounded-[3rem] overflow-hidden border-[10px] border-white shadow-[0_40px_80px_-15px_rgba(0,0,0,0.6)] group"
+            transition={{ delay: 0.3, duration: 0.9 }}
+            className="relative w-[55%] sm:w-[34%] aspect-[3/5] rounded-t-full rounded-b-full overflow-hidden shadow-[0_30px_70px_-15px_rgba(0,0,0,0.7)] border-4 border-white/20"
           >
             <img
               src="https://images.unsplash.com/photo-1501555088652-021faa106b9b?auto=format&fit=crop&q=80&w=1200"
-              alt="Adventure Couple"
-              className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+              alt="Casal viajando"
+              className="w-full h-full object-cover"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
-            <button className="absolute inset-0 m-auto w-24 h-24 bg-blue-600/90 backdrop-blur-sm rounded-full flex items-center justify-center text-white shadow-2xl transform transition-all hover:scale-110 hover:bg-blue-600 active:scale-95 group-hover:shadow-blue-600/50">
-              <Play fill="white" size={36} className="ml-1" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
+            <button className="absolute inset-0 m-auto w-20 h-20 bg-white/95 hover:bg-white rounded-full flex items-center justify-center shadow-2xl transition-all hover:scale-110 active:scale-95">
+              <Play fill="#2563eb" size={28} className="ml-1 text-[#2563eb]" strokeWidth={0} />
             </button>
           </motion.div>
 
-          {/* Right Image */}
+          {/* Right pill */}
           <motion.div
-            initial={{ opacity: 0, x: 50, rotate: 8 }}
-            animate={{ opacity: 1, x: 0, rotate: 8 }}
-            transition={{ delay: 0.7, duration: 1 }}
-            className="w-[20%] aspect-[3/4] rounded-[2rem] overflow-hidden border-4 border-white/20 shadow-2xl hidden md:block group"
+            initial={{ opacity: 0, y: 60 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.6, duration: 0.9 }}
+            className="hidden sm:block w-[22%] aspect-[3/5] rounded-t-full rounded-b-full overflow-hidden shadow-2xl border-4 border-white/10"
           >
             <img
               src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&q=80&w=800"
-              alt="Paris"
-              className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+              alt="Torre Eiffel em Paris"
+              className="w-full h-full object-cover"
             />
           </motion.div>
         </div>
+      </div>
+
+      {/* Stats Bar (Best Experiences / Affordable Price) */}
+      <div className="relative z-30 max-w-6xl mx-auto px-6 mt-12 lg:mt-16">
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.8, duration: 0.8 }}
+          className="bg-[#2563eb] rounded-3xl px-8 py-10 lg:px-16 lg:py-12 grid grid-cols-1 md:grid-cols-2 gap-10 shadow-[0_30px_60px_-15px_rgba(37,99,235,0.5)]"
+        >
+          {/* Item 1 */}
+          <div className="flex items-center gap-6">
+            <div className="text-white text-5xl lg:text-6xl font-serif font-bold leading-none shrink-0">
+              90%
+            </div>
+            <div className="border-l border-white/30 pl-6">
+              <h3 className="text-white text-lg lg:text-xl font-bold mb-2">
+                Melhores Experiências
+              </h3>
+              <p className="text-white/80 text-sm leading-relaxed">
+                Roteiros cuidadosamente selecionados para criar memórias inesquecíveis em
+                cada destino visitado.
+              </p>
+            </div>
+          </div>
+
+          {/* Divider for desktop */}
+          <div className="flex items-center gap-6 md:border-l md:border-white/20 md:pl-10">
+            <div className="text-white text-5xl lg:text-6xl font-serif font-bold leading-none shrink-0">
+              95%
+            </div>
+            <div className="border-l border-white/30 pl-6">
+              <h3 className="text-white text-lg lg:text-xl font-bold mb-2">
+                Preço Acessível
+              </h3>
+              <p className="text-white/80 text-sm leading-relaxed">
+                Oferecemos o melhor custo-benefício do mercado, com pacotes que cabem no
+                seu bolso e superam expectativas.
+              </p>
+            </div>
+          </div>
+        </motion.div>
       </div>
     </section>
   );
