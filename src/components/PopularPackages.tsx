@@ -99,11 +99,11 @@ export const PopularPackages = () => {
 
                 <div className="flex items-center gap-6 mb-8 text-slate-500">
                   <div className="flex items-center gap-2">
-                    <Users size={18} className="text-blue-500" />
+                    <Users size={18} className="text-paradise-green" />
                     <span className="text-sm">Pessoas: {pkg.pax}</span>
                   </div>
                   <div className="flex items-center gap-2">
-                    <Clock size={18} className="text-blue-500" />
+                    <Clock size={18} className="text-paradise-green" />
                     <span className="text-sm">Duração: {pkg.time}</span>
                   </div>
                 </div>
