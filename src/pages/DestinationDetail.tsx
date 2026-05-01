@@ -114,7 +114,7 @@ const DestinationDetail = () => {
             {/* Image Gallery Mosaic */}
             <section className="space-y-8">
               <h3 className="text-3xl font-serif flex items-center gap-3">
-                <Camera className="text-blue-400" />
+                <Camera className="text-primary" />
                 Galeria de Inspiração
               </h3>
               <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
