@@ -96,7 +96,7 @@ export const TourCategories = () => {
                   />
                 </div>
                 {/* Floating Icon */}
-                <div className="absolute -bottom-8 left-1/2 -translate-x-1/2 w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-2xl z-20 border-4 border-[#020617] group-hover:scale-110 transition-transform duration-300">
+                <div className="absolute -bottom-8 left-1/2 -translate-x-1/2 w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-2xl z-20 border-4 border-background group-hover:scale-110 transition-transform duration-300">
                   {cat.icon}
                 </div>
               </div>
