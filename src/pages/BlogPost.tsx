@@ -149,8 +149,8 @@ const BlogPost = () => {
                   <h4 className="text-xl font-bold text-primary">{block.title}</h4>
                   <ul className="space-y-4">
                     {block.items?.map((item, i) => (
-                      <li key={i} className="flex items-start gap-3 text-white/80">
-                        <div className="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-500 flex-shrink-0" />
+                      <li key={i} className="flex items-start gap-3 text-foreground/80">
+                        <div className="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary flex-shrink-0" />
                         <span>{item}</span>
                       </li>
                     ))}
