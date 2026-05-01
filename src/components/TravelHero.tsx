@@ -26,8 +26,8 @@ export const TravelHero = () => {
           className="max-w-3xl"
         >
           <div className="inline-flex items-center gap-2 mb-6">
-            <span className="w-8 h-px bg-blue-400" />
-            <span className="text-blue-400 font-bold tracking-[0.25em] text-[10px] lg:text-xs uppercase">
+            <span className="w-8 h-px bg-secondary" />
+            <span className="text-secondary font-bold tracking-[0.25em] text-[10px] lg:text-xs uppercase">
               Negócios de Viagens e Turismo
             </span>
           </div>
