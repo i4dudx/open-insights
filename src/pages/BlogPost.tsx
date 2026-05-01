@@ -161,7 +161,7 @@ const BlogPost = () => {
             })}
 
             {/* CTA to Destination Page */}
-            <div className="bg-gradient-to-r from-blue-600 to-blue-400 p-10 rounded-3xl flex flex-col md:flex-row items-center justify-between gap-8 my-12 shadow-2xl shadow-blue-600/20">
+            <div className="bg-gradient-to-r from-primary to-primary/70 p-10 rounded-3xl flex flex-col md:flex-row items-center justify-between gap-8 my-12 shadow-2xl shadow-primary/20">
               <div className="text-center md:text-left">
                 <h3 className="text-2xl font-bold text-white mb-2">Inspirado por Bali?</h3>
                 <p className="text-white/80">Confira nosso guia completo de destino e planeje sua viagem.</p>
