@@ -141,7 +141,7 @@ const BlogArchive = () => {
             </div>
 
             {/* Recent Posts */}
-            <div className="bg-white/5 p-8 rounded-3xl border border-white/10">
+            <div className="bg-white p-8 rounded-3xl border border-border shadow-sm">
               <h3 className="text-xl font-bold mb-6">Posts Recentes</h3>
               <div className="space-y-6">
                 {RECENT_POSTS.map((post) => (
