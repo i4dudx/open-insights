@@ -12,9 +12,9 @@ export const TravelHero = () => {
           alt="Vista aérea de ilha tropical"
           className="w-full h-full object-cover"
         />
-        {/* Dark navy gradient overlay to match the reference */}
-        <div className="absolute inset-0 bg-gradient-to-b from-[#020617]/85 via-[#020617]/55 to-[#020617]" />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#020617]/90 via-[#020617]/40 to-transparent" />
+        {/* Deep blue gradient overlay */}
+        <div className="absolute inset-0 bg-gradient-to-b from-primary/85 via-primary/55 to-primary" />
+        <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/40 to-transparent" />
       </div>
 
       {/* Top: Headline + CTAs + Social proof */}
