@@ -93,7 +93,7 @@ export const GalleryCollection = () => {
                 <svg
                   viewBox="0 0 500 150"
                   preserveAspectRatio="none"
-                  className="w-full h-20 fill-[#2563eb]"
+                  className="w-full h-20 fill-primary"
                 >
                   <path d="M0,80 C150,180 350,0 500,80 L500,150 L0,150 Z"></path>
                 </svg>
