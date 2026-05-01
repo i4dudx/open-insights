@@ -53,7 +53,7 @@ export const RecentBlogs = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.2 }}
-            className="text-gray-400 max-w-2xl mx-auto"
+            className="text-muted-foreground max-w-2xl mx-auto"
           >
             Mantenha-se atualizado com nossas histórias de viagens, dicas e inspiração para suas próximas férias dos sonhos.
           </motion.p>
