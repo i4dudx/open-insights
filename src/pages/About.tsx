@@ -40,7 +40,7 @@ const About = () => {
   ];
 
   return (
-    <div className="min-h-screen font-sans selection:bg-[#2E5BFF] selection:text-white bg-[#0A0E1A]">
+    <div className="min-h-screen font-sans selection:bg-paradise-orange selection:text-white bg-background">
       {/* 1. Hero Section */}
       <section className="relative h-[60vh] min-h-[500px] flex flex-col">
         {/* Background with Drone Image */}
