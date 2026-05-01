@@ -7,7 +7,7 @@ const categories = [
     name: "Trilhas",
     destinations: "10 Destinos",
     price: "$450",
-    icon: <Mountain className="text-blue-600 w-6 h-6" />,
+    icon: <Mountain className="text-paradise-green w-6 h-6" />,
     image: "https://images.unsplash.com/photo-1551632432-c735e7a030ce?q=80&w=2070&auto=format&fit=crop"
   },
   {
