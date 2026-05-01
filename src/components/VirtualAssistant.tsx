@@ -81,7 +81,7 @@ export const VirtualAssistant = () => {
             className="bg-[#0f172a] border border-white/10 rounded-2xl shadow-2xl w-[350px] sm:w-[400px] h-[500px] flex flex-col mb-4 overflow-hidden backdrop-blur-xl"
           >
             {/* Header */}
-            <div className="bg-blue-600 p-4 flex items-center justify-between text-white">
+            <div className="bg-primary p-4 flex items-center justify-between text-white">
               <div className="flex items-center gap-3">
                 <div className="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center">
                   <Bot size={20} />
