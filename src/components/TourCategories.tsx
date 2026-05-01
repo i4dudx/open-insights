@@ -21,7 +21,7 @@ const categories = [
     name: "Cruzeiros",
     destinations: "10 Destinos",
     price: "$450",
-    icon: <Ship className="text-blue-600 w-6 h-6" />,
+    icon: <Ship className="text-paradise-green w-6 h-6" />,
     image: "https://images.unsplash.com/photo-1548574505-5e239809ee19?q=80&w=2032&auto=format&fit=crop"
   },
   {
