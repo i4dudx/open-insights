@@ -257,7 +257,7 @@ const BlogPost = () => {
               <p className="text-white/80 text-sm">Receba dicas exclusivas de viagem e promoções imperdíveis.</p>
               <div className="space-y-3">
                 <Input placeholder="Seu e-mail" className="bg-white/20 border-white/10 placeholder:text-white/60 text-white rounded-xl" />
-                <Button className="w-full bg-white text-blue-600 hover:bg-white/90 font-bold py-6 rounded-xl">
+                <Button className="w-full bg-white text-primary hover:bg-white/90 font-bold py-6 rounded-xl border-none">
                   Inscrever-se
                 </Button>
               </div>
