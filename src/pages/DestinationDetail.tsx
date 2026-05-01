@@ -83,7 +83,7 @@ const DestinationDetail = () => {
           {/* Main Content */}
           <div className="lg:col-span-2 space-y-12">
             <section className="prose prose-invert max-w-none">
-              <p className="text-xl text-white/80 leading-relaxed font-light">
+              <p className="text-xl text-foreground/80 leading-relaxed font-light">
                 {destination.content}
               </p>
               
