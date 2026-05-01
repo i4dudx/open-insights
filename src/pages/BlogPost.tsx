@@ -167,7 +167,7 @@ const BlogPost = () => {
                 <p className="text-white/80">Confira nosso guia completo de destino e planeje sua viagem.</p>
               </div>
               <Link to="/destinos/bali">
-                <Button className="bg-white text-blue-600 hover:bg-slate-100 font-bold px-8 py-6 rounded-xl flex items-center gap-2">
+                <Button className="bg-white text-primary hover:bg-slate-100 font-bold px-8 py-6 rounded-xl flex items-center gap-2 border-none">
                   VER DETALHES DO DESTINO
                   <ChevronRight size={18} />
                 </Button>
