@@ -39,8 +39,7 @@ export const TravelHero = () => {
           </h1>
 
           <p className="text-white/70 text-base lg:text-lg max-w-xl mb-10 leading-relaxed">
-            Desbloqueie experiências extraordinárias em todo o mundo. Curamos jornadas
-            personalizadas que misturam luxo, aventura e imersão cultural.
+            Fundada por especialistas dedicados à arte de viajar, a Paradise Turismo conecta você às melhores experiências do Nordeste e do mundo com segurança e tradição.
           </p>
 
           <div className="flex flex-wrap items-center gap-6">
