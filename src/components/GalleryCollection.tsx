@@ -10,7 +10,7 @@ export const GalleryCollection = () => {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="text-blue-500 font-bold tracking-widest text-sm uppercase mb-3 block"
+            className="text-paradise-green font-bold tracking-widest text-sm uppercase mb-3 block"
           >
             GALERIA DE IMAGENS
           </motion.span>
