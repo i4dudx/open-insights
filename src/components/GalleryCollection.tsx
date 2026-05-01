@@ -67,7 +67,7 @@ export const GalleryCollection = () => {
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            className="relative rounded-2xl overflow-hidden flex flex-col min-h-[550px] bg-[#2563eb]"
+            className="relative rounded-2xl overflow-hidden flex flex-col min-h-[550px] bg-primary"
           >
             {/* Top Image */}
             <div className="h-1/2 overflow-hidden relative">
