@@ -175,14 +175,14 @@ const DestinationDetail = () => {
         </div>
 
         {/* Navigation Footer */}
-        <footer className="mt-24 pt-12 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-8">
+        <footer className="mt-24 pt-12 border-t border-border flex flex-col md:flex-row justify-between items-center gap-8">
           <Link to="/blog">
-            <Button variant="outline" className="border-white/20 text-white hover:bg-white/10 gap-2 px-8 py-6">
+            <Button variant="outline" className="border-border text-foreground hover:bg-muted gap-2 px-8 py-6">
               <ArrowLeft size={18} />
               VOLTAR AO ARQUIVO DO BLOG
             </Button>
           </Link>
-          <Button className="bg-blue-600 hover:bg-blue-700 text-white gap-2 px-8 py-6">
+          <Button className="bg-primary hover:bg-primary/90 text-white gap-2 px-8 py-6">
             PRÓXIMO DESTINO
             <ArrowRight size={18} />
           </Button>
