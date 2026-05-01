@@ -126,7 +126,7 @@ const BlogArchive = () => {
             </div>
 
             {/* Categories */}
-            <div className="bg-white/5 p-8 rounded-3xl border border-white/10">
+            <div className="bg-white p-8 rounded-3xl border border-border shadow-sm">
               <h3 className="text-xl font-bold mb-6">Categorias de Posts</h3>
               <ul className="space-y-4">
                 {CATEGORIES.map((cat) => (
