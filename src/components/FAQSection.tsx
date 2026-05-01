@@ -5,7 +5,7 @@ import { Button } from "./ui/button";
 
 const faqData = [
   {
-    question: "O que é a Travein? O que vocês oferecem?",
+    question: "O que é a Paradise Turismo? O que vocês oferecem?",
     answer: "A Travein é uma agência de viagens premium dedicada a criar jornadas inesquecíveis e experiências personalizadas. Oferecemos destinos exclusivos, suporte completo e serviços de alto padrão para garantir sua viagem dos sonhos."
   },
   {
