@@ -53,7 +53,7 @@ const BlogArchive = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
-    <div className="min-h-screen bg-[#020617] text-white font-sans">
+    <div className="min-h-screen bg-background text-foreground font-sans">
       {/* Navbar - Reused from Index for consistency */}
       <nav className="relative z-50 flex items-center justify-between px-8 lg:px-12 py-6 max-w-[1600px] mx-auto w-full bg-transparent">
         <Logo />
