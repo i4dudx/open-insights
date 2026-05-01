@@ -141,7 +141,7 @@ const About = () => {
             viewport={{ once: true }}
             className="space-y-8"
           >
-            <span className="text-[#2E5BFF] font-bold tracking-[0.2em] uppercase">NOSSA INTRODUÇÃO</span>
+            <span className="text-secondary font-bold tracking-[0.2em] uppercase">NOSSA INTRODUÇÃO</span>
             <h2 className="text-4xl md:text-6xl font-serif font-bold text-white leading-tight">
               Sua Jornada Começa Conosco !!
             </h2>
