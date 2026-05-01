@@ -35,7 +35,7 @@ const FAQItem = ({ question, answer }: { question: string; answer: string }) => 
       onClick={() => setIsOpen(!isOpen)}
     >
       <div className="flex items-center gap-4 lg:gap-6">
-        <div className="flex-shrink-0 w-8 h-8 lg:w-10 lg:h-10 rounded-full bg-[#00D1FF] flex items-center justify-center transition-transform duration-300">
+        <div className="flex-shrink-0 w-8 h-8 lg:w-10 lg:h-10 rounded-full bg-paradise-green flex items-center justify-center transition-transform duration-300">
           {isOpen ? (
             <Plus className="text-white w-4 h-4 lg:w-5 lg:h-5" />
           ) : (
