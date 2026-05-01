@@ -150,7 +150,7 @@ const About = () => {
             </p>
 
             {/* Blockquote */}
-            <div className="bg-[#2E5BFF] p-8 rounded-2xl relative">
+            <div className="bg-primary p-8 rounded-2xl relative">
               <Quote className="absolute top-4 left-4 text-white/20 w-12 h-12" />
               <p className="text-white italic text-xl relative z-10 pl-8">
                 "Viajar não é apenas ver novos lugares, é ganhar novas perspectivas e criar memórias que durarão para sempre."
