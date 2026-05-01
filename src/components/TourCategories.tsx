@@ -14,7 +14,7 @@ const categories = [
     name: "Praias",
     destinations: "10 Destinos",
     price: "$450",
-    icon: <Waves className="text-blue-600 w-6 h-6" />,
+    icon: <Waves className="text-paradise-green w-6 h-6" />,
     image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=2073&auto=format&fit=crop"
   },
   {
