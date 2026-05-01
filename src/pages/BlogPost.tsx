@@ -97,7 +97,7 @@ const BlogPost = () => {
           animate={{ opacity: 1, y: 0 }}
           className="space-y-6"
         >
-          <span className="bg-blue-600/20 text-blue-400 text-xs font-bold uppercase tracking-[0.2em] px-5 py-2.5 rounded-full border border-blue-600/30">
+          <span className="bg-primary/10 text-primary text-xs font-bold uppercase tracking-[0.2em] px-5 py-2.5 rounded-full border border-primary/20">
             {POST_DATA.category}
           </span>
           <h1 className="text-4xl lg:text-6xl font-extrabold tracking-tight leading-tight max-w-4xl mx-auto">
