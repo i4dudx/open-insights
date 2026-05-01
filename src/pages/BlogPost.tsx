@@ -191,13 +191,13 @@ const BlogPost = () => {
                   <button className="w-10 h-10 rounded-full bg-white border border-border flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
                     <Facebook size={18} />
                   </button>
-                  <button className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-blue-400 transition-colors">
+                  <button className="w-10 h-10 rounded-full bg-white border border-border flex items-center justify-center hover:bg-secondary hover:text-white transition-colors">
                     <Twitter size={18} />
                   </button>
-                  <button className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-pink-600 transition-colors">
+                  <button className="w-10 h-10 rounded-full bg-white border border-border flex items-center justify-center hover:bg-pink-600 hover:text-white transition-colors">
                     <Instagram size={18} />
                   </button>
-                  <button className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-blue-500 transition-colors">
+                  <button className="w-10 h-10 rounded-full bg-white border border-border flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
                     <Share2 size={18} />
                   </button>
                 </div>
