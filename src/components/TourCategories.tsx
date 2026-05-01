@@ -105,8 +105,8 @@ export const TourCategories = () => {
               <div className="text-center">
                 <h3 className="text-foreground font-bold text-2xl mb-2">{cat.name}</h3>
                 <div className="space-y-1">
-                  <p className="text-gray-400 text-sm font-medium">{cat.destinations}</p>
-                  <p className="text-gray-500 text-sm">(A partir de {cat.price})</p>
+                  <p className="text-muted-foreground text-sm font-medium">{cat.destinations}</p>
+                  <p className="text-muted-foreground/60 text-sm">(A partir de {cat.price})</p>
                 </div>
               </div>
             </motion.div>
