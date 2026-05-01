@@ -184,7 +184,7 @@ const BlogPost = () => {
             </div>
 
             {/* Article Footer / Share */}
-            <div className="pt-12 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-8">
+            <div className="pt-12 border-t border-border flex flex-col md:flex-row items-center justify-between gap-8">
               <div className="flex items-center gap-4">
                 <span className="text-sm font-bold uppercase tracking-widest text-white/40">Compartilhar:</span>
                 <div className="flex gap-2">
