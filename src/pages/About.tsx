@@ -40,7 +40,7 @@ const About = () => {
   ];
 
   return (
-    <div className="min-h-screen font-sans selection:bg-paradise-orange selection:text-white bg-background">
+    <div className="min-h-screen font-sans selection:bg-paradise-orange selection:text-white bg-white">
       {/* 1. Hero Section */}
       <section className="relative h-[60vh] min-h-[500px] flex flex-col">
         {/* Background with Drone Image */}
@@ -141,16 +141,16 @@ const About = () => {
             viewport={{ once: true }}
             className="space-y-8"
           >
-            <span className="text-secondary font-bold tracking-[0.2em] uppercase">NOSSA INTRODUÇÃO</span>
+            <span className="text-secondary font-bold tracking-[0.2em] uppercase block">NOSSA INTRODUÇÃO</span>
             <h2 className="text-4xl md:text-6xl font-serif font-bold text-foreground leading-tight">
               Sua Jornada Começa Conosco !!
             </h2>
-            <p className="text-gray-600 text-lg leading-relaxed">
+            <p className="text-slate-600 text-lg leading-relaxed">
               Dedicamo-nos a transformar cada viagem numa experiência única e luxuosa. Com anos de experiência no setor de turismo de alto padrão, a Paradise Turismo orgulha-se de oferecer destinos exclusivos que superam as expectativas. Nossa missão é conectar pessoas a momentos inesquecíveis, com total segurança e conforto.
             </p>
 
             {/* Blockquote */}
-            <div className="bg-primary p-8 rounded-2xl relative">
+            <div className="bg-primary-dark p-8 rounded-2xl relative shadow-xl">
               <Quote className="absolute top-4 left-4 text-white/20 w-12 h-12" />
               <p className="text-white italic text-xl relative z-10 pl-8">
                 "Viajar não é apenas ver novos lugares, é ganhar novas perspectivas e criar memórias que durarão para sempre."
@@ -169,7 +169,7 @@ const About = () => {
                   <div className="bg-paradise-green rounded-full p-1">
                     <CheckCircle2 size={16} className="text-white" />
                   </div>
-                  <span className="text-foreground font-semibold">{item}</span>
+                  <span className="text-slate-700 font-semibold">{item}</span>
                 </div>
               ))}
             </div>
@@ -193,7 +193,7 @@ const About = () => {
               <Button className="bg-secondary hover:bg-secondary/90 text-white rounded-full px-10 py-7 text-sm font-bold tracking-wider uppercase shadow-xl">
                 RESERVAR TOUR
               </Button>
-              <Button variant="outline" className="bg-white hover:bg-gray-100 text-[#0A0E1A] border-none rounded-full px-10 py-7 text-sm font-bold tracking-wider uppercase shadow-xl flex items-center gap-3">
+              <Button variant="outline" className="bg-white hover:bg-slate-50 text-primary-dark border-slate-200 rounded-full px-10 py-7 text-sm font-bold tracking-wider uppercase shadow-xl flex items-center gap-3">
                 <Phone size={20} className="text-secondary" />
                 +254-890-0055
               </Button>
@@ -203,7 +203,7 @@ const About = () => {
       </section>
 
       {/* 3. Seção de Pacotes Populares */}
-      <section className="bg-white py-24 px-6 lg:px-12">
+       <section className="bg-slate-50 py-24 px-6 lg:px-12">
         <div className="max-w-7xl mx-auto text-center">
           <motion.h2 
             initial={{ opacity: 0, y: 20 }}
