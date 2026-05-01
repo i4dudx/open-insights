@@ -50,7 +50,7 @@ export const TourCategories = () => {
               initial={{ opacity: 0, x: -20 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
-              className="text-[#38bdf8] text-xs font-bold tracking-[0.4em] uppercase block mb-4"
+              className="text-paradise-green text-xs font-bold tracking-[0.4em] uppercase block mb-4"
             >
               CATEGORIAS DE TURISMO
             </motion.span>
