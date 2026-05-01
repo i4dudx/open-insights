@@ -57,6 +57,19 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        "paradise-blue": {
+          DEFAULT: "hsl(225 60% 45%)",
+          light: "hsl(200 50% 85%)",
+          dark: "hsl(225 70% 30%)",
+        },
+        "paradise-orange": {
+          DEFAULT: "hsl(25 95% 55%)",
+          light: "hsl(35 100% 70%)",
+        },
+        "paradise-green": {
+          DEFAULT: "hsl(110 40% 45%)",
+          dark: "hsl(120 50% 25%)",
+        },
       },
       fontFamily: {
         serif: ['"Cormorant Garamond"', '"DM Serif Display"', 'Georgia', 'serif'],
