@@ -44,7 +44,7 @@ export const RecentBlogs = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.1 }}
-            className="text-white text-4xl lg:text-5xl font-bold font-serif mb-6"
+            className="text-foreground text-4xl lg:text-5xl font-bold font-serif mb-6"
           >
             De Nossos Diários
           </motion.h2>
