@@ -103,13 +103,13 @@ const BlogPost = () => {
           <h1 className="text-4xl lg:text-6xl font-extrabold tracking-tight leading-tight max-w-4xl mx-auto">
             {POST_DATA.title}
           </h1>
-          <div className="flex items-center justify-center gap-6 text-white/60 font-medium">
+          <div className="flex items-center justify-center gap-6 text-muted-foreground font-medium">
             <span className="flex items-center gap-2">
-              <User size={18} className="text-blue-500" /> {POST_DATA.author}
+              <User size={18} className="text-primary" /> {POST_DATA.author}
             </span>
-            <span className="w-1.5 h-1.5 rounded-full bg-white/20" />
+            <span className="w-1.5 h-1.5 rounded-full bg-border" />
             <span className="flex items-center gap-2">
-              <Calendar size={18} className="text-blue-500" /> {POST_DATA.date}
+              <Calendar size={18} className="text-primary" /> {POST_DATA.date}
             </span>
           </div>
         </motion.div>
