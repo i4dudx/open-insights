@@ -28,7 +28,7 @@ export const TravelHero = () => {
           <div className="inline-flex items-center gap-2 mb-6">
             <span className="w-8 h-px bg-secondary" />
             <span className="text-secondary font-bold tracking-[0.25em] text-[10px] lg:text-xs uppercase">
-              Negócios de Viagens e Turismo
+              Paradise Turismo — 33 Anos de Excelência
             </span>
           </div>
 
