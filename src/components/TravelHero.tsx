@@ -4,7 +4,7 @@ import { Button } from "./ui/button";
 
 export const TravelHero = () => {
   return (
-    <section className="relative bg-[#020617] -mt-24 pt-24 pb-32 lg:pb-48 overflow-hidden">
+    <section className="relative bg-background -mt-24 pt-24 pb-32 lg:pb-48 overflow-hidden">
       {/* Background Image (aerial tropical island) + Overlays */}
       <div className="absolute inset-0 z-0">
         <img
@@ -12,9 +12,9 @@ export const TravelHero = () => {
           alt="Vista aérea de ilha tropical"
           className="w-full h-full object-cover"
         />
-        {/* Dark navy gradient overlay to match the reference */}
-        <div className="absolute inset-0 bg-gradient-to-b from-[#020617]/85 via-[#020617]/55 to-[#020617]" />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#020617]/90 via-[#020617]/40 to-transparent" />
+        {/* Deep blue gradient overlay */}
+        <div className="absolute inset-0 bg-gradient-to-b from-primary/85 via-primary/55 to-primary" />
+        <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/40 to-transparent" />
       </div>
 
       {/* Top: Headline + CTAs + Social proof */}
@@ -26,8 +26,8 @@ export const TravelHero = () => {
           className="max-w-3xl"
         >
           <div className="inline-flex items-center gap-2 mb-6">
-            <span className="w-8 h-px bg-blue-400" />
-            <span className="text-blue-400 font-bold tracking-[0.25em] text-[10px] lg:text-xs uppercase">
+            <span className="w-8 h-px bg-secondary" />
+            <span className="text-secondary font-bold tracking-[0.25em] text-[10px] lg:text-xs uppercase">
               Negócios de Viagens e Turismo
             </span>
           </div>
@@ -44,7 +44,7 @@ export const TravelHero = () => {
           </p>
 
           <div className="flex flex-wrap items-center gap-6">
-            <Button className="bg-[#2563eb] hover:bg-blue-700 text-white rounded-full px-8 py-6 text-sm font-bold tracking-[0.15em] uppercase shadow-2xl shadow-blue-600/40 transition-all hover:translate-y-[-2px]">
+            <Button className="bg-secondary hover:bg-secondary/90 text-white rounded-full px-8 py-6 text-sm font-bold tracking-[0.15em] uppercase shadow-2xl shadow-secondary/40 transition-all hover:translate-y-[-2px]">
               Saiba Mais
             </Button>
             <Button
@@ -65,7 +65,7 @@ export const TravelHero = () => {
                     alt="Cliente"
                   />
                 ))}
-                <div className="w-11 h-11 rounded-full border-2 border-[#020617] bg-[#2563eb] flex items-center justify-center text-white text-[10px] font-bold">
+                <div className="w-11 h-11 rounded-full border-2 border-primary bg-secondary flex items-center justify-center text-white text-[10px] font-bold">
                   +2k
                 </div>
               </div>
@@ -119,7 +119,7 @@ export const TravelHero = () => {
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
             <button className="absolute inset-0 m-auto w-20 h-20 bg-white/95 hover:bg-white rounded-full flex items-center justify-center shadow-2xl transition-all hover:scale-110 active:scale-95">
-              <Play fill="#2563eb" size={28} className="ml-1 text-[#2563eb]" strokeWidth={0} />
+              <Play fill="hsl(var(--primary))" size={28} className="ml-1 text-primary" strokeWidth={0} />
             </button>
           </motion.div>
 
@@ -143,7 +143,7 @@ export const TravelHero = () => {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.8, duration: 0.8 }}
-          className="relative z-20 -mt-8 lg:-mt-12 bg-[#2563eb] rounded-3xl px-8 py-10 lg:px-16 lg:py-14 grid grid-cols-1 md:grid-cols-2 gap-10 shadow-[0_30px_60px_-15px_rgba(37,99,235,0.5)]"
+          className="relative z-20 -mt-8 lg:-mt-12 bg-primary rounded-3xl px-8 py-10 lg:px-16 lg:py-14 grid grid-cols-1 md:grid-cols-2 gap-10 shadow-[0_30px_60px_-15px_rgba(30,58,138,0.5)]"
         >
           {/* Item 1 */}
           <div className="flex items-center gap-6">

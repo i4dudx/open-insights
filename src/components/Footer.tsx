@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 
 export const Footer = () => {
   return (
-    <footer className="relative bg-[#2563eb] text-white overflow-hidden">
+    <footer className="relative bg-primary text-white overflow-hidden">
       {/* World Map Dots Pattern overlay - Using a repeating radial gradient to simulate dots */}
       <div 
         className="absolute inset-0 opacity-20 pointer-events-none"
@@ -36,7 +36,7 @@ export const Footer = () => {
                   key={i} 
                   href="#" 
                   aria-label={label}
-                  className="w-11 h-11 rounded-full border border-white/30 flex items-center justify-center transition-all hover:bg-white hover:text-[#2563eb] hover:scale-110 active:scale-95 bg-transparent"
+                  className="w-11 h-11 rounded-full border border-white/30 flex items-center justify-center transition-all hover:bg-white hover:text-primary hover:scale-110 active:scale-95 bg-transparent"
                 >
                   <Icon size={18} />
                 </a>
@@ -84,7 +84,7 @@ export const Footer = () => {
                 placeholder="Seu endereço de e-mail.." 
                 className="w-full px-7 py-5 rounded-full bg-white text-gray-900 focus:outline-none focus:ring-4 focus:ring-white/20 placeholder:text-gray-400 transition-all text-lg"
               />
-              <Button className="w-full bg-transparent border border-white/60 hover:bg-white hover:text-[#2563eb] rounded-full py-8 text-base font-black tracking-widest transition-all uppercase shadow-lg hover:shadow-white/10">
+              <Button className="w-full bg-transparent border border-white/60 hover:bg-white hover:text-primary rounded-full py-8 text-base font-black tracking-widest transition-all uppercase shadow-lg hover:shadow-white/10">
                 INSCREVA-SE AGORA
               </Button>
             </div>
@@ -93,7 +93,7 @@ export const Footer = () => {
       </div>
 
       {/* Bottom Bar */}
-      <div className="bg-[#1e40af] relative z-10 border-t border-white/10">
+      <div className="bg-primary-dark relative z-10 border-t border-white/10">
         <div className="max-w-7xl mx-auto px-6 py-10 flex flex-col lg:flex-row justify-between items-center gap-8 text-center lg:text-left">
           <div className="flex flex-col gap-2">
             <p className="text-white/60 text-base tracking-wide">
