@@ -84,7 +84,7 @@ export const Footer = () => {
                 placeholder="Seu endereço de e-mail.." 
                 className="w-full px-7 py-5 rounded-full bg-white text-gray-900 focus:outline-none focus:ring-4 focus:ring-white/20 placeholder:text-gray-400 transition-all text-lg"
               />
-              <Button className="w-full bg-transparent border border-white/60 hover:bg-white hover:text-[#2563eb] rounded-full py-8 text-base font-black tracking-widest transition-all uppercase shadow-lg hover:shadow-white/10">
+              <Button className="w-full bg-transparent border border-white/60 hover:bg-white hover:text-primary rounded-full py-8 text-base font-black tracking-widest transition-all uppercase shadow-lg hover:shadow-white/10">
                 INSCREVA-SE AGORA
               </Button>
             </div>
