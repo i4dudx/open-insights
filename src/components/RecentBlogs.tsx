@@ -78,7 +78,7 @@ export const RecentBlogs = () => {
                   />
                 </div>
                 
-                <div className="flex items-center gap-4 text-sm text-blue-400/80 mb-4">
+                <div className="flex items-center gap-4 text-sm text-paradise-green/80 mb-4">
                   <div className="flex items-center gap-1.5">
                     <User size={14} />
                     <span>por {blog.author}</span>
