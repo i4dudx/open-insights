@@ -143,7 +143,7 @@ export const TravelHero = () => {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.8, duration: 0.8 }}
-          className="relative z-20 -mt-8 lg:-mt-12 bg-[#2563eb] rounded-3xl px-8 py-10 lg:px-16 lg:py-14 grid grid-cols-1 md:grid-cols-2 gap-10 shadow-[0_30px_60px_-15px_rgba(37,99,235,0.5)]"
+          className="relative z-20 -mt-8 lg:-mt-12 bg-primary rounded-3xl px-8 py-10 lg:px-16 lg:py-14 grid grid-cols-1 md:grid-cols-2 gap-10 shadow-[0_30px_60px_-15px_rgba(30,58,138,0.5)]"
         >
           {/* Item 1 */}
           <div className="flex items-center gap-6">
