@@ -232,7 +232,7 @@ const BlogPost = () => {
               <div className="space-y-6">
                 {RECENT_POSTS.map((post) => (
                   <Link key={post.id} to={`/blog/${post.id}`} className="flex gap-4 group">
-                    <div className="w-20 h-20 rounded-xl overflow-hidden flex-shrink-0 border border-white/10">
+                    <div className="w-20 h-20 rounded-xl overflow-hidden flex-shrink-0 border border-border">
                       <img src={post.image} alt={post.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
                     </div>
                     <div>
