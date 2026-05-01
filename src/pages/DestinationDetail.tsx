@@ -158,7 +158,7 @@ const DestinationDetail = () => {
                       <img src={dest.image} alt={dest.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
                     </div>
                     <div>
-                      <h4 className="font-bold group-hover:text-blue-400 transition-colors">{dest.title}</h4>
+                      <h4 className="font-bold group-hover:text-primary transition-colors">{dest.title}</h4>
                       <div className="flex items-center gap-1 text-yellow-400 mt-1">
                         <Star size={12} fill="currentColor" />
                         <Star size={12} fill="currentColor" />
