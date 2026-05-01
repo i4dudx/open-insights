@@ -28,19 +28,18 @@ export const TravelHero = () => {
           <div className="inline-flex items-center gap-2 mb-6">
             <span className="w-8 h-px bg-secondary" />
             <span className="text-secondary font-bold tracking-[0.25em] text-[10px] lg:text-xs uppercase">
-              Negócios de Viagens e Turismo
+              Paradise Turismo — 33 Anos de Excelência
             </span>
           </div>
 
           <h1 className="text-5xl lg:text-7xl xl:text-8xl font-serif text-white leading-[1.05] mb-8">
-            Sua Grande Viagem & Jornada
+            Experiências de Viagem
             <br />
-            Começa Conosco !!
+            Memoráveis desde 1993
           </h1>
 
           <p className="text-white/70 text-base lg:text-lg max-w-xl mb-10 leading-relaxed">
-            Desbloqueie experiências extraordinárias em todo o mundo. Curamos jornadas
-            personalizadas que misturam luxo, aventura e imersão cultural.
+            Fundada por especialistas dedicados à arte de viajar, a Paradise Turismo conecta você às melhores experiências do Nordeste e do mundo com segurança e tradição.
           </p>
 
           <div className="flex flex-wrap items-center gap-6">
