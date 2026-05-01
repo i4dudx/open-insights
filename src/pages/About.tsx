@@ -190,7 +190,7 @@ const About = () => {
 
             {/* Actions */}
             <div className="flex flex-wrap gap-6 pt-4">
-              <Button className="bg-[#2E5BFF] hover:bg-[#1a44e6] text-white rounded-full px-10 py-7 text-sm font-bold tracking-wider uppercase shadow-xl">
+              <Button className="bg-secondary hover:bg-secondary/90 text-white rounded-full px-10 py-7 text-sm font-bold tracking-wider uppercase shadow-xl">
                 RESERVAR TOUR
               </Button>
               <Button variant="outline" className="bg-white hover:bg-gray-100 text-[#0A0E1A] border-none rounded-full px-10 py-7 text-sm font-bold tracking-wider uppercase shadow-xl flex items-center gap-3">
