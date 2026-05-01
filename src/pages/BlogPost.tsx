@@ -135,7 +135,7 @@ const BlogPost = () => {
             {POST_DATA.content.map((block, idx) => {
               if (block.type === "h2") return <h2 key={idx} className="text-3xl font-bold mt-12 mb-6">{block.text}</h2>;
               if (block.type === "h3") return <h3 key={idx} className="text-2xl font-bold mt-8 mb-4">{block.text}</h3>;
-              if (block.type === "p") return <p key={idx} className="text-lg text-white/70 leading-relaxed mb-6">{block.text}</p>;
+              if (block.type === "p") return <p key={idx} className="text-lg text-foreground/70 leading-relaxed mb-6">{block.text}</p>;
               if (block.type === "quote") return (
                 <div key={idx} className="relative my-12 p-10 bg-blue-600/10 border-l-4 border-blue-500 rounded-2xl">
                   <Quote size={40} className="text-blue-500/30 absolute top-4 right-6" />
