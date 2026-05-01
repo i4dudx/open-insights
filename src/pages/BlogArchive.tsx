@@ -195,7 +195,7 @@ const BlogArchive = () => {
                           <Calendar size={14} className="text-primary" /> {post.date}
                         </span>
                       </div>
-                      <h2 className="text-2xl font-bold group-hover:text-blue-400 transition-colors leading-snug">
+                      <h2 className="text-2xl font-bold group-hover:text-primary transition-colors leading-snug">
                         {post.title}
                       </h2>
                       <p className="text-white/60 line-clamp-2 leading-relaxed">
