@@ -271,10 +271,10 @@ const BlogPost = () => {
         <div className="max-w-[1400px] mx-auto px-6">
           <div className="flex items-end justify-between mb-12">
             <div>
-              <span className="text-blue-400 font-bold uppercase tracking-widest text-xs">Explore mais</span>
+              <span className="text-primary font-bold uppercase tracking-widest text-xs">Explore mais</span>
               <h2 className="text-4xl font-bold mt-2">Posts Relacionados</h2>
             </div>
-            <Link to="/blog" className="text-blue-400 font-bold hover:underline flex items-center gap-2">
+            <Link to="/blog" className="text-primary font-bold hover:underline flex items-center gap-2">
               Ver tudo <ChevronRight size={18} />
             </Link>
           </div>
