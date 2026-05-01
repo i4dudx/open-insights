@@ -49,7 +49,7 @@ const DestinationDetail = () => {
   const destination = destinations.find(d => d.slug === slug) || destinations[0];
 
   return (
-    <div className="min-h-screen bg-[#0A0E1A] text-white">
+    <div className="min-h-screen bg-background text-foreground">
       {/* Hero Banner */}
       <section className="relative h-[70vh] w-full overflow-hidden">
         <motion.img 
@@ -60,7 +60,7 @@ const DestinationDetail = () => {
           alt={destination.title}
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#0A0E1A] via-[#0A0E1A]/40 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent" />
         <div className="absolute bottom-0 left-0 w-full p-8 md:p-16">
           <div className="max-w-7xl mx-auto">
             <motion.div
@@ -68,7 +68,7 @@ const DestinationDetail = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.5 }}
             >
-              <div className="flex items-center gap-2 mb-4 text-blue-400 font-semibold uppercase tracking-widest text-sm">
+              <div className="flex items-center gap-2 mb-4 text-primary font-semibold uppercase tracking-widest text-sm">
                 <MapPin size={16} />
                 Destinos Populares
               </div>
@@ -83,29 +83,29 @@ const DestinationDetail = () => {
           {/* Main Content */}
           <div className="lg:col-span-2 space-y-12">
             <section className="prose prose-invert max-w-none">
-              <p className="text-xl text-white/80 leading-relaxed font-light">
+              <p className="text-xl text-foreground/80 leading-relaxed font-light">
                 {destination.content}
               </p>
               
               {destination.sections.map((section, idx) => (
                 <div key={idx} className="mt-12">
-                  <h2 className="text-3xl font-serif text-white mb-4">{section.subtitle}</h2>
-                  <p className="text-white/70 leading-relaxed">{section.text}</p>
+                  <h2 className="text-3xl font-serif text-foreground mb-4">{section.subtitle}</h2>
+                  <p className="text-foreground/70 leading-relaxed">{section.text}</p>
                 </div>
               ))}
             </section>
 
             {/* Highlights List */}
-            <section className="bg-white/5 border border-white/10 rounded-3xl p-8 md:p-12">
+            <section className="bg-white border border-border rounded-3xl p-8 md:p-12 shadow-sm">
               <h3 className="text-2xl font-serif mb-8 flex items-center gap-3">
-                <Info className="text-blue-400" />
+                <Info className="text-primary" />
                 Destaques do Destino
               </h3>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                 {destination.highlights.map((item, idx) => (
                   <div key={idx} className="space-y-1">
-                    <span className="text-white/40 text-sm font-bold uppercase tracking-wider">{item.label}</span>
-                    <p className="text-white text-lg">{item.value}</p>
+                    <span className="text-muted-foreground text-sm font-bold uppercase tracking-wider">{item.label}</span>
+                    <p className="text-foreground text-lg">{item.value}</p>
                   </div>
                 ))}
               </div>
@@ -114,7 +114,7 @@ const DestinationDetail = () => {
             {/* Image Gallery Mosaic */}
             <section className="space-y-8">
               <h3 className="text-3xl font-serif flex items-center gap-3">
-                <Camera className="text-blue-400" />
+                <Camera className="text-primary" />
                 Galeria de Inspiração
               </h3>
               <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
@@ -134,14 +134,14 @@ const DestinationDetail = () => {
           {/* Sidebar */}
           <aside className="space-y-12">
             {/* Inquiry Form */}
-            <div className="bg-blue-600 rounded-3xl p-8 shadow-2xl">
-              <h3 className="text-2xl font-serif mb-2">Consulta sobre este Destino</h3>
-              <p className="text-blue-100 text-sm mb-6">Fale com um especialista para planejar sua viagem.</p>
+            <div className="bg-primary rounded-3xl p-8 shadow-2xl">
+              <h3 className="text-2xl font-serif mb-2 text-white">Consulta sobre este Destino</h3>
+              <p className="text-white/80 text-sm mb-6">Fale com um especialista para planejar sua viagem.</p>
               <form className="space-y-4">
-                <Input placeholder="Seu Nome" className="bg-white/10 border-white/20 text-white placeholder:text-white/50 focus:bg-white/20" />
-                <Input placeholder="Seu Email" type="email" className="bg-white/10 border-white/20 text-white placeholder:text-white/50 focus:bg-white/20" />
-                <Textarea placeholder="Sua Mensagem" className="bg-white/10 border-white/20 text-white placeholder:text-white/50 focus:bg-white/20 min-h-[120px]" />
-                <Button className="w-full bg-white text-blue-600 hover:bg-slate-100 font-bold py-6 gap-2">
+                <Input placeholder="Seu Nome" className="bg-white/10 border-white/20 text-white placeholder:text-white/70 focus:bg-white/20" />
+                <Input placeholder="Seu Email" type="email" className="bg-white/10 border-white/20 text-white placeholder:text-white/70 focus:bg-white/20" />
+                <Textarea placeholder="Sua Mensagem" className="bg-white/10 border-white/20 text-white placeholder:text-white/70 focus:bg-white/20 min-h-[120px]" />
+                <Button className="w-full bg-secondary text-white hover:bg-secondary/90 font-bold py-6 gap-2 border-none">
                   <Send size={18} />
                   ENVIAR CONSULTA
                 </Button>
@@ -150,7 +150,7 @@ const DestinationDetail = () => {
 
             {/* Other Destinations */}
             <div className="space-y-6">
-              <h3 className="text-xl font-serif border-b border-white/10 pb-4">Outros Destinos Populares</h3>
+              <h3 className="text-xl font-serif border-b border-border pb-4">Outros Destinos Populares</h3>
               <div className="space-y-4">
                 {otherDestinations.map((dest, idx) => (
                   <Link key={idx} to={`/destinos/${dest.slug}`} className="group flex items-center gap-4">
@@ -158,7 +158,7 @@ const DestinationDetail = () => {
                       <img src={dest.image} alt={dest.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
                     </div>
                     <div>
-                      <h4 className="font-bold group-hover:text-blue-400 transition-colors">{dest.title}</h4>
+                      <h4 className="font-bold group-hover:text-primary transition-colors">{dest.title}</h4>
                       <div className="flex items-center gap-1 text-yellow-400 mt-1">
                         <Star size={12} fill="currentColor" />
                         <Star size={12} fill="currentColor" />
@@ -175,14 +175,14 @@ const DestinationDetail = () => {
         </div>
 
         {/* Navigation Footer */}
-        <footer className="mt-24 pt-12 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-8">
+        <footer className="mt-24 pt-12 border-t border-border flex flex-col md:flex-row justify-between items-center gap-8">
           <Link to="/blog">
-            <Button variant="outline" className="border-white/20 text-white hover:bg-white/10 gap-2 px-8 py-6">
+            <Button variant="outline" className="border-border text-foreground hover:bg-muted gap-2 px-8 py-6">
               <ArrowLeft size={18} />
               VOLTAR AO ARQUIVO DO BLOG
             </Button>
           </Link>
-          <Button className="bg-blue-600 hover:bg-blue-700 text-white gap-2 px-8 py-6">
+          <Button className="bg-primary hover:bg-primary/90 text-white gap-2 px-8 py-6">
             PRÓXIMO DESTINO
             <ArrowRight size={18} />
           </Button>

@@ -53,23 +53,23 @@ const BlogArchive = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
-    <div className="min-h-screen bg-[#020617] text-white font-sans">
+    <div className="min-h-screen bg-background text-foreground font-sans">
       {/* Navbar - Reused from Index for consistency */}
       <nav className="relative z-50 flex items-center justify-between px-8 lg:px-12 py-6 max-w-[1600px] mx-auto w-full bg-transparent">
         <Logo />
 
-        <div className="hidden lg:flex items-center gap-8 bg-white/5 backdrop-blur-md border border-white/10 rounded-full px-10 py-4">
-          <Link to="/" className="text-white/90 hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Início</Link>
-          <Link to="/about" className="text-white/90 hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Sobre Nós</Link>
-          <Link to="/" className="text-white/90 hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</Link>
-          <Link to="/blog" className="text-blue-400 text-sm font-bold tracking-wider uppercase flex items-center gap-1">
+        <div className="hidden lg:flex items-center gap-8 bg-white/95 backdrop-blur-md border border-border/50 shadow-sm rounded-full px-10 py-4">
+          <Link to="/" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Início</Link>
+          <Link to="/about" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Sobre Nós</Link>
+          <Link to="/" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</Link>
+          <Link to="/blog" className="text-primary text-sm font-bold tracking-wider uppercase flex items-center gap-1">
             Blog <ChevronDown size={14} />
           </Link>
-          <Link to="/" className="text-white/90 hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Contato</Link>
+          <Link to="/" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Contato</Link>
         </div>
 
         <div className="hidden lg:flex items-center gap-3">
-          <Button className="bg-[#2563eb] hover:bg-blue-700 text-white rounded-md px-7 py-6 text-sm font-bold tracking-wider uppercase transition-all hover:scale-105">
+          <Button className="bg-secondary hover:bg-secondary/90 text-white rounded-md px-7 py-6 text-sm font-bold tracking-wider uppercase transition-all hover:scale-105">
             Reserve Agora
           </Button>
         </div>
@@ -97,7 +97,7 @@ const BlogArchive = () => {
           >
             Arquivo de Blog
           </motion.h1>
-          <div className="flex items-center justify-center gap-2 text-blue-400 font-medium">
+          <div className="flex items-center justify-center gap-2 text-secondary font-medium">
             <Link to="/" className="hover:underline">Início</Link>
             <ChevronRight size={16} />
             <span className="text-white/80">Blog</span>
@@ -112,26 +112,26 @@ const BlogArchive = () => {
           {/* Sidebar (Left) */}
           <aside className="w-full lg:w-1/3 space-y-12">
             {/* Search */}
-            <div className="bg-white/5 p-8 rounded-3xl border border-white/10">
+            <div className="bg-white p-8 rounded-3xl border border-border shadow-sm">
               <h3 className="text-xl font-bold mb-6">Buscar no Blog</h3>
               <div className="relative">
                 <Input 
                   placeholder="Pesquisar posts..." 
-                  className="bg-white/5 border-white/10 rounded-full py-6 pl-6 pr-12 text-white placeholder:text-white/40 focus:ring-blue-500"
+                  className="bg-muted border-border rounded-full py-6 pl-6 pr-12 text-foreground placeholder:text-muted-foreground focus:ring-primary"
                 />
-                <button className="absolute right-4 top-1/2 -translate-y-1/2 text-blue-400">
+                <button className="absolute right-4 top-1/2 -translate-y-1/2 text-primary">
                   <Search size={20} />
                 </button>
               </div>
             </div>
 
             {/* Categories */}
-            <div className="bg-white/5 p-8 rounded-3xl border border-white/10">
+            <div className="bg-white p-8 rounded-3xl border border-border shadow-sm">
               <h3 className="text-xl font-bold mb-6">Categorias de Posts</h3>
               <ul className="space-y-4">
                 {CATEGORIES.map((cat) => (
                   <li key={cat}>
-                    <button className="flex items-center justify-between w-full text-white/70 hover:text-blue-400 transition-colors group">
+                    <button className="flex items-center justify-between w-full text-foreground/70 hover:text-primary transition-colors group">
                       <span className="font-medium">{cat}</span>
                       <ChevronRight size={16} className="opacity-0 group-hover:opacity-100 transition-opacity" />
                     </button>
@@ -141,7 +141,7 @@ const BlogArchive = () => {
             </div>
 
             {/* Recent Posts */}
-            <div className="bg-white/5 p-8 rounded-3xl border border-white/10">
+            <div className="bg-white p-8 rounded-3xl border border-border shadow-sm">
               <h3 className="text-xl font-bold mb-6">Posts Recentes</h3>
               <div className="space-y-6">
                 {RECENT_POSTS.map((post) => (
@@ -150,10 +150,10 @@ const BlogArchive = () => {
                       <img src={post.image} alt={post.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
                     </div>
                     <div>
-                      <h4 className="font-bold text-sm leading-tight group-hover:text-blue-400 transition-colors mb-1">
+                      <h4 className="font-bold text-sm leading-tight group-hover:text-primary transition-colors mb-1">
                         {post.title}
                       </h4>
-                      <p className="text-white/50 text-xs flex items-center gap-1">
+                      <p className="text-muted-foreground text-xs flex items-center gap-1">
                         <Calendar size={12} /> {post.date}
                       </p>
                     </div>
@@ -180,25 +180,25 @@ const BlogArchive = () => {
                         className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                       />
                       <div className="absolute top-6 left-6">
-                        <span className="bg-blue-600 text-white text-[10px] font-bold uppercase tracking-widest px-4 py-2 rounded-full">
+                        <span className="bg-primary text-white text-[10px] font-bold uppercase tracking-widest px-4 py-2 rounded-full">
                           {post.category}
                         </span>
                       </div>
                     </div>
                     <div className="space-y-3 px-2">
-                      <div className="flex items-center gap-4 text-white/50 text-sm">
-                        <span className="flex items-center gap-1.5 font-medium">
-                          <User size={14} className="text-blue-400" /> {post.author}
+                      <div className="flex items-center gap-4 text-muted-foreground text-sm">
+                        <span className="flex items-center gap-1.5 font-medium text-foreground">
+                          <User size={14} className="text-primary" /> {post.author}
                         </span>
-                        <span className="w-1 h-1 rounded-full bg-white/20" />
-                        <span className="flex items-center gap-1.5 font-medium">
-                          <Calendar size={14} className="text-blue-400" /> {post.date}
+                        <span className="w-1 h-1 rounded-full bg-border" />
+                        <span className="flex items-center gap-1.5 font-medium text-foreground">
+                          <Calendar size={14} className="text-primary" /> {post.date}
                         </span>
                       </div>
-                      <h2 className="text-2xl font-bold group-hover:text-blue-400 transition-colors leading-snug">
+                      <h2 className="text-2xl font-bold group-hover:text-primary transition-colors leading-snug">
                         {post.title}
                       </h2>
-                      <p className="text-white/60 line-clamp-2 leading-relaxed">
+                      <p className="text-muted-foreground line-clamp-2 leading-relaxed">
                         {post.excerpt}
                       </p>
                     </div>
@@ -209,9 +209,9 @@ const BlogArchive = () => {
 
             {/* Pagination Placeholder */}
             <div className="mt-16 flex items-center justify-center gap-3">
-              <Button variant="outline" className="w-12 h-12 rounded-full border-white/10 bg-white/5 hover:bg-blue-600 hover:border-blue-600 transition-all">1</Button>
-              <Button variant="outline" className="w-12 h-12 rounded-full border-white/10 bg-white/5 hover:bg-blue-600 hover:border-blue-600 transition-all">2</Button>
-              <Button variant="outline" className="w-12 h-12 rounded-full border-white/10 bg-white/5 hover:bg-blue-600 hover:border-blue-600 transition-all">
+              <Button variant="outline" className="w-12 h-12 rounded-full border-border bg-white text-foreground hover:bg-primary hover:text-white hover:border-primary transition-all">1</Button>
+              <Button variant="outline" className="w-12 h-12 rounded-full border-border bg-white text-foreground hover:bg-primary hover:text-white hover:border-primary transition-all">2</Button>
+              <Button variant="outline" className="w-12 h-12 rounded-full border-border bg-white text-foreground hover:bg-primary hover:text-white hover:border-primary transition-all">
                 <ChevronRight size={20} />
               </Button>
             </div>

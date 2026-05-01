@@ -40,7 +40,7 @@ const About = () => {
   ];
 
   return (
-    <div className="min-h-screen font-sans selection:bg-[#2E5BFF] selection:text-white bg-[#0A0E1A]">
+    <div className="min-h-screen font-sans selection:bg-paradise-orange selection:text-white bg-background">
       {/* 1. Hero Section */}
       <section className="relative h-[60vh] min-h-[500px] flex flex-col">
         {/* Background with Drone Image */}
@@ -61,7 +61,7 @@ const About = () => {
           {/* Desktop Menu */}
           <div className="hidden lg:flex items-center gap-8 text-white/90">
             <Link to="/" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Início</Link>
-            <Link to="/about" className="text-[#2E5BFF] text-sm font-bold tracking-wider uppercase transition-colors">Sobre Nós</Link>
+            <Link to="/about" className="text-primary text-sm font-bold tracking-wider uppercase transition-colors">Sobre Nós</Link>
             <a href="#" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</a>
             <a href="#" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Blog</a>
             <a href="#" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Contato</a>
@@ -69,10 +69,10 @@ const About = () => {
 
           {/* Actions */}
           <div className="hidden lg:flex items-center gap-4">
-            <button className="text-white hover:text-[#2E5BFF] transition-colors">
+            <button className="text-white hover:text-secondary transition-colors">
               <User size={20} />
             </button>
-            <Button className="bg-[#2E5BFF] hover:bg-[#1a44e6] text-white rounded-full px-8 py-6 text-sm font-bold tracking-wider uppercase transition-all shadow-lg hover:shadow-[#2E5BFF]/20">
+            <Button className="bg-secondary hover:bg-secondary/90 text-white rounded-full px-8 py-6 text-sm font-bold tracking-wider uppercase transition-all shadow-lg hover:shadow-secondary/20">
               Reserve Agora
             </Button>
           </div>
@@ -94,7 +94,7 @@ const About = () => {
               {["Início", "Sobre Nós", "Destinos", "Blog", "Contato"].map((item) => (
                 <Link key={item} to={item === "Início" ? "/" : "/about"} className="text-white text-lg font-semibold uppercase tracking-wider">{item}</Link>
               ))}
-              <Button className="bg-[#2E5BFF] hover:bg-[#1a44e6] w-full rounded-full py-6 text-sm font-bold uppercase tracking-wider">Reserve Agora</Button>
+              <Button className="bg-secondary hover:bg-secondary/90 w-full rounded-full py-6 text-sm font-bold uppercase tracking-wider">Reserve Agora</Button>
             </div>
           </motion.div>
         )}
@@ -112,7 +112,7 @@ const About = () => {
       </section>
 
       {/* 2. Seção de Introdução */}
-      <section className="bg-[#0A0E1A] py-24 px-6 lg:px-12">
+      <section className="bg-background py-24 px-6 lg:px-12">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           {/* Left Side: Images */}
           <motion.div 
@@ -129,7 +129,7 @@ const About = () => {
               />
               {/* Play Button */}
               <button className="absolute inset-0 m-auto w-24 h-24 bg-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform group">
-                <Play size={32} className="text-[#2E5BFF] fill-[#2E5BFF] group-hover:scale-110 transition-transform ml-1" />
+                <Play size={32} className="text-primary fill-primary group-hover:scale-110 transition-transform ml-1" />
               </button>
             </div>
           </motion.div>
@@ -141,7 +141,7 @@ const About = () => {
             viewport={{ once: true }}
             className="space-y-8"
           >
-            <span className="text-[#2E5BFF] font-bold tracking-[0.2em] uppercase">NOSSA INTRODUÇÃO</span>
+            <span className="text-secondary font-bold tracking-[0.2em] uppercase">NOSSA INTRODUÇÃO</span>
             <h2 className="text-4xl md:text-6xl font-serif font-bold text-white leading-tight">
               Sua Jornada Começa Conosco !!
             </h2>
@@ -150,7 +150,7 @@ const About = () => {
             </p>
 
             {/* Blockquote */}
-            <div className="bg-[#2E5BFF] p-8 rounded-2xl relative">
+            <div className="bg-primary p-8 rounded-2xl relative">
               <Quote className="absolute top-4 left-4 text-white/20 w-12 h-12" />
               <p className="text-white italic text-xl relative z-10 pl-8">
                 "Viajar não é apenas ver novos lugares, é ganhar novas perspectivas e criar memórias que durarão para sempre."
@@ -166,7 +166,7 @@ const About = () => {
                 "Segurança Garantida"
               ].map((item) => (
                 <div key={item} className="flex items-center gap-3">
-                  <div className="bg-[#2E5BFF] rounded-full p-1">
+                  <div className="bg-paradise-green rounded-full p-1">
                     <CheckCircle2 size={16} className="text-white" />
                   </div>
                   <span className="text-white font-semibold">{item}</span>
@@ -190,11 +190,11 @@ const About = () => {
 
             {/* Actions */}
             <div className="flex flex-wrap gap-6 pt-4">
-              <Button className="bg-[#2E5BFF] hover:bg-[#1a44e6] text-white rounded-full px-10 py-7 text-sm font-bold tracking-wider uppercase shadow-xl">
+              <Button className="bg-secondary hover:bg-secondary/90 text-white rounded-full px-10 py-7 text-sm font-bold tracking-wider uppercase shadow-xl">
                 RESERVAR TOUR
               </Button>
               <Button variant="outline" className="bg-white hover:bg-gray-100 text-[#0A0E1A] border-none rounded-full px-10 py-7 text-sm font-bold tracking-wider uppercase shadow-xl flex items-center gap-3">
-                <Phone size={20} className="text-[#2E5BFF]" />
+                <Phone size={20} className="text-secondary" />
                 +254-890-0055
               </Button>
             </div>
@@ -209,7 +209,7 @@ const About = () => {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-[#0A0E1A] text-5xl md:text-6xl font-serif font-bold mb-16"
+            className="text-foreground text-5xl md:text-6xl font-serif font-bold mb-16"
           >
             Oferecemos os Melhores Destinos
           </motion.h2>
@@ -227,7 +227,7 @@ const About = () => {
                 {/* Card Top Image */}
                 <div className="relative h-64 overflow-hidden">
                   <img src={pkg.image} alt={pkg.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
-                  <div className="absolute top-4 left-4 bg-[#2E5BFF] rounded-full px-4 py-1.5 flex items-center gap-2">
+                  <div className="absolute top-4 left-4 bg-primary rounded-full px-4 py-1.5 flex items-center gap-2">
                     <Globe size={14} className="text-white" />
                     <span className="text-white text-xs font-bold uppercase tracking-wider">{pkg.country}</span>
                   </div>
@@ -241,25 +241,25 @@ const About = () => {
 
                 {/* Card Body */}
                 <div className="p-8 text-left">
-                  <h3 className="text-[#0A0E1A] text-xl font-bold mb-6 group-hover:text-[#2E5BFF] transition-colors">
+                  <h3 className="text-foreground text-xl font-bold mb-6 group-hover:text-primary transition-colors">
                     {pkg.title}
                   </h3>
                   <div className="flex items-center gap-6 mb-8 text-gray-500">
                     <div className="flex items-center gap-2">
-                      <User size={18} className="text-[#2E5BFF]" />
+                      <User size={18} className="text-primary" />
                       <span className="text-sm">Pax: {pkg.pax}</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <Search size={18} className="text-[#2E5BFF]" />
+                      <Search size={18} className="text-primary" />
                       <span className="text-sm">Tempo: {pkg.time}</span>
                     </div>
                   </div>
                   <div className="pt-6 border-t border-gray-100 flex items-center justify-between">
                     <div>
                       <p className="text-gray-400 text-xs uppercase font-bold tracking-widest">A partir de:</p>
-                      <p className="text-[#2E5BFF] text-2xl font-bold">${pkg.price}</p>
+                      <p className="text-primary text-2xl font-bold">${pkg.price}</p>
                     </div>
-                    <a href="#" className="flex items-center gap-2 text-[#0A0E1A] font-bold text-sm uppercase tracking-wider group/link hover:text-[#2E5BFF] transition-colors">
+                    <a href="#" className="flex items-center gap-2 text-foreground font-bold text-sm uppercase tracking-wider group/link hover:text-primary transition-colors">
                       RESERVAR AGORA <ArrowRight size={18} className="group-hover/link:translate-x-1 transition-transform" />
                     </a>
                   </div>
