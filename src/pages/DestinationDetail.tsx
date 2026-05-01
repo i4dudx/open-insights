@@ -138,10 +138,10 @@ const DestinationDetail = () => {
               <h3 className="text-2xl font-serif mb-2 text-white">Consulta sobre este Destino</h3>
               <p className="text-white/80 text-sm mb-6">Fale com um especialista para planejar sua viagem.</p>
               <form className="space-y-4">
-                <Input placeholder="Seu Nome" className="bg-white/10 border-white/20 text-white placeholder:text-white/50 focus:bg-white/20" />
-                <Input placeholder="Seu Email" type="email" className="bg-white/10 border-white/20 text-white placeholder:text-white/50 focus:bg-white/20" />
-                <Textarea placeholder="Sua Mensagem" className="bg-white/10 border-white/20 text-white placeholder:text-white/50 focus:bg-white/20 min-h-[120px]" />
-                <Button className="w-full bg-white text-blue-600 hover:bg-slate-100 font-bold py-6 gap-2">
+                <Input placeholder="Seu Nome" className="bg-white/10 border-white/20 text-white placeholder:text-white/70 focus:bg-white/20" />
+                <Input placeholder="Seu Email" type="email" className="bg-white/10 border-white/20 text-white placeholder:text-white/70 focus:bg-white/20" />
+                <Textarea placeholder="Sua Mensagem" className="bg-white/10 border-white/20 text-white placeholder:text-white/70 focus:bg-white/20 min-h-[120px]" />
+                <Button className="w-full bg-secondary text-white hover:bg-secondary/90 font-bold py-6 gap-2 border-none">
                   <Send size={18} />
                   ENVIAR CONSULTA
                 </Button>
