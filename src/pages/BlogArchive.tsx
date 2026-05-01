@@ -186,13 +186,13 @@ const BlogArchive = () => {
                       </div>
                     </div>
                     <div className="space-y-3 px-2">
-                      <div className="flex items-center gap-4 text-white/50 text-sm">
-                        <span className="flex items-center gap-1.5 font-medium">
-                          <User size={14} className="text-blue-400" /> {post.author}
+                      <div className="flex items-center gap-4 text-muted-foreground text-sm">
+                        <span className="flex items-center gap-1.5 font-medium text-foreground">
+                          <User size={14} className="text-primary" /> {post.author}
                         </span>
-                        <span className="w-1 h-1 rounded-full bg-white/20" />
-                        <span className="flex items-center gap-1.5 font-medium">
-                          <Calendar size={14} className="text-blue-400" /> {post.date}
+                        <span className="w-1 h-1 rounded-full bg-border" />
+                        <span className="flex items-center gap-1.5 font-medium text-foreground">
+                          <Calendar size={14} className="text-primary" /> {post.date}
                         </span>
                       </div>
                       <h2 className="text-2xl font-bold group-hover:text-blue-400 transition-colors leading-snug">
