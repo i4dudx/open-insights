@@ -18,7 +18,7 @@ export const TravelHero = () => {
       </div>
 
       {/* Top: Headline + CTAs + Social proof */}
-      <div className="relative z-10 max-w-7xl mx-auto px-6 pt-16 lg:pt-24">
+      <div className="relative z-10 max-w-7xl mx-auto px-6">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
