@@ -94,7 +94,7 @@ const About = () => {
               {["Início", "Sobre Nós", "Destinos", "Blog", "Contato"].map((item) => (
                 <Link key={item} to={item === "Início" ? "/" : "/about"} className="text-white text-lg font-semibold uppercase tracking-wider">{item}</Link>
               ))}
-              <Button className="bg-[#2E5BFF] hover:bg-[#1a44e6] w-full rounded-full py-6 text-sm font-bold uppercase tracking-wider">Reserve Agora</Button>
+              <Button className="bg-secondary hover:bg-secondary/90 w-full rounded-full py-6 text-sm font-bold uppercase tracking-wider">Reserve Agora</Button>
             </div>
           </motion.div>
         )}
