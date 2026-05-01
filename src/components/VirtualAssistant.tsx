@@ -111,7 +111,7 @@ export const VirtualAssistant = () => {
                   <div
                     className={`max-w-[80%] p-3 rounded-2xl text-sm ${
                       msg.sender === "user"
-                        ? "bg-blue-600 text-white rounded-tr-none"
+                        ? "bg-primary text-white rounded-tr-none"
                         : "bg-white/10 text-white rounded-tl-none"
                     }`}
                   >
