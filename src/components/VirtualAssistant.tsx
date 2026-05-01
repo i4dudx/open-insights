@@ -136,7 +136,7 @@ export const VirtualAssistant = () => {
                 <Button
                   onClick={handleSend}
                   size="icon"
-                  className="rounded-full bg-blue-600 hover:bg-blue-700 h-9 w-9 shrink-0"
+                  className="rounded-full bg-primary hover:bg-primary/90 h-9 w-9 shrink-0"
                 >
                   <Send size={16} />
                 </Button>
