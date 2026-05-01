@@ -16,7 +16,7 @@ export const VirtualAssistant = () => {
   const [messages, setMessages] = useState<Message[]>([
     {
       id: "1",
-      text: "Olá! Sou o assistente virtual da Paradise Turismo. Como posso ajudar você com seus roteiros hoje?",
+      text: "Olá! Sou o assistente da Paradise Turismo. Como posso ajudar com sua viagem hoje?",
       sender: "bot",
       timestamp: new Date(),
     },
