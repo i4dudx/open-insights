@@ -33,9 +33,9 @@ export const TravelHero = () => {
           </div>
 
           <h1 className="text-5xl lg:text-7xl xl:text-8xl font-serif text-white leading-[1.05] mb-8">
-            Sua Grande Viagem & Jornada
+            Experiências de Viagem
             <br />
-            Começa Conosco !!
+            Memoráveis desde 1993
           </h1>
 
           <p className="text-white/70 text-base lg:text-lg max-w-xl mb-10 leading-relaxed">
