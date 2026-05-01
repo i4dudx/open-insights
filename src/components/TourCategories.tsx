@@ -42,7 +42,7 @@ const categories = [
 
 export const TourCategories = () => {
   return (
-    <section className="bg-[#020617] py-24 px-6 md:px-12">
+    <section className="bg-background py-24 px-6 md:px-12">
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-20">
           <div className="text-left">
