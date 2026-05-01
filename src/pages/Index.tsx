@@ -52,7 +52,7 @@ const Index = () => {
 
         {/* Mobile Menu Toggle */}
         <button
-          className="lg:hidden text-foreground p-2"
+          className="lg:hidden text-white p-2"
           onClick={() => setIsMenuOpen(!isMenuOpen)}
         >
           {isMenuOpen ? <X size={28} /> : <Menu size={28} />}
