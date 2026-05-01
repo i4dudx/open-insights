@@ -112,7 +112,7 @@ const About = () => {
       </section>
 
       {/* 2. Seção de Introdução */}
-      <section className="bg-background py-24 px-6 lg:px-12">
+      <section className="bg-white py-24 px-6 lg:px-12">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           {/* Left Side: Images */}
           <motion.div 
@@ -142,10 +142,10 @@ const About = () => {
             className="space-y-8"
           >
             <span className="text-secondary font-bold tracking-[0.2em] uppercase">NOSSA INTRODUÇÃO</span>
-            <h2 className="text-4xl md:text-6xl font-serif font-bold text-white leading-tight">
+            <h2 className="text-4xl md:text-6xl font-serif font-bold text-foreground leading-tight">
               Sua Jornada Começa Conosco !!
             </h2>
-            <p className="text-gray-400 text-lg leading-relaxed">
+            <p className="text-gray-600 text-lg leading-relaxed">
               Dedicamo-nos a transformar cada viagem numa experiência única e luxuosa. Com anos de experiência no setor de turismo de alto padrão, a Paradise Turismo orgulha-se de oferecer destinos exclusivos que superam as expectativas. Nossa missão é conectar pessoas a momentos inesquecíveis, com total segurança e conforto.
             </p>
 
@@ -169,7 +169,7 @@ const About = () => {
                   <div className="bg-paradise-green rounded-full p-1">
                     <CheckCircle2 size={16} className="text-white" />
                   </div>
-                  <span className="text-white font-semibold">{item}</span>
+                  <span className="text-foreground font-semibold">{item}</span>
                 </div>
               ))}
             </div>
