@@ -19,7 +19,7 @@ const Index = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
-    <div className="min-h-screen font-sans selection:bg-blue-500 selection:text-white bg-[#020617]">
+    <div className="min-h-screen font-sans selection:bg-paradise-orange selection:text-white bg-background">
       {/* Navbar */}
       <nav className="relative z-50 flex items-center justify-between px-8 lg:px-12 py-6 max-w-[1600px] mx-auto w-full">
         {/* Logo */}
