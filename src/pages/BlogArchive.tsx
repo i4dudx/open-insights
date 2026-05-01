@@ -117,9 +117,9 @@ const BlogArchive = () => {
               <div className="relative">
                 <Input 
                   placeholder="Pesquisar posts..." 
-                  className="bg-white/5 border-white/10 rounded-full py-6 pl-6 pr-12 text-white placeholder:text-white/40 focus:ring-blue-500"
+                  className="bg-muted border-border rounded-full py-6 pl-6 pr-12 text-foreground placeholder:text-muted-foreground focus:ring-primary"
                 />
-                <button className="absolute right-4 top-1/2 -translate-y-1/2 text-blue-400">
+                <button className="absolute right-4 top-1/2 -translate-y-1/2 text-primary">
                   <Search size={20} />
                 </button>
               </div>
