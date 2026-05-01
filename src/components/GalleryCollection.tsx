@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 
 export const GalleryCollection = () => {
   return (
-    <section className="bg-[#020617] py-24 px-6 md:px-12">
+    <section className="bg-background py-24 px-6 md:px-12">
       <div className="max-w-[1400px] mx-auto">
         {/* Header */}
         <div className="text-center mb-16">
@@ -10,7 +10,7 @@ export const GalleryCollection = () => {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="text-blue-500 font-bold tracking-widest text-sm uppercase mb-3 block"
+            className="text-paradise-green font-bold tracking-widest text-sm uppercase mb-3 block"
           >
             GALERIA DE IMAGENS
           </motion.span>
@@ -18,7 +18,7 @@ export const GalleryCollection = () => {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="text-4xl md:text-5xl font-bold text-white mb-6"
+            className="text-4xl md:text-5xl font-bold text-foreground mb-6"
           >
             Nossa Coleção
           </motion.h2>
@@ -26,7 +26,7 @@ export const GalleryCollection = () => {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="text-gray-400 max-w-2xl mx-auto"
+            className="text-muted-foreground max-w-2xl mx-auto"
           >
             Capture os melhores momentos de suas viagens. Nossa galeria mostra a beleza e a emoção de explorar novos horizontes.
           </motion.p>
@@ -67,7 +67,7 @@ export const GalleryCollection = () => {
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            className="relative rounded-2xl overflow-hidden flex flex-col min-h-[550px] bg-[#2563eb]"
+            className="relative rounded-2xl overflow-hidden flex flex-col min-h-[550px] bg-primary"
           >
             {/* Top Image */}
             <div className="h-1/2 overflow-hidden relative">
@@ -87,13 +87,13 @@ export const GalleryCollection = () => {
             </div>
 
             {/* Bottom Content with Wave */}
-            <div className="relative flex-1 flex flex-col items-center justify-center p-8 text-center bg-[#2563eb]">
+            <div className="relative flex-1 flex flex-col items-center justify-center p-8 text-center bg-primary">
               {/* Wave Divider SVG */}
               <div className="absolute top-0 left-0 w-full -translate-y-[99%]">
                 <svg
                   viewBox="0 0 500 150"
                   preserveAspectRatio="none"
-                  className="w-full h-20 fill-[#2563eb]"
+                  className="w-full h-20 fill-primary"
                 >
                   <path d="M0,80 C150,180 350,0 500,80 L500,150 L0,150 Z"></path>
                 </svg>

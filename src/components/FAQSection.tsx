@@ -5,8 +5,8 @@ import { Button } from "./ui/button";
 
 const faqData = [
   {
-    question: "O que é a Travein? O que vocês oferecem?",
-    answer: "A Travein é uma agência de viagens premium dedicada a criar jornadas inesquecíveis e experiências personalizadas. Oferecemos destinos exclusivos, suporte completo e serviços de alto padrão para garantir sua viagem dos sonhos."
+    question: "O que é a Paradise Turismo? O que vocês oferecem?",
+    answer: "A Paradise Turismo é uma agência de viagens premium dedicada a criar jornadas inesquecíveis e experiências personalizadas. Oferecemos destinos exclusivos, suporte completo e serviços de alto padrão para garantir sua viagem dos sonhos."
   },
   {
     question: "O que preciso levar para as férias?",
@@ -35,7 +35,7 @@ const FAQItem = ({ question, answer }: { question: string; answer: string }) => 
       onClick={() => setIsOpen(!isOpen)}
     >
       <div className="flex items-center gap-4 lg:gap-6">
-        <div className="flex-shrink-0 w-8 h-8 lg:w-10 lg:h-10 rounded-full bg-[#00D1FF] flex items-center justify-center transition-transform duration-300">
+        <div className="flex-shrink-0 w-8 h-8 lg:w-10 lg:h-10 rounded-full bg-paradise-green flex items-center justify-center transition-transform duration-300">
           {isOpen ? (
             <Plus className="text-white w-4 h-4 lg:w-5 lg:h-5" />
           ) : (
@@ -80,7 +80,7 @@ export const FAQSection = () => {
             <p className="text-gray-500 text-sm lg:text-base text-center lg:text-right max-w-xs lg:max-w-sm">
               Não encontrou uma resposta para sua pergunta? Deixe uma solicitação e ligaremos de volta em 5 minutos
             </p>
-            <Button className="bg-[#00D1FF] hover:bg-[#00b8e6] text-white rounded-full px-8 py-6 text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 active:scale-95 border-none">
+            <Button className="bg-secondary hover:bg-secondary/90 text-white rounded-full px-8 py-6 text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 active:scale-95 border-none">
               FAÇA SUA PERGUNTA
             </Button>
           </div>

@@ -28,14 +28,14 @@ const blogs = [
 
 export const RecentBlogs = () => {
   return (
-    <section className="bg-[#020617] py-24 px-6 lg:px-12">
+    <section className="bg-background py-24 px-6 lg:px-12">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
           <motion.span
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-blue-400 text-sm font-bold tracking-[0.2em] uppercase mb-4 block"
+            className="text-paradise-green text-sm font-bold tracking-[0.2em] uppercase mb-4 block"
           >
             BLOGS RECENTES
           </motion.span>
@@ -44,7 +44,7 @@ export const RecentBlogs = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.1 }}
-            className="text-white text-4xl lg:text-5xl font-bold font-serif mb-6"
+            className="text-foreground text-4xl lg:text-5xl font-bold font-serif mb-6"
           >
             De Nossos Diários
           </motion.h2>
@@ -53,7 +53,7 @@ export const RecentBlogs = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.2 }}
-            className="text-gray-400 max-w-2xl mx-auto"
+            className="text-muted-foreground max-w-2xl mx-auto"
           >
             Mantenha-se atualizado com nossas histórias de viagens, dicas e inspiração para suas próximas férias dos sonhos.
           </motion.p>
@@ -78,7 +78,7 @@ export const RecentBlogs = () => {
                   />
                 </div>
                 
-                <div className="flex items-center gap-4 text-sm text-blue-400/80 mb-4">
+                <div className="flex items-center gap-4 text-sm text-paradise-green/80 mb-4">
                   <div className="flex items-center gap-1.5">
                     <User size={14} />
                     <span>por {blog.author}</span>
@@ -90,7 +90,7 @@ export const RecentBlogs = () => {
                   </div>
                 </div>
 
-                <h3 className="text-white text-xl lg:text-2xl font-semibold font-serif leading-tight group-hover:text-blue-400 transition-colors cursor-pointer">
+                <h3 className="text-foreground text-xl lg:text-2xl font-semibold font-serif leading-tight group-hover:text-primary transition-colors cursor-pointer">
                   {blog.title}
                 </h3>
               </Link>

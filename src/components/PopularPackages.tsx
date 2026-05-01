@@ -34,7 +34,7 @@ const packages = [
 
 export const PopularPackages = () => {
   return (
-    <section className="bg-[#020617] py-24 px-6 lg:px-12 overflow-hidden">
+    <section className="bg-background py-24 px-6 lg:px-12 overflow-hidden">
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="text-center mb-16">
@@ -42,7 +42,7 @@ export const PopularPackages = () => {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-white text-5xl md:text-6xl font-serif mb-6"
+            className="text-foreground text-5xl md:text-6xl font-serif mb-6"
           >
             Oferecendo os Melhores Destinos
           </motion.h2>
@@ -51,7 +51,7 @@ export const PopularPackages = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.1 }}
-            className="text-white/60 max-w-2xl mx-auto text-lg leading-relaxed"
+            className="text-muted-foreground max-w-2xl mx-auto text-lg leading-relaxed"
           >
             Planeje sua próxima aventura conosco e descubra destinos incríveis ao redor do mundo com o melhor conforto e segurança.
           </motion.p>
@@ -87,23 +87,23 @@ export const PopularPackages = () => {
               {/* Body */}
               <div className="bg-white p-8 pt-10 relative">
                 {/* Rating Badge */}
-                <div className="absolute -top-6 right-8 bg-blue-500 rounded-full px-4 py-2 flex items-center gap-1 shadow-lg">
+                <div className="absolute -top-6 right-8 bg-paradise-green rounded-full px-4 py-2 flex items-center gap-1 shadow-lg">
                   {[1, 2, 3, 4, 5].map((s) => (
                     <Star key={s} size={12} fill="white" className="text-white" />
                   ))}
                 </div>
 
-                <h3 className="text-blue-950 text-xl font-bold mb-6 group-hover:text-blue-600 transition-colors">
+                <h3 className="text-primary-dark text-xl font-bold mb-6 group-hover:text-primary transition-colors">
                   {pkg.title}
                 </h3>
 
                 <div className="flex items-center gap-6 mb-8 text-slate-500">
                   <div className="flex items-center gap-2">
-                    <Users size={18} className="text-blue-500" />
+                    <Users size={18} className="text-paradise-green" />
                     <span className="text-sm">Pessoas: {pkg.pax}</span>
                   </div>
                   <div className="flex items-center gap-2">
-                    <Clock size={18} className="text-blue-500" />
+                    <Clock size={18} className="text-paradise-green" />
                     <span className="text-sm">Duração: {pkg.time}</span>
                   </div>
                 </div>
@@ -113,13 +113,13 @@ export const PopularPackages = () => {
                 <div className="flex items-center justify-between">
                   <div className="flex flex-col">
                     <span className="text-slate-400 text-xs uppercase font-bold tracking-widest">A partir de:</span>
-                    <span className="text-blue-600 text-2xl font-bold">${pkg.price}</span>
+                    <span className="text-secondary text-2xl font-bold">${pkg.price}</span>
                   </div>
                   <a 
                     href="#" 
-                    className="flex items-center gap-2 text-blue-600 font-bold text-sm uppercase tracking-wider hover:gap-3 transition-all group/btn"
+                    className="flex items-center gap-2 text-primary font-bold text-sm uppercase tracking-wider hover:gap-3 transition-all group/btn"
                   >
-                    RESERVE AGORA <ArrowRight size={16} className="text-blue-500 group-hover/btn:translate-x-1 transition-transform" />
+                    RESERVE AGORA <ArrowRight size={16} className="text-secondary group-hover/btn:translate-x-1 transition-transform" />
                   </a>
                 </div>
               </div>
@@ -132,19 +132,19 @@ export const PopularPackages = () => {
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
-          className="border-2 border-dashed border-white/20 rounded-2xl p-8 flex flex-col md:flex-row items-center justify-center gap-8"
+          className="border-2 border-dashed border-primary/20 rounded-2xl p-8 flex flex-col md:flex-row items-center justify-center gap-8 bg-white/50 backdrop-blur-sm"
         >
-          <span className="text-white text-xl font-serif">Não encontrou o destino ideal?</span>
+          <span className="text-foreground text-xl font-serif">Não encontrou o destino ideal?</span>
           
           <div className="flex flex-wrap items-center justify-center gap-6">
-            <Button className="bg-white hover:bg-slate-100 text-blue-950 font-bold px-8 py-6 rounded-md flex items-center gap-3 shadow-xl">
-              <Phone size={20} className="fill-blue-500 text-blue-500" />
-              +254-890-0055
+            <Button className="bg-white hover:bg-slate-100 text-primary-dark font-bold px-8 py-6 rounded-md flex items-center gap-3 shadow-xl border border-border">
+              <Phone size={20} className="fill-secondary text-secondary" />
+              81- 982296400
             </Button>
             
-            <span className="text-white/40 font-bold">OU</span>
+            <span className="text-foreground/30 font-bold">OU</span>
             
-            <Button className="bg-blue-500 hover:bg-blue-600 text-white font-bold px-8 py-6 rounded-md shadow-xl uppercase tracking-wider">
+            <Button className="bg-secondary hover:bg-secondary/90 text-white font-bold px-8 py-6 rounded-md shadow-xl uppercase tracking-wider">
               MAIS DESTINOS
             </Button>
           </div>

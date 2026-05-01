@@ -16,7 +16,7 @@ export const VirtualAssistant = () => {
   const [messages, setMessages] = useState<Message[]>([
     {
       id: "1",
-      text: "Olá! Sou o assistente virtual da Travein. Como posso ajudar você com seus roteiros hoje?",
+      text: "Olá! Sou o assistente virtual da Paradise Turismo. Como posso ajudar você com seus roteiros hoje?",
       sender: "bot",
       timestamp: new Date(),
     },
@@ -65,7 +65,7 @@ export const VirtualAssistant = () => {
       return "Os valores variam de acordo com o destino e duração. Você pode conferir nossos destinos populares na página inicial ou me dizer um destino específico!";
     }
     if (lowerInput.includes("ajuda") || lowerInput.includes("contato")) {
-      return "Você pode entrar em contato conosco pelo telefone (11) 9999-9999 ou através do nosso formulário de contato abaixo.";
+      return "Você pode entrar em contato conosco pelo telefone 81- 982296400 ou através do nosso formulário de contato abaixo.";
     }
     return "Entendi! Para que eu possa te ajudar melhor com os roteiros, poderia me dar mais detalhes sobre o que você procura?";
   };
@@ -81,7 +81,7 @@ export const VirtualAssistant = () => {
             className="bg-[#0f172a] border border-white/10 rounded-2xl shadow-2xl w-[350px] sm:w-[400px] h-[500px] flex flex-col mb-4 overflow-hidden backdrop-blur-xl"
           >
             {/* Header */}
-            <div className="bg-blue-600 p-4 flex items-center justify-between text-white">
+            <div className="bg-primary p-4 flex items-center justify-between text-white">
               <div className="flex items-center gap-3">
                 <div className="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center">
                   <Bot size={20} />
@@ -111,7 +111,7 @@ export const VirtualAssistant = () => {
                   <div
                     className={`max-w-[80%] p-3 rounded-2xl text-sm ${
                       msg.sender === "user"
-                        ? "bg-blue-600 text-white rounded-tr-none"
+                        ? "bg-primary text-white rounded-tr-none"
                         : "bg-white/10 text-white rounded-tl-none"
                     }`}
                   >
@@ -131,12 +131,12 @@ export const VirtualAssistant = () => {
                   onChange={(e) => setMessage(e.target.value)}
                   onKeyPress={(e) => e.key === "Enter" && handleSend()}
                   placeholder="Digite sua dúvida sobre roteiros..."
-                  className="flex-1 bg-white/5 border border-white/10 rounded-full px-4 py-2 text-sm text-white focus:outline-none focus:border-blue-500"
+                  className="flex-1 bg-white/5 border border-white/10 rounded-full px-4 py-2 text-sm text-white focus:outline-none focus:border-secondary"
                 />
                 <Button
                   onClick={handleSend}
                   size="icon"
-                  className="rounded-full bg-blue-600 hover:bg-blue-700 h-9 w-9 shrink-0"
+                  className="rounded-full bg-primary hover:bg-primary/90 h-9 w-9 shrink-0"
                 >
                   <Send size={16} />
                 </Button>
@@ -150,7 +150,7 @@ export const VirtualAssistant = () => {
         whileHover={{ scale: 1.05 }}
         whileTap={{ scale: 0.95 }}
         onClick={() => setIsOpen(!isOpen)}
-        className="w-14 h-14 rounded-full bg-blue-600 text-white shadow-lg flex items-center justify-center hover:bg-blue-700 transition-colors"
+        className="w-14 h-14 rounded-full bg-paradise-green text-white shadow-lg flex items-center justify-center hover:bg-paradise-green/90 transition-colors"
       >
         {isOpen ? <X size={28} /> : <MessageCircle size={28} />}
       </motion.button>

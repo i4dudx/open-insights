@@ -153,7 +153,7 @@ export const TestimonialsSection = () => {
                       {/* Card Middle: Rating and Date */}
                       <div className="flex flex-col gap-5">
                         <div className="flex items-center gap-3">
-                          <div className="flex text-amber-400">
+                          <div className="flex text-paradise-green">
                             {[...Array(5)].map((_, i) => (
                               <Star key={i} size={18} fill="currentColor" strokeWidth={0} />
                             ))}
