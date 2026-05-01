@@ -27,14 +27,14 @@ const Index = () => {
 
         {/* Desktop Menu - Pill */}
         <div className="hidden lg:flex items-center gap-8 bg-white/5 backdrop-blur-md border border-white/10 rounded-full px-10 py-4">
-          <a href="#home" className="text-blue-400 text-sm font-bold tracking-wider uppercase">Início</a>
-          <Link to="/about" className="text-white/90 hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Sobre Nós</Link>
-          <a href="#destination" className="text-white/90 hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</a>
-          <a href="#pages" className="text-white/90 hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors flex items-center gap-1">
+          <a href="#home" className="text-primary text-sm font-bold tracking-wider uppercase">Início</a>
+          <Link to="/about" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Sobre Nós</Link>
+          <a href="#destination" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</a>
+          <a href="#pages" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors flex items-center gap-1">
             Páginas <ChevronDown size={14} />
           </a>
-          <Link to="/blog" className="text-white/90 hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Blog</Link>
-          <a href="#contact" className="text-white/90 hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Contato</a>
+          <Link to="/blog" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Blog</Link>
+          <a href="#contact" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Contato</a>
         </div>
 
         {/* Right Actions */}
