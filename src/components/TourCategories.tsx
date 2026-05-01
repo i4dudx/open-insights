@@ -87,7 +87,7 @@ export const TourCategories = () => {
               className="flex flex-col items-center group"
             >
               {/* Vertical Pill Image */}
-              <div className="relative w-full aspect-[2/3.5] rounded-full overflow-visible mb-12 border-[6px] border-white/5 group-hover:border-[#2563eb]/30 transition-all duration-500">
+              <div className="relative w-full aspect-[2/3.5] rounded-full overflow-visible mb-12 border-[6px] border-primary/5 group-hover:border-primary/30 transition-all duration-500">
                 <div className="w-full h-full rounded-full overflow-hidden">
                   <img 
                     src={cat.image} 
