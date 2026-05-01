@@ -120,7 +120,7 @@ const BlogPost = () => {
         <motion.div 
           initial={{ opacity: 0, scale: 0.95 }}
           animate={{ opacity: 1, scale: 1 }}
-          className="aspect-[21/9] rounded-[3rem] overflow-hidden shadow-2xl border border-white/5"
+          className="aspect-[21/9] rounded-[3rem] overflow-hidden shadow-2xl border border-border/50"
         >
           <img src={POST_DATA.featuredImage} alt={POST_DATA.title} className="w-full h-full object-cover" />
         </motion.div>
