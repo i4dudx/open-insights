@@ -227,7 +227,7 @@ const About = () => {
                 {/* Card Top Image */}
                 <div className="relative h-64 overflow-hidden">
                   <img src={pkg.image} alt={pkg.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
-                  <div className="absolute top-4 left-4 bg-[#2E5BFF] rounded-full px-4 py-1.5 flex items-center gap-2">
+                  <div className="absolute top-4 left-4 bg-primary rounded-full px-4 py-1.5 flex items-center gap-2">
                     <Globe size={14} className="text-white" />
                     <span className="text-white text-xs font-bold uppercase tracking-wider">{pkg.country}</span>
                   </div>
