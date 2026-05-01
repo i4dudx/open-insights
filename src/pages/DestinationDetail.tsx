@@ -49,7 +49,7 @@ const DestinationDetail = () => {
   const destination = destinations.find(d => d.slug === slug) || destinations[0];
 
   return (
-    <div className="min-h-screen bg-[#0A0E1A] text-white">
+    <div className="min-h-screen bg-background text-foreground">
       {/* Hero Banner */}
       <section className="relative h-[70vh] w-full overflow-hidden">
         <motion.img 
