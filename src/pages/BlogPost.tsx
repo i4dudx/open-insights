@@ -137,9 +137,9 @@ const BlogPost = () => {
               if (block.type === "h3") return <h3 key={idx} className="text-2xl font-bold mt-8 mb-4">{block.text}</h3>;
               if (block.type === "p") return <p key={idx} className="text-lg text-foreground/70 leading-relaxed mb-6">{block.text}</p>;
               if (block.type === "quote") return (
-                <div key={idx} className="relative my-12 p-10 bg-blue-600/10 border-l-4 border-blue-500 rounded-2xl">
-                  <Quote size={40} className="text-blue-500/30 absolute top-4 right-6" />
-                  <p className="text-xl italic font-medium text-blue-100 relative z-10">
+                <div key={idx} className="relative my-12 p-10 bg-primary/5 border-l-4 border-primary rounded-2xl">
+                  <Quote size={40} className="text-primary/20 absolute top-4 right-6" />
+                  <p className="text-xl italic font-medium text-primary/80 relative z-10">
                     "{block.text}"
                   </p>
                 </div>
