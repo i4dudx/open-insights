@@ -134,9 +134,9 @@ const DestinationDetail = () => {
           {/* Sidebar */}
           <aside className="space-y-12">
             {/* Inquiry Form */}
-            <div className="bg-blue-600 rounded-3xl p-8 shadow-2xl">
-              <h3 className="text-2xl font-serif mb-2">Consulta sobre este Destino</h3>
-              <p className="text-blue-100 text-sm mb-6">Fale com um especialista para planejar sua viagem.</p>
+            <div className="bg-primary rounded-3xl p-8 shadow-2xl">
+              <h3 className="text-2xl font-serif mb-2 text-white">Consulta sobre este Destino</h3>
+              <p className="text-white/80 text-sm mb-6">Fale com um especialista para planejar sua viagem.</p>
               <form className="space-y-4">
                 <Input placeholder="Seu Nome" className="bg-white/10 border-white/20 text-white placeholder:text-white/50 focus:bg-white/20" />
                 <Input placeholder="Seu Email" type="email" className="bg-white/10 border-white/20 text-white placeholder:text-white/50 focus:bg-white/20" />
