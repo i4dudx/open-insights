@@ -89,8 +89,8 @@ const DestinationDetail = () => {
               
               {destination.sections.map((section, idx) => (
                 <div key={idx} className="mt-12">
-                  <h2 className="text-3xl font-serif text-white mb-4">{section.subtitle}</h2>
-                  <p className="text-white/70 leading-relaxed">{section.text}</p>
+                  <h2 className="text-3xl font-serif text-foreground mb-4">{section.subtitle}</h2>
+                  <p className="text-foreground/70 leading-relaxed">{section.text}</p>
                 </div>
               ))}
             </section>
