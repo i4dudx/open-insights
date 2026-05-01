@@ -42,7 +42,7 @@ export const PopularPackages = () => {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-white text-5xl md:text-6xl font-serif mb-6"
+            className="text-foreground text-5xl md:text-6xl font-serif mb-6"
           >
             Oferecendo os Melhores Destinos
           </motion.h2>
