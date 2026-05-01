@@ -131,7 +131,7 @@ const BlogArchive = () => {
               <ul className="space-y-4">
                 {CATEGORIES.map((cat) => (
                   <li key={cat}>
-                    <button className="flex items-center justify-between w-full text-white/70 hover:text-blue-400 transition-colors group">
+                    <button className="flex items-center justify-between w-full text-foreground/70 hover:text-primary transition-colors group">
                       <span className="font-medium">{cat}</span>
                       <ChevronRight size={16} className="opacity-0 group-hover:opacity-100 transition-opacity" />
                     </button>
