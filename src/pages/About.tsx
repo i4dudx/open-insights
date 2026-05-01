@@ -129,7 +129,7 @@ const About = () => {
               />
               {/* Play Button */}
               <button className="absolute inset-0 m-auto w-24 h-24 bg-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform group">
-                <Play size={32} className="text-[#2E5BFF] fill-[#2E5BFF] group-hover:scale-110 transition-transform ml-1" />
+                <Play size={32} className="text-primary fill-primary group-hover:scale-110 transition-transform ml-1" />
               </button>
             </div>
           </motion.div>
