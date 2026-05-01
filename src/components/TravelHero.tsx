@@ -65,7 +65,7 @@ export const TravelHero = () => {
                     alt="Cliente"
                   />
                 ))}
-                <div className="w-11 h-11 rounded-full border-2 border-[#020617] bg-[#2563eb] flex items-center justify-center text-white text-[10px] font-bold">
+                <div className="w-11 h-11 rounded-full border-2 border-primary bg-secondary flex items-center justify-center text-white text-[10px] font-bold">
                   +2k
                 </div>
               </div>
