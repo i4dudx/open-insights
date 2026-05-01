@@ -150,7 +150,7 @@ export const VirtualAssistant = () => {
         whileHover={{ scale: 1.05 }}
         whileTap={{ scale: 0.95 }}
         onClick={() => setIsOpen(!isOpen)}
-        className="w-14 h-14 rounded-full bg-blue-600 text-white shadow-lg flex items-center justify-center hover:bg-blue-700 transition-colors"
+        className="w-14 h-14 rounded-full bg-paradise-green text-white shadow-lg flex items-center justify-center hover:bg-paradise-green/90 transition-colors"
       >
         {isOpen ? <X size={28} /> : <MessageCircle size={28} />}
       </motion.button>
