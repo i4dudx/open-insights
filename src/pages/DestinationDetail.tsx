@@ -68,7 +68,7 @@ const DestinationDetail = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.5 }}
             >
-              <div className="flex items-center gap-2 mb-4 text-blue-400 font-semibold uppercase tracking-widest text-sm">
+              <div className="flex items-center gap-2 mb-4 text-primary font-semibold uppercase tracking-widest text-sm">
                 <MapPin size={16} />
                 Destinos Populares
               </div>
