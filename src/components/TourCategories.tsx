@@ -59,7 +59,7 @@ export const TourCategories = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.1 }}
-              className="text-white text-4xl md:text-5xl lg:text-6xl font-serif leading-tight"
+              className="text-foreground text-4xl md:text-5xl lg:text-6xl font-serif leading-tight"
             >
               Planeje Suas Férias <br className="hidden md:block" /> Perfeitas Conosco
             </motion.h2>
