@@ -194,7 +194,7 @@ const About = () => {
                 RESERVAR TOUR
               </Button>
               <Button variant="outline" className="bg-white hover:bg-gray-100 text-[#0A0E1A] border-none rounded-full px-10 py-7 text-sm font-bold tracking-wider uppercase shadow-xl flex items-center gap-3">
-                <Phone size={20} className="text-[#2E5BFF]" />
+                <Phone size={20} className="text-secondary" />
                 +254-890-0055
               </Button>
             </div>
