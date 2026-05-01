@@ -186,9 +186,9 @@ const BlogPost = () => {
             {/* Article Footer / Share */}
             <div className="pt-12 border-t border-border flex flex-col md:flex-row items-center justify-between gap-8">
               <div className="flex items-center gap-4">
-                <span className="text-sm font-bold uppercase tracking-widest text-white/40">Compartilhar:</span>
+                <span className="text-sm font-bold uppercase tracking-widest text-muted-foreground">Compartilhar:</span>
                 <div className="flex gap-2">
-                  <button className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-blue-600 transition-colors">
+                  <button className="w-10 h-10 rounded-full bg-white border border-border flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
                     <Facebook size={18} />
                   </button>
                   <button className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-blue-400 transition-colors">
