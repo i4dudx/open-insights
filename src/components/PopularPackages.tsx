@@ -132,7 +132,7 @@ export const PopularPackages = () => {
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
-          className="border-2 border-dashed border-white/20 rounded-2xl p-8 flex flex-col md:flex-row items-center justify-center gap-8"
+          className="border-2 border-dashed border-primary/20 rounded-2xl p-8 flex flex-col md:flex-row items-center justify-center gap-8 bg-white/50 backdrop-blur-sm"
         >
           <span className="text-white text-xl font-serif">Não encontrou o destino ideal?</span>
           
