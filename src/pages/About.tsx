@@ -246,7 +246,7 @@ const About = () => {
                   </h3>
                   <div className="flex items-center gap-6 mb-8 text-gray-500">
                     <div className="flex items-center gap-2">
-                      <User size={18} className="text-[#2E5BFF]" />
+                      <User size={18} className="text-primary" />
                       <span className="text-sm">Pax: {pkg.pax}</span>
                     </div>
                     <div className="flex items-center gap-2">
