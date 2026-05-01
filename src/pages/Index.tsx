@@ -90,9 +90,6 @@ const Index = () => {
       {/* Hero Section */}
       <TravelHero />
 
-      {/* Spacer for the overlapping search bar */}
-      <div className="h-12 lg:h-20" />
-
       {/* Popular Packages Section */}
       <PopularPackages />
 
