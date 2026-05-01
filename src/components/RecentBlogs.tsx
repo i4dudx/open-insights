@@ -28,7 +28,7 @@ const blogs = [
 
 export const RecentBlogs = () => {
   return (
-    <section className="bg-[#020617] py-24 px-6 lg:px-12">
+    <section className="bg-background py-24 px-6 lg:px-12">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
           <motion.span
