@@ -119,7 +119,7 @@ export const TravelHero = () => {
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
             <button className="absolute inset-0 m-auto w-20 h-20 bg-white/95 hover:bg-white rounded-full flex items-center justify-center shadow-2xl transition-all hover:scale-110 active:scale-95">
-              <Play fill="#2563eb" size={28} className="ml-1 text-[#2563eb]" strokeWidth={0} />
+              <Play fill="hsl(var(--primary))" size={28} className="ml-1 text-primary" strokeWidth={0} />
             </button>
           </motion.div>
 
