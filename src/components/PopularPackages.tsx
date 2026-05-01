@@ -93,7 +93,7 @@ export const PopularPackages = () => {
                   ))}
                 </div>
 
-                <h3 className="text-blue-950 text-xl font-bold mb-6 group-hover:text-blue-600 transition-colors">
+                <h3 className="text-primary-dark text-xl font-bold mb-6 group-hover:text-primary transition-colors">
                   {pkg.title}
                 </h3>
 
