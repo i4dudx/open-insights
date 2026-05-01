@@ -166,7 +166,7 @@ const About = () => {
                 "Segurança Garantida"
               ].map((item) => (
                 <div key={item} className="flex items-center gap-3">
-                  <div className="bg-[#2E5BFF] rounded-full p-1">
+                  <div className="bg-paradise-green rounded-full p-1">
                     <CheckCircle2 size={16} className="text-white" />
                   </div>
                   <span className="text-white font-semibold">{item}</span>
