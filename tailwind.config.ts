@@ -57,6 +57,7 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        "primary-dark": "hsl(225 70% 30%)",
         "paradise-blue": {
           DEFAULT: "hsl(225 60% 45%)",
           light: "hsl(200 50% 85%)",
