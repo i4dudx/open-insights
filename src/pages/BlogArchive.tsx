@@ -150,7 +150,7 @@ const BlogArchive = () => {
                       <img src={post.image} alt={post.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
                     </div>
                     <div>
-                      <h4 className="font-bold text-sm leading-tight group-hover:text-blue-400 transition-colors mb-1">
+                      <h4 className="font-bold text-sm leading-tight group-hover:text-primary transition-colors mb-1">
                         {post.title}
                       </h4>
                       <p className="text-white/50 text-xs flex items-center gap-1">
