@@ -104,8 +104,8 @@ const DestinationDetail = () => {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                 {destination.highlights.map((item, idx) => (
                   <div key={idx} className="space-y-1">
-                    <span className="text-white/40 text-sm font-bold uppercase tracking-wider">{item.label}</span>
-                    <p className="text-white text-lg">{item.value}</p>
+                    <span className="text-muted-foreground text-sm font-bold uppercase tracking-wider">{item.label}</span>
+                    <p className="text-foreground text-lg">{item.value}</p>
                   </div>
                 ))}
               </div>
