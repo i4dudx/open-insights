@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
-import { Star, Menu, X, Globe2, Search, User, ChevronDown, CheckCircle2, Play, Phone, ArrowRight, Facebook, Twitter, Instagram, MessageCircle, Globe, Quote } from "lucide-react";
+import { Star, Menu, X, Search, User, ChevronDown, CheckCircle2, Play, Phone, ArrowRight, Facebook, Twitter, Instagram, MessageCircle, Globe, Quote } from "lucide-react";
+import { Logo } from "@/components/Logo";
 import { motion } from "framer-motion";
 import { useState } from "react";
 import { Link } from "react-router-dom";
