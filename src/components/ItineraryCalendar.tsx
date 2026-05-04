@@ -255,7 +255,7 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
   };
 
   return (
-    <section id="calendar" className="py-24 bg-white relative overflow-hidden">
+    <section id="calendar" className="py-24 bg-paradise-blue relative overflow-hidden text-white">
       {/* Background patterns */}
       <div className="absolute top-0 left-0 w-full h-full opacity-[0.03] pointer-events-none">
         <div className="absolute top-0 right-0 w-1/3 h-1/3 bg-paradise-blue rounded-full blur-[120px]" />
