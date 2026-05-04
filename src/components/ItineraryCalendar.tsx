@@ -184,7 +184,7 @@ const itineraries: Itinerary[] = [
 ];
 
 export const ItineraryCalendar = () => {
-  const [selectedDate, setSelectedDate] = useState<Date | undefined>(undefined);
+  // Use dateRange for both single and range selection
   const [dateRange, setDateRange] = useState<DateRange | undefined>({
     from: undefined,
     to: undefined,
