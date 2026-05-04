@@ -7,41 +7,41 @@ import { Textarea } from "@/components/ui/textarea";
 
 const destinations = [
   {
-    slug: "bali",
-    title: "Descubra a Magia de Bali",
-    heroImage: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=2000",
-    content: "Bali é muito mais do que apenas um destino de férias; é um estado de espírito, uma aspiração, um estado tropical de espírito. A ilha dos Deuses oferece uma mistura inigualável de praias de areia branca, ondas de surfe de classe mundial, florestas tropicais exuberantes e uma cultura espiritual profunda.",
+    slug: "fernando-de-noronha",
+    title: "Descubra Fernando de Noronha",
+    heroImage: "https://images.unsplash.com/photo-1516306580123-e6e52b1b7b5d?auto=format&fit=crop&q=80&w=2000",
+    content: "Fernando de Noronha é um arquipélago brasileiro no Oceano Atlântico, considerado um dos destinos mais deslumbrantes do planeta. Com praias de areia branca, águas cristalinas em tons de azul e verde, e uma fauna marinha exuberante, o arquipélago oferece uma experiência única de ecoturismo e preservação ambiental.",
     sections: [
       {
-        subtitle: "Cultura e Tradição",
-        text: "Das danças tradicionais em Ubud aos templos sagrados como o Uluwatu, a cultura balinesa é onipresente e fascinante. Os festivais coloridos e a hospitalidade calorosa dos locais tornam cada visita única."
+        subtitle: "Natureza Preservada",
+        text: "O Parque Nacional Marinho abriga tartarugas marinhas, golfinhos-rotadores e uma impressionante variedade de peixes e corais. O controle de visitantes garante a preservação desse patrimônio natural da humanidade."
       },
       {
-        subtitle: "Natureza Exuberante",
-        text: "Explore os terraços de arroz de Tegalalang ou mergulhe nas águas cristalinas de Nusa Penida. Bali é um santuário para os amantes da natureza e aventureiros."
+        subtitle: "Praias Inesquecíveis",
+        text: "Da icônica Baía do Sancho, eleita várias vezes como a praia mais bonita do mundo, até a Praia do Leão e a Baía dos Porcos, cada canto de Noronha oferece paisagens de tirar o fôlego."
       }
     ],
     highlights: [
-      { label: "Melhor época para visitar", value: "Abril a Outubro (estação seca)" },
-      { label: "Principais pontos turísticos", value: "Ubud, Uluwatu, Tanah Lot, Seminyak" },
-      { label: "Cultura local", value: "Hinduísmo balinês, Dança Kecak, Artesanato" },
-      { label: "Moeda", value: "Rupia Indonésia (IDR)" }
+      { label: "Melhor época para visitar", value: "Agosto a Fevereiro (temporada de golfinhos)" },
+      { label: "Principais praias", value: "Baía do Sancho, Praia do Leão, Cacimba do Padre" },
+      { label: "Atividades", value: "Mergulho, snorkeling, trilhas, observação de golfinhos" },
+      { label: "Taxa de preservação", value: "Obrigatória — limita número de visitantes" }
     ],
     gallery: [
-      "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1539367628448-4bc5c9d171c8?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1552733407-5d5c46c3bb3b?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1537944434965-cf4679d1a598?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1555400038-63f5ba517a47?auto=format&fit=crop&q=80&w=800"
+      "https://images.unsplash.com/photo-1516306580123-e6e52b1b7b5d?auto=format&fit=crop&q=80&w=800",
+      "https://images.unsplash.com/photo-1537802908590-1f8f2a3c8d5a?auto=format&fit=crop&q=80&w=800",
+      "https://images.unsplash.com/photo-1516912481808-3406841bd33c?auto=format&fit=crop&q=80&w=800",
+      "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&q=80&w=800",
+      "https://images.unsplash.com/photo-1587595431973-160d0d94add1?auto=format&fit=crop&q=80&w=800",
+      "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&q=80&w=800"
     ]
   }
 ];
 
 const otherDestinations = [
-  { title: "Alpes Suíços", image: "https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?auto=format&fit=crop&q=80&w=300", slug: "suica" },
-  { title: "Baía de Ha Long", image: "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&q=80&w=300", slug: "vietna" },
-  { title: "Tóquio Moderno", image: "https://images.unsplash.com/photo-1540959733332-e94e270b2d42?auto=format&fit=crop&q=80&w=300", slug: "japao" }
+  { title: "Lençóis Maranhenses", image: "https://images.unsplash.com/photo-1516912481808-3406841bd33c?auto=format&fit=crop&q=80&w=300", slug: "lencois" },
+  { title: "Rio de Janeiro", image: "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&q=80&w=300", slug: "rio" },
+  { title: "Jericoacoara", image: "https://images.unsplash.com/photo-1537802908590-1f8f2a3c8d5a?auto=format&fit=crop&q=80&w=300", slug: "jeri" }
 ];
 
 const DestinationDetail = () => {
