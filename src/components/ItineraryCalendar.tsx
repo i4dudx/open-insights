@@ -306,9 +306,12 @@ export const ItineraryCalendar = () => {
 
                   <div className="flex justify-center bg-slate-50/50 rounded-2xl p-2 border border-slate-100">
                     <Calendar
-                      mode="single"
-                      selected={selectedDate}
-                      onSelect={handleDayClick}
+                      mode="range"
+                      selected={dateRange}
+                      onSelect={(range) => {
+                        setDateRange(range || { from: undefined, to: undefined });
+                        if (range?.from) setSelectedDate(undefined);
+                      }}
                       month={month}
                       onMonthChange={setMonth}
                       locale={ptBR}
@@ -321,7 +324,8 @@ export const ItineraryCalendar = () => {
                       }}
                       classNames={{
                         day_selected: "bg-paradise-blue text-white hover:bg-paradise-blue hover:text-white focus:bg-paradise-blue focus:text-white",
-                        day_today: "bg-paradise-blue/10 text-paradise-blue",
+                        day_range_middle: "bg-paradise-blue/10 text-paradise-blue",
+                        day_today: "border border-paradise-blue/30 text-paradise-blue",
                       }}
                     />
                   </div>
