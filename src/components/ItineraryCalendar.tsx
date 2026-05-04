@@ -395,7 +395,7 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
                       exit={{ opacity: 0, scale: 0.95 }}
                       transition={{ duration: 0.4 }}
                     >
-                      <Card className="group border-none shadow-xl hover:shadow-2xl transition-all duration-500 overflow-hidden bg-white rounded-[2rem] flex flex-col md:flex-row h-full md:h-48 border border-white/10">
+                      <Card className="group border-none shadow-2xl hover:shadow-[0_20px_50px_rgba(0,0,0,0.2)] transition-all duration-500 overflow-hidden bg-white rounded-[2.5rem] flex flex-col md:flex-row h-full md:h-48 border border-white/10">
                         <div className="md:w-48 h-40 md:h-full relative overflow-hidden">
                           <img 
                             src={item.imagem} 
