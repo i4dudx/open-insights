@@ -471,7 +471,7 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
                   animate={{ opacity: 1 }}
                   className="pt-8 flex justify-center"
                 >
-                  <Button asChild size="lg" className="bg-paradise-blue hover:bg-paradise-blue-dark text-white rounded-2xl px-8 py-7 text-base font-bold shadow-lg shadow-paradise-blue/20 transition-all hover:scale-105 active:scale-95">
+                  <Button asChild size="lg" className="bg-white text-paradise-blue hover:bg-blue-50 rounded-2xl px-10 py-7 text-base font-bold shadow-2xl shadow-black/20 transition-all hover:scale-105 active:scale-95 border-none">
                     <Link to="/roteiros">
                       Clique aqui para ver mais
                     </Link>
