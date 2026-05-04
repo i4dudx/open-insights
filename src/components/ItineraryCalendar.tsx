@@ -386,8 +386,8 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
 
             <div className="space-y-4">
               <AnimatePresence mode="popLayout">
-                {filteredItineraries.length > 0 ? (
-                  filteredItineraries.map((item) => (
+                {displayedItineraries.length > 0 ? (
+                  displayedItineraries.map((item) => (
                     <motion.div
                       key={item.id}
                       initial={{ opacity: 0, y: 20 }}
