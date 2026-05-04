@@ -267,10 +267,10 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
           <Badge className="mb-4 px-4 py-1.5 bg-paradise-blue/10 text-paradise-blue border-none text-xs font-bold uppercase tracking-widest">
             Planeje sua Viagem
           </Badge>
-          <h2 className="text-4xl lg:text-5xl font-serif font-bold text-slate-900 mb-6 tracking-tight leading-tight">
-            Calendário de <span className="text-paradise-blue">Roteiros 2026/27</span>
+          <h2 className="text-4xl lg:text-5xl font-serif font-bold text-white mb-6 tracking-tight leading-tight">
+            Calendário de <span className="text-paradise-orange-light">Roteiros 2026/27</span>
           </h2>
-          <p className="text-slate-600 max-w-2xl mx-auto text-lg">
+          <p className="text-blue-50 max-w-2xl mx-auto text-lg">
             Descubra as melhores experiências em cada temporada. Selecione uma data e embarque no paraíso.
           </p>
         </div>
