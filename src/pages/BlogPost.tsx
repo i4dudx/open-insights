@@ -17,7 +17,7 @@ const POST_DATA = {
   gallery: [
     "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?q=80&w=1000&auto=format&fit=crop",
     "https://images.unsplash.com/photo-1559628233-eb1b1a45564b?q=80&w=1000&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1558005530-d7c496598c41?q=80&w=1000&auto=format&fit=crop"
+    "https://images.unsplash.com/photo-1559628233-eb1b1a45564b?q=80&w=1000&auto=format&fit=crop"
   ],
   content: [
     {
@@ -56,7 +56,7 @@ const POST_DATA = {
 const RECENT_POSTS = [
   { id: 1, title: "Explorando as Maravilhas de Bali", date: "15 Mai, 2024", image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=200&auto=format&fit=crop" },
   { id: 2, title: "Hiking nos Alpes Franceses", date: "12 Mai, 2024", image: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=200&auto=format&fit=crop" },
-  { id: 3, title: "As Melhores Praias de 2024", date: "10 Mai, 2024", image: "https://images.unsplash.com/photo-1528181304800-2f140819ad9c?q=80&w=200&auto=format&fit=crop" },
+  { id: 3, title: "As Melhores Praias de 2024", date: "10 Mai, 2024", image: "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?q=80&w=200&auto=format&fit=crop" },
 ];
 
 const BlogPost = () => {

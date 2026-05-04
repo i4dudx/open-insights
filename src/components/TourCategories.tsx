@@ -8,7 +8,7 @@ const categories = [
     destinations: "10 Destinos",
     price: "$450",
     icon: <Mountain className="text-paradise-green w-6 h-6" />,
-    image: "https://images.unsplash.com/photo-1551632432-c735e7a030ce?q=80&w=2070&auto=format&fit=crop"
+    image: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=2070&auto=format&fit=crop"
   },
   {
     name: "Praias",
@@ -29,7 +29,7 @@ const categories = [
     destinations: "10 Destinos",
     price: "$450",
     icon: <Bike className="text-paradise-green w-6 h-6" />,
-    image: "https://images.unsplash.com/photo-1541625602330-2277a4c4bb99?q=80&w=2070&auto=format&fit=crop"
+    image: "https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?q=80&w=2070&auto=format&fit=crop"
   },
   {
     name: "Acampamento",

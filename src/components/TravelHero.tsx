@@ -8,7 +8,7 @@ export const TravelHero = () => {
       {/* Background Image (aerial tropical island) + Overlays */}
       <div className="absolute inset-0 z-0">
         <img
-          src="https://images.unsplash.com/photo-1516306580123-e6e52b1b7b5d?auto=format&fit=crop&q=80&w=2400"
+          src="https://images.unsplash.com/photo-1589903308904-1010c2294adc?auto=format&fit=crop&q=80&w=2400"
           alt="Vista aérea de ilha tropical"
           className="w-full h-full object-cover"
         />
@@ -112,7 +112,7 @@ export const TravelHero = () => {
             className="relative w-[58%] sm:w-[36%] aspect-[3/5.2] rounded-t-full rounded-b-full overflow-hidden shadow-[0_30px_70px_-15px_rgba(0,0,0,0.7)] border-4 border-white/20 -mt-12 lg:-mt-20"
           >
             <img
-              src="https://images.unsplash.com/photo-1537802908590-1f8f2a3c8d5a?auto=format&fit=crop&q=80&w=1200"
+              src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=1200"
               alt="Dunas de Jericoacoara"
               className="w-full h-full object-cover"
             />

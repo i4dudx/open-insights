@@ -6,7 +6,7 @@ const packages = [
   {
     id: 1,
     country: "Pernambuco",
-    image: "https://images.unsplash.com/photo-1516306580123-e6e52b1b7b5d?auto=format&fit=crop&q=80&w=800",
+    image: "https://images.unsplash.com/photo-1589903308904-1010c2294adc?auto=format&fit=crop&q=80&w=800",
     title: "Fernando de Noronha — Paraíso Natural",
     pax: 10,
     time: "5 Dias",

@@ -46,7 +46,7 @@ const About = () => {
         {/* Background with Drone Image */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1544735745-b89b1b2545d0?auto=format&fit=crop&q=80&w=1920" 
+            src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=1920" 
             alt="Tropical Island Drone View" 
             className="w-full h-full object-cover"
           />
