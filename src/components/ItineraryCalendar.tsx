@@ -256,7 +256,7 @@ export const ItineraryCalendar = () => {
     setSelectedDate(date);
     // Limpa o range ao clicar em um dia específico para evitar conflito visual
     if (date) {
-      setDateRange({ from: undefined, to: undefined });
+    setDateRange(undefined);
     }
   };
 
