@@ -179,7 +179,12 @@ const itineraries: Itinerary[] = [
   }
 ];
 
-export const ItineraryCalendar = () => {
+interface ItineraryCalendarProps {
+  limit?: number;
+  showAllByDefault?: boolean;
+}
+
+export const ItineraryCalendar = ({ limit, showAllByDefault = false }: ItineraryCalendarProps) => {
   const [dateRange, setDateRange] = useState<DateRange | undefined>(undefined);
   const [durationFilter, setDurationFilter] = useState<string>("all");
   const [month, setMonth] = useState<Date>(new Date(2026, 5)); // Inicia em Junho de 2026
@@ -236,6 +241,13 @@ export const ItineraryCalendar = () => {
       return true;
     }).sort((a, b) => parseISO(a.inicio).getTime() - parseISO(b.inicio).getTime());
   }, [dateRange, durationFilter]);
+
+  const displayedItineraries = useMemo(() => {
+    if (limit && !dateRange?.from && durationFilter === "all") {
+      return filteredItineraries.slice(0, limit);
+    }
+    return filteredItineraries;
+  }, [filteredItineraries, limit, dateRange, durationFilter]);
 
   const handleResetFilters = () => {
     setDateRange(undefined);
@@ -374,8 +386,8 @@ export const ItineraryCalendar = () => {
 
             <div className="space-y-4">
               <AnimatePresence mode="popLayout">
-                {filteredItineraries.length > 0 ? (
-                  filteredItineraries.map((item) => (
+                {displayedItineraries.length > 0 ? (
+                  displayedItineraries.map((item) => (
                     <motion.div
                       key={item.id}
                       initial={{ opacity: 0, y: 20 }}
@@ -452,6 +464,20 @@ export const ItineraryCalendar = () => {
                   </motion.div>
                 )}
               </AnimatePresence>
+
+              {limit && filteredItineraries.length > limit && !dateRange?.from && durationFilter === "all" && (
+                <motion.div 
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  className="pt-8 flex justify-center"
+                >
+                  <Button asChild size="lg" className="bg-paradise-blue hover:bg-paradise-blue-dark text-white rounded-2xl px-8 py-7 text-base font-bold shadow-lg shadow-paradise-blue/20 transition-all hover:scale-105 active:scale-95">
+                    <Link to="/roteiros">
+                      Clique aqui para ver mais
+                    </Link>
+                  </Button>
+                </motion.div>
+              )}
             </div>
           </div>
         </div>
