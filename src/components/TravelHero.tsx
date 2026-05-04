@@ -8,7 +8,7 @@ export const TravelHero = () => {
       {/* Background Image (aerial tropical island) + Overlays */}
       <div className="absolute inset-0 z-0">
         <img
-          src="https://images.unsplash.com/photo-1559128010-7c1ad6e1b6a5?auto=format&fit=crop&q=80&w=2400"
+          src="https://images.unsplash.com/photo-1516306580123-e6e52b1b7b5d?auto=format&fit=crop&q=80&w=2400"
           alt="Vista aérea de ilha tropical"
           className="w-full h-full object-cover"
         />
@@ -98,8 +98,8 @@ export const TravelHero = () => {
             className="hidden sm:block w-[26%] aspect-[3/5] rounded-t-full rounded-b-full overflow-hidden shadow-2xl border-4 border-white/10"
           >
             <img
-              src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&q=80&w=800"
-              alt="Templo no Japão"
+              src="https://images.unsplash.com/photo-1516912481808-3406841bd33c?auto=format&fit=crop&q=80&w=800"
+              alt="Lençóis Maranhenses"
               className="w-full h-full object-cover"
             />
           </motion.div>
@@ -112,8 +112,8 @@ export const TravelHero = () => {
             className="relative w-[58%] sm:w-[36%] aspect-[3/5.2] rounded-t-full rounded-b-full overflow-hidden shadow-[0_30px_70px_-15px_rgba(0,0,0,0.7)] border-4 border-white/20 -mt-12 lg:-mt-20"
           >
             <img
-              src="https://images.unsplash.com/photo-1501555088652-021faa106b9b?auto=format&fit=crop&q=80&w=1200"
-              alt="Casal viajando"
+              src="https://images.unsplash.com/photo-1537802908590-1f8f2a3c8d5a?auto=format&fit=crop&q=80&w=1200"
+              alt="Dunas de Jericoacoara"
               className="w-full h-full object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
@@ -130,8 +130,8 @@ export const TravelHero = () => {
             className="hidden sm:block w-[26%] aspect-[3/5] rounded-t-full rounded-b-full overflow-hidden shadow-2xl border-4 border-white/10"
           >
             <img
-              src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&q=80&w=800"
-              alt="Torre Eiffel em Paris"
+              src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&q=80&w=800"
+              alt="Rio de Janeiro"
               className="w-full h-full object-cover"
             />
           </motion.div>
