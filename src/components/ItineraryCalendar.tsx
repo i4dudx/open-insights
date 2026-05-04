@@ -242,6 +242,13 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
     }).sort((a, b) => parseISO(a.inicio).getTime() - parseISO(b.inicio).getTime());
   }, [dateRange, durationFilter]);
 
+  const displayedItineraries = useMemo(() => {
+    if (limit && !dateRange?.from && durationFilter === "all") {
+      return filteredItineraries.slice(0, limit);
+    }
+    return filteredItineraries;
+  }, [filteredItineraries, limit, dateRange, durationFilter]);
+
   const handleResetFilters = () => {
     setDateRange(undefined);
     setDurationFilter("all");
