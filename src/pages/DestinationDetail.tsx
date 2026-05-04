@@ -9,7 +9,7 @@ const destinations = [
   {
     slug: "fernando-de-noronha",
     title: "Descubra Fernando de Noronha",
-    heroImage: "https://images.unsplash.com/photo-1516306580123-e6e52b1b7b5d?auto=format&fit=crop&q=80&w=2000",
+    heroImage: "https://images.unsplash.com/photo-1589903308904-1010c2294adc?auto=format&fit=crop&q=80&w=2000",
     content: "Fernando de Noronha é um arquipélago brasileiro no Oceano Atlântico, considerado um dos destinos mais deslumbrantes do planeta. Com praias de areia branca, águas cristalinas em tons de azul e verde, e uma fauna marinha exuberante, o arquipélago oferece uma experiência única de ecoturismo e preservação ambiental.",
     sections: [
       {
@@ -28,8 +28,8 @@ const destinations = [
       { label: "Taxa de preservação", value: "Obrigatória — limita número de visitantes" }
     ],
     gallery: [
-      "https://images.unsplash.com/photo-1516306580123-e6e52b1b7b5d?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1537802908590-1f8f2a3c8d5a?auto=format&fit=crop&q=80&w=800",
+      "https://images.unsplash.com/photo-1589903308904-1010c2294adc?auto=format&fit=crop&q=80&w=800",
+      "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=800",
       "https://images.unsplash.com/photo-1516912481808-3406841bd33c?auto=format&fit=crop&q=80&w=800",
       "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&q=80&w=800",
       "https://images.unsplash.com/photo-1587595431973-160d0d94add1?auto=format&fit=crop&q=80&w=800",
@@ -41,7 +41,7 @@ const destinations = [
 const otherDestinations = [
   { title: "Lençóis Maranhenses", image: "https://images.unsplash.com/photo-1516912481808-3406841bd33c?auto=format&fit=crop&q=80&w=300", slug: "lencois" },
   { title: "Rio de Janeiro", image: "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&q=80&w=300", slug: "rio" },
-  { title: "Jericoacoara", image: "https://images.unsplash.com/photo-1537802908590-1f8f2a3c8d5a?auto=format&fit=crop&q=80&w=300", slug: "jeri" }
+  { title: "Jericoacoara", image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=300", slug: "jeri" }
 ];
 
 const DestinationDetail = () => {

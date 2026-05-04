@@ -72,7 +72,7 @@ export const GalleryCollection = () => {
             {/* Top Image */}
             <div className="h-1/2 overflow-hidden relative">
               <img
-                src="https://images.unsplash.com/photo-1516306580123-e6e52b1b7b5d?auto=format&fit=crop&q=80"
+                src="https://images.unsplash.com/photo-1589903308904-1010c2294adc?auto=format&fit=crop&q=80"
                 alt="Fernando de Noronha"
                 className="w-full h-full object-cover"
               />
@@ -117,7 +117,7 @@ export const GalleryCollection = () => {
               className="rounded-2xl overflow-hidden h-[360px]"
             >
               <img
-                src="https://images.unsplash.com/photo-1537802908590-1f8f2a3c8d5a?auto=format&fit=crop&q=80"
+                src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80"
                 alt="Jericoacoara"
                 className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
               />

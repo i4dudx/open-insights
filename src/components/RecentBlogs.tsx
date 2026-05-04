@@ -8,7 +8,7 @@ const blogs = [
     title: "Passeios pelas Ilhas e Dicas de Clima para Viagens",
     date: "27 de Agosto de 2024",
     author: "XPERTEAM",
-    image: "https://images.unsplash.com/photo-1506929113614-bb48858a2040?q=80&w=800&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=800&auto=format&fit=crop",
   },
   {
     id: 2,

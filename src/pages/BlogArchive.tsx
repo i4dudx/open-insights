@@ -33,7 +33,7 @@ const BLOG_POSTS = [
     author: "Carla Dias",
     date: "10 Mai, 2024",
     category: "Aventura",
-    image: "https://images.unsplash.com/photo-1528181304800-2f140819ad9c?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?q=80&w=1000&auto=format&fit=crop",
   },
   {
     id: 4,

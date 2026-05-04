@@ -44,7 +44,7 @@ const itineraries: Itinerary[] = [
     "fim": "2026-06-24",
     "duracao": 5,
     "slug": "sao-joao-paraiba",
-    "imagem": "https://images.unsplash.com/photo-1599708153386-62e257e03405?auto=format&fit=crop&q=80&w=800",
+    "imagem": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&q=80&w=800",
     "local": "Campina Grande, PB"
   },
   {
@@ -54,7 +54,7 @@ const itineraries: Itinerary[] = [
     "fim": "2026-07-19",
     "duracao": 2,
     "slug": "festival-garanhuns",
-    "imagem": "https://images.unsplash.com/photo-1549488344-cbb6c34ce08b?auto=format&fit=crop&q=80&w=800",
+    "imagem": "https://images.unsplash.com/photo-1601581875309-fafbf2d3ed3a?auto=format&fit=crop&q=80&w=800",
     "local": "Garanhuns, PE"
   },
   {
@@ -64,7 +64,7 @@ const itineraries: Itinerary[] = [
     "fim": "2026-08-30",
     "duracao": 3,
     "slug": "triunfo",
-    "imagem": "https://images.unsplash.com/photo-1596733333334-9273618489e2?auto=format&fit=crop&q=80&w=800",
+    "imagem": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&q=80&w=800",
     "local": "Triunfo, PE"
   },
   {
@@ -104,7 +104,7 @@ const itineraries: Itinerary[] = [
     "fim": "2026-11-07",
     "duracao": 5,
     "slug": "foz-do-iguacu",
-    "imagem": "https://images.unsplash.com/photo-1580965415751-51290df58752?auto=format&fit=crop&q=80&w=800",
+    "imagem": "https://images.unsplash.com/photo-1506197603052-3cc9c3a201bd?auto=format&fit=crop&q=80&w=800",
     "local": "Foz do Iguaçu, PR"
   },
   {
@@ -114,7 +114,7 @@ const itineraries: Itinerary[] = [
     "fim": "2026-11-15",
     "duracao": 3,
     "slug": "sao-miguel",
-    "imagem": "https://images.unsplash.com/photo-1544949122-38260b956253?auto=format&fit=crop&q=80&w=800",
+    "imagem": "https://images.unsplash.com/photo-1605722243979-fe0be8158232?auto=format&fit=crop&q=80&w=800",
     "local": "São Miguel do Gostoso, RN"
   },
   {
@@ -134,7 +134,7 @@ const itineraries: Itinerary[] = [
     "fim": "2026-12-27",
     "duracao": 3,
     "slug": "natal-serrano",
-    "imagem": "https://images.unsplash.com/photo-1543589077-47d816067f4a?auto=format&fit=crop&q=80&w=800",
+    "imagem": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=800",
     "local": "Taquaritinga, PE"
   },
   {
@@ -154,7 +154,7 @@ const itineraries: Itinerary[] = [
     "fim": "2027-01-14",
     "duracao": 7,
     "slug": "ferias-janeiro",
-    "imagem": "https://images.unsplash.com/photo-1493246507139-91e8bef99c1e?auto=format&fit=crop&q=80&w=800",
+    "imagem": "https://images.unsplash.com/photo-1598439210625-5067c578f3f6?auto=format&fit=crop&q=80&w=800",
     "local": "Piauí e Petrolina"
   },
   {
