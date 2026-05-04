@@ -264,7 +264,7 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
 
       <div className="container mx-auto px-4 relative z-10">
         <div className="text-center mb-16">
-          <Badge className="mb-4 px-4 py-1.5 bg-paradise-blue/10 text-paradise-blue border-none text-xs font-bold uppercase tracking-widest">
+          <Badge className="mb-4 px-4 py-1.5 bg-white/10 text-white border border-white/20 text-xs font-bold uppercase tracking-widest backdrop-blur-sm">
             Planeje sua Viagem
           </Badge>
           <h2 className="text-4xl lg:text-5xl font-serif font-bold text-white mb-6 tracking-tight leading-tight">
