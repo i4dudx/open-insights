@@ -109,7 +109,7 @@ export const TravelHero = () => {
             initial={{ opacity: 0, y: 80 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.3, duration: 0.9 }}
-            className="relative w-[58%] sm:w-[36%] aspect-[3/5.2] rounded-t-full rounded-b-full overflow-hidden shadow-[0_30px_70px_-15px_rgba(0,0,0,0.7)] border-4 border-white/20 -mt-12 lg:-mt-20 mb-[-80px] lg:mb-[-120px]"
+            className="relative w-[58%] sm:w-[36%] aspect-[3/5.2] rounded-t-full rounded-b-full overflow-hidden shadow-[0_30px_70px_-15px_rgba(0,0,0,0.7)] border-4 border-white/20 -mt-12 lg:-mt-20"
           >
             <img
               src="https://images.unsplash.com/photo-1501555088652-021faa106b9b?auto=format&fit=crop&q=80&w=1200"
