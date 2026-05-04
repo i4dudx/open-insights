@@ -315,7 +315,7 @@ export const ItineraryCalendar = () => {
                       mode="range"
                       selected={dateRange}
                       onSelect={(range) => {
-                        setDateRange(range || { from: undefined, to: undefined });
+                        setDateRange(range);
                         if (range?.from) setSelectedDate(undefined);
                       }}
                       month={month}
