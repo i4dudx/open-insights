@@ -83,6 +83,9 @@ const Index = () => {
       {/* Popular Packages Section */}
       <PopularPackages />
 
+      {/* Itinerary Calendar Section */}
+      <ItineraryCalendar />
+
       <TourCategories />
       <GalleryCollection />
       <TestimonialsSection />
