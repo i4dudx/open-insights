@@ -354,14 +354,14 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
               </CardContent>
             </Card>
 
-            <div className="bg-gradient-to-br from-paradise-blue to-paradise-blue-dark p-8 rounded-3xl text-white shadow-2xl shadow-paradise-blue/20 relative overflow-hidden group">
+            <div className="bg-gradient-to-br from-paradise-orange to-paradise-orange-light p-8 rounded-[2rem] text-white shadow-2xl shadow-black/20 relative overflow-hidden group">
               <div className="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full -mr-16 -mt-16 blur-2xl group-hover:scale-150 transition-transform duration-700" />
               <div className="relative z-10">
-                <h4 className="text-xl font-bold mb-2">Não encontrou sua data?</h4>
-                <p className="text-blue-100 text-sm mb-6 leading-relaxed">
+                <h4 className="text-xl font-bold mb-2 text-white">Não encontrou sua data?</h4>
+                <p className="text-white/90 text-sm mb-6 leading-relaxed">
                   Podemos criar um roteiro personalizado para você ou seu grupo na data que desejar.
                 </p>
-                <Button className="w-full bg-white text-paradise-blue hover:bg-blue-50 font-bold rounded-xl py-6 border-none transition-all hover:translate-y-[-2px]">
+                <Button className="w-full bg-white text-paradise-orange hover:bg-orange-50 font-bold rounded-xl py-6 border-none transition-all hover:translate-y-[-2px]">
                   Falar com Especialista
                 </Button>
               </div>
