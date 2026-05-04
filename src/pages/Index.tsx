@@ -30,7 +30,7 @@ const Index = () => {
         <div className="hidden lg:flex items-center gap-8 bg-white/95 backdrop-blur-md shadow-sm border border-border/50 rounded-full px-10 py-4">
           <a href="#home" className="text-primary text-sm font-bold tracking-wider uppercase">Início</a>
           <Link to="/about" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Sobre Nós</Link>
-          <a href="#destination" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</a>
+          <a href="#packages" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</a>
           <a href="#pages" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors flex items-center gap-1">
             Páginas <ChevronDown size={14} />
           </a>
