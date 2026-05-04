@@ -1,28 +1,24 @@
 import React, { useState, useMemo } from "react";
 import { Calendar } from "@/components/ui/calendar";
-import { DateRange } from "react-day-picker";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { ptBR } from "date-fns/locale";
+import { DateRange } from "react-day-picker";
 import { 
   format, 
   parseISO, 
   isSameDay, 
-  isWithinInterval, 
   startOfDay, 
   addDays, 
   isAfter, 
   isBefore,
-  differenceInDays
 } from "date-fns";
 import { motion, AnimatePresence } from "framer-motion";
 import { 
   Calendar as CalendarIcon, 
   Clock, 
-  ChevronRight, 
   MessageSquare, 
-  Filter,
   MapPin,
   Search
 } from "lucide-react";
@@ -184,11 +180,7 @@ const itineraries: Itinerary[] = [
 ];
 
 export const ItineraryCalendar = () => {
-  // Use dateRange for both single and range selection
-  const [dateRange, setDateRange] = useState<DateRange | undefined>({
-    from: undefined,
-    to: undefined,
-  });
+  const [dateRange, setDateRange] = useState<DateRange | undefined>(undefined);
   const [durationFilter, setDurationFilter] = useState<string>("all");
   const [month, setMonth] = useState<Date>(new Date(2026, 5)); // Inicia em Junho de 2026
 
@@ -212,16 +204,7 @@ export const ItineraryCalendar = () => {
       const start = parseISO(item.inicio);
       const end = parseISO(item.fim);
       
-      // Filtro por data selecionada
-      if (selectedDate) {
-        const isInRange = isWithinInterval(startOfDay(selectedDate), {
-          start: startOfDay(start),
-          end: startOfDay(end)
-        });
-        if (!isInRange) return false;
-      }
-
-      // Filtro por período (range)
+      // Filtro por data/período
       if (dateRange?.from) {
         const rangeFrom = startOfDay(dateRange.from);
         const rangeTo = dateRange.to ? startOfDay(dateRange.to) : rangeFrom;
@@ -241,8 +224,10 @@ export const ItineraryCalendar = () => {
       // Filtro por duração
       if (durationFilter !== "all") {
         const days = parseInt(durationFilter);
-        if (days === 5 && item.duracao >= 5) {
-          // Opção "5+ dias"
+        if (days === 5) {
+          if (item.duracao < 4) return false;
+        } else if (days === 3) {
+          if (item.duracao < 2 || item.duracao > 3) return false;
         } else if (item.duracao !== days) {
           return false;
         }
@@ -250,19 +235,10 @@ export const ItineraryCalendar = () => {
 
       return true;
     }).sort((a, b) => parseISO(a.inicio).getTime() - parseISO(b.inicio).getTime());
-  }, [selectedDate, dateRange, durationFilter]);
-
-  const handleDayClick = (date: Date | undefined) => {
-    setSelectedDate(date);
-    // Limpa o range ao clicar em um dia específico para evitar conflito visual
-    if (date) {
-    setDateRange(undefined);
-    }
-  };
+  }, [dateRange, durationFilter]);
 
   const handleResetFilters = () => {
-    setSelectedDate(undefined);
-    setDateRange({ from: undefined, to: undefined });
+    setDateRange(undefined);
     setDurationFilter("all");
   };
 
@@ -298,7 +274,7 @@ export const ItineraryCalendar = () => {
                       <CalendarIcon className="w-5 h-5 text-paradise-blue" />
                       Selecione uma Data
                     </h3>
-                    {(selectedDate || dateRange.from || durationFilter !== "all") && (
+                    {(dateRange?.from || durationFilter !== "all") && (
                       <Button 
                         variant="ghost" 
                         size="sm" 
@@ -314,10 +290,7 @@ export const ItineraryCalendar = () => {
                     <Calendar
                       mode="range"
                       selected={dateRange}
-                      onSelect={(range) => {
-                        setDateRange(range);
-                        if (range?.from) setSelectedDate(undefined);
-                      }}
+                      onSelect={setDateRange}
                       month={month}
                       onMonthChange={setMonth}
                       locale={ptBR}
@@ -387,11 +360,11 @@ export const ItineraryCalendar = () => {
           <div className="lg:col-span-7 space-y-6 min-h-[600px]">
             <div className="flex items-center justify-between mb-2">
               <h3 className="font-bold text-xl text-slate-800">
-                {selectedDate 
-                  ? `Roteiros para ${format(selectedDate, "dd 'de' MMMM", { locale: ptBR })}`
-                  : dateRange?.from && dateRange?.to
+                {dateRange?.from && dateRange?.to
                     ? `Roteiros entre ${format(dateRange.from, "dd/MM")} e ${format(dateRange.to, "dd/MM")}`
-                    : "Próximos Roteiros"
+                    : dateRange?.from
+                      ? `Roteiros para ${format(dateRange.from, "dd 'de' MMMM", { locale: ptBR })}`
+                      : "Próximos Roteiros"
                 }
                 <span className="ml-3 text-sm font-normal text-slate-400">
                   ({filteredItineraries.length} {filteredItineraries.length === 1 ? 'encontrado' : 'encontrados'})
