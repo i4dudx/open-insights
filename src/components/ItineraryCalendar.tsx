@@ -389,7 +389,9 @@ export const ItineraryCalendar = () => {
               <h3 className="font-bold text-xl text-slate-800">
                 {selectedDate 
                   ? `Roteiros para ${format(selectedDate, "dd 'de' MMMM", { locale: ptBR })}`
-                  : "Próximos Roteiros"
+                  : dateRange?.from && dateRange?.to
+                    ? `Roteiros entre ${format(dateRange.from, "dd/MM")} e ${format(dateRange.to, "dd/MM")}`
+                    : "Próximos Roteiros"
                 }
                 <span className="ml-3 text-sm font-normal text-slate-400">
                   ({filteredItineraries.length} {filteredItineraries.length === 1 ? 'encontrado' : 'encontrados'})
