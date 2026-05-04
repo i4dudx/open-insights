@@ -464,6 +464,20 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
                   </motion.div>
                 )}
               </AnimatePresence>
+
+              {limit && filteredItineraries.length > limit && !dateRange?.from && durationFilter === "all" && (
+                <motion.div 
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  className="pt-8 flex justify-center"
+                >
+                  <Button asChild size="lg" className="bg-paradise-blue hover:bg-paradise-blue-dark text-white rounded-2xl px-8 py-7 text-base font-bold shadow-lg shadow-paradise-blue/20 transition-all hover:scale-105 active:scale-95">
+                    <Link to="/roteiros">
+                      Clique aqui para ver mais
+                    </Link>
+                  </Button>
+                </motion.div>
+              )}
             </div>
           </div>
         </div>
