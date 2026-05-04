@@ -222,9 +222,9 @@ export const ItineraryCalendar = () => {
       }
 
       // Filtro por período (range)
-      if (dateRange?.from && dateRange?.to) {
+      if (dateRange?.from) {
         const rangeFrom = startOfDay(dateRange.from);
-        const rangeTo = startOfDay(dateRange.to);
+        const rangeTo = dateRange.to ? startOfDay(dateRange.to) : rangeFrom;
         
         const overlaps = (
           (isAfter(start, rangeFrom) || isSameDay(start, rangeFrom)) && 
