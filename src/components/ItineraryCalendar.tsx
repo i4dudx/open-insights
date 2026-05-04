@@ -378,7 +378,7 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
                       ? `Roteiros para ${format(dateRange.from, "dd 'de' MMMM", { locale: ptBR })}`
                       : "Próximos Roteiros"
                 }
-                <span className="ml-3 text-sm font-normal text-slate-400">
+                <span className="ml-3 text-sm font-normal text-blue-100">
                   ({filteredItineraries.length} {filteredItineraries.length === 1 ? 'encontrado' : 'encontrados'})
                 </span>
               </h3>
