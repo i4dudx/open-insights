@@ -179,7 +179,12 @@ const itineraries: Itinerary[] = [
   }
 ];
 
-export const ItineraryCalendar = () => {
+interface ItineraryCalendarProps {
+  limit?: number;
+  showAllByDefault?: boolean;
+}
+
+export const ItineraryCalendar = ({ limit, showAllByDefault = false }: ItineraryCalendarProps) => {
   const [dateRange, setDateRange] = useState<DateRange | undefined>(undefined);
   const [durationFilter, setDurationFilter] = useState<string>("all");
   const [month, setMonth] = useState<Date>(new Date(2026, 5)); // Inicia em Junho de 2026
