@@ -84,7 +84,7 @@ const Index = () => {
       <PopularPackages />
 
       {/* Itinerary Calendar Section */}
-      <ItineraryCalendar />
+      <ItineraryCalendar limit={3} />
 
       <TourCategories />
       <GalleryCollection />
