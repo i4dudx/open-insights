@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { PopularPackages } from "@/components/PopularPackages";
+import { ItineraryCalendar } from "@/components/ItineraryCalendar";
 import { TravelHero } from "@/components/TravelHero";
 import { TripSearch } from "@/components/TripSearch";
 import { TourCategories } from "@/components/TourCategories";
