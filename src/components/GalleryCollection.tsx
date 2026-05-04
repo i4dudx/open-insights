@@ -43,8 +43,8 @@ export const GalleryCollection = () => {
               className="rounded-2xl overflow-hidden h-64"
             >
               <img
-                src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&q=80"
-                alt="Travel"
+                src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&q=80"
+                alt="Rio de Janeiro"
                 className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
               />
             </motion.div>
@@ -55,8 +55,8 @@ export const GalleryCollection = () => {
               className="rounded-2xl overflow-hidden h-64"
             >
               <img
-                src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&q=80"
-                alt="Nature"
+                src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&q=80"
+                alt="Serra Gaúcha"
                 className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
               />
             </motion.div>
@@ -72,8 +72,8 @@ export const GalleryCollection = () => {
             {/* Top Image */}
             <div className="h-1/2 overflow-hidden relative">
               <img
-                src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&q=80"
-                alt="Landscape"
+                src="https://images.unsplash.com/photo-1516306580123-e6e52b1b7b5d?auto=format&fit=crop&q=80"
+                alt="Fernando de Noronha"
                 className="w-full h-full object-cover"
               />
               {/* Overlay Text */}
@@ -117,8 +117,8 @@ export const GalleryCollection = () => {
               className="rounded-2xl overflow-hidden h-[360px]"
             >
               <img
-                src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80"
-                alt="Diving"
+                src="https://images.unsplash.com/photo-1537802908590-1f8f2a3c8d5a?auto=format&fit=crop&q=80"
+                alt="Jericoacoara"
                 className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
               />
             </motion.div>
@@ -129,8 +129,8 @@ export const GalleryCollection = () => {
               className="rounded-2xl overflow-hidden h-[172px]"
             >
               <img
-                src="https://images.unsplash.com/photo-1528181304800-2f140819898f?auto=format&fit=crop&q=80"
-                alt="Temple"
+                src="https://images.unsplash.com/photo-1587595431973-160d0d94add1?auto=format&fit=crop&q=80"
+                alt="Chapada Diamantina"
                 className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
               />
             </motion.div>

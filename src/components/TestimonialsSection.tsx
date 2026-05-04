@@ -89,7 +89,7 @@ export const TestimonialsSection = () => {
       <div 
         className="absolute inset-0 z-0 bg-cover bg-center transition-all duration-700"
         style={{ 
-          backgroundImage: 'url("https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?q=80&w=2066&auto=format&fit=crop")',
+          backgroundImage: 'url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=2066&auto=format&fit=crop")',
         }}
       >
         <div className="absolute inset-0 bg-black/50" />
