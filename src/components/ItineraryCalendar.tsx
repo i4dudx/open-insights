@@ -255,7 +255,7 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
   };
 
   return (
-    <section id="calendar" className="py-24 bg-white relative overflow-hidden">
+    <section id="calendar" className="py-24 bg-paradise-blue relative overflow-hidden text-white">
       {/* Background patterns */}
       <div className="absolute top-0 left-0 w-full h-full opacity-[0.03] pointer-events-none">
         <div className="absolute top-0 right-0 w-1/3 h-1/3 bg-paradise-blue rounded-full blur-[120px]" />
@@ -264,13 +264,13 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
 
       <div className="container mx-auto px-4 relative z-10">
         <div className="text-center mb-16">
-          <Badge className="mb-4 px-4 py-1.5 bg-paradise-blue/10 text-paradise-blue border-none text-xs font-bold uppercase tracking-widest">
+          <Badge className="mb-4 px-4 py-1.5 bg-white/10 text-white border border-white/20 text-xs font-bold uppercase tracking-widest backdrop-blur-sm">
             Planeje sua Viagem
           </Badge>
-          <h2 className="text-4xl lg:text-5xl font-serif font-bold text-slate-900 mb-6 tracking-tight leading-tight">
-            Calendário de <span className="text-paradise-blue">Roteiros 2026/27</span>
+          <h2 className="text-4xl lg:text-5xl font-serif font-bold text-white mb-6 tracking-tight leading-tight">
+            Calendário de <span className="text-paradise-orange-light">Roteiros 2026/27</span>
           </h2>
-          <p className="text-slate-600 max-w-2xl mx-auto text-lg">
+          <p className="text-blue-50 max-w-2xl mx-auto text-lg">
             Descubra as melhores experiências em cada temporada. Selecione uma data e embarque no paraíso.
           </p>
         </div>
@@ -278,7 +278,7 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Left Side: Calendar & Filters */}
           <div className="lg:col-span-5 space-y-6">
-            <Card className="border-none shadow-xl shadow-slate-200/50 bg-white/80 backdrop-blur-sm overflow-hidden rounded-3xl">
+            <Card className="border-none shadow-2xl bg-white/95 backdrop-blur-sm overflow-hidden rounded-[2rem] text-slate-900">
               <CardContent className="p-6">
                 <div className="flex flex-col space-y-4">
                   <div className="flex items-center justify-between mb-4">
@@ -354,14 +354,14 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
               </CardContent>
             </Card>
 
-            <div className="bg-gradient-to-br from-paradise-blue to-paradise-blue-dark p-8 rounded-3xl text-white shadow-2xl shadow-paradise-blue/20 relative overflow-hidden group">
+            <div className="bg-gradient-to-br from-paradise-orange to-paradise-orange-light p-8 rounded-[2rem] text-white shadow-2xl shadow-black/20 relative overflow-hidden group">
               <div className="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full -mr-16 -mt-16 blur-2xl group-hover:scale-150 transition-transform duration-700" />
               <div className="relative z-10">
-                <h4 className="text-xl font-bold mb-2">Não encontrou sua data?</h4>
-                <p className="text-blue-100 text-sm mb-6 leading-relaxed">
+                <h4 className="text-xl font-bold mb-2 text-white">Não encontrou sua data?</h4>
+                <p className="text-white/90 text-sm mb-6 leading-relaxed">
                   Podemos criar um roteiro personalizado para você ou seu grupo na data que desejar.
                 </p>
-                <Button className="w-full bg-white text-paradise-blue hover:bg-blue-50 font-bold rounded-xl py-6 border-none transition-all hover:translate-y-[-2px]">
+                <Button className="w-full bg-white text-paradise-orange hover:bg-orange-50 font-bold rounded-xl py-6 border-none transition-all hover:translate-y-[-2px]">
                   Falar com Especialista
                 </Button>
               </div>
@@ -371,14 +371,14 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
           {/* Right Side: Itinerary List */}
           <div className="lg:col-span-7 space-y-6 min-h-[600px]">
             <div className="flex items-center justify-between mb-2">
-              <h3 className="font-bold text-xl text-slate-800">
+              <h3 className="font-bold text-xl text-white">
                 {dateRange?.from && dateRange?.to
                     ? `Roteiros entre ${format(dateRange.from, "dd/MM")} e ${format(dateRange.to, "dd/MM")}`
                     : dateRange?.from
                       ? `Roteiros para ${format(dateRange.from, "dd 'de' MMMM", { locale: ptBR })}`
                       : "Próximos Roteiros"
                 }
-                <span className="ml-3 text-sm font-normal text-slate-400">
+                <span className="ml-3 text-sm font-normal text-blue-100">
                   ({filteredItineraries.length} {filteredItineraries.length === 1 ? 'encontrado' : 'encontrados'})
                 </span>
               </h3>
@@ -395,7 +395,7 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
                       exit={{ opacity: 0, scale: 0.95 }}
                       transition={{ duration: 0.4 }}
                     >
-                      <Card className="group border-none shadow-md hover:shadow-xl transition-all duration-500 overflow-hidden bg-white rounded-2xl flex flex-col md:flex-row h-full md:h-48 border border-slate-100">
+                      <Card className="group border-none shadow-2xl hover:shadow-[0_20px_50px_rgba(0,0,0,0.2)] transition-all duration-500 overflow-hidden bg-white rounded-[2.5rem] flex flex-col md:flex-row h-full md:h-48 border border-white/10">
                         <div className="md:w-48 h-40 md:h-full relative overflow-hidden">
                           <img 
                             src={item.imagem} 
@@ -471,7 +471,7 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
                   animate={{ opacity: 1 }}
                   className="pt-8 flex justify-center"
                 >
-                  <Button asChild size="lg" className="bg-paradise-blue hover:bg-paradise-blue-dark text-white rounded-2xl px-8 py-7 text-base font-bold shadow-lg shadow-paradise-blue/20 transition-all hover:scale-105 active:scale-95">
+                  <Button asChild size="lg" className="bg-white text-paradise-blue hover:bg-blue-50 rounded-2xl px-10 py-7 text-base font-bold shadow-2xl shadow-black/20 transition-all hover:scale-105 active:scale-95 border-none">
                     <Link to="/roteiros">
                       Clique aqui para ver mais
                     </Link>
