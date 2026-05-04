@@ -25,6 +25,7 @@ const App = () => (
           <Route path="/blog" element={<BlogArchive />} />
           <Route path="/blog/:id" element={<BlogPost />} />
           <Route path="/destinos/:slug" element={<DestinationDetail />} />
+          <Route path="/roteiros" element={<Itineraries />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
