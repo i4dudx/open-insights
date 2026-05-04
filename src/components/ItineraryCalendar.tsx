@@ -278,7 +278,7 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Left Side: Calendar & Filters */}
           <div className="lg:col-span-5 space-y-6">
-            <Card className="border-none shadow-xl shadow-slate-200/50 bg-white/80 backdrop-blur-sm overflow-hidden rounded-3xl">
+            <Card className="border-none shadow-2xl bg-white/95 backdrop-blur-sm overflow-hidden rounded-[2rem] text-slate-900">
               <CardContent className="p-6">
                 <div className="flex flex-col space-y-4">
                   <div className="flex items-center justify-between mb-4">
