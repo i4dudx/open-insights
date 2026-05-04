@@ -371,7 +371,7 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
           {/* Right Side: Itinerary List */}
           <div className="lg:col-span-7 space-y-6 min-h-[600px]">
             <div className="flex items-center justify-between mb-2">
-              <h3 className="font-bold text-xl text-slate-800">
+              <h3 className="font-bold text-xl text-white">
                 {dateRange?.from && dateRange?.to
                     ? `Roteiros entre ${format(dateRange.from, "dd/MM")} e ${format(dateRange.to, "dd/MM")}`
                     : dateRange?.from
