@@ -110,6 +110,7 @@ export const Footer = () => {
               { label: 'Política de Privacidade', key: 'Privacy Policy' },
               { label: 'Sobre nós', key: 'About us' },
               { label: 'Suporte', key: 'Support' },
+              { label: 'Depoimentos', key: 'Testimonials' },
               { label: 'FAQ', key: 'Faq' },
               { label: 'Termos e Condições', key: 'Terms & Conditions' }
             ].map((link) => (
