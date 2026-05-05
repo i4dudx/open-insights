@@ -44,11 +44,15 @@ export const TravelHero = () => {
           </p>
 
           <div className="flex flex-wrap items-center gap-6">
-            <Button className="bg-secondary hover:bg-secondary/90 text-white rounded-full px-8 py-6 text-sm font-bold tracking-[0.15em] uppercase shadow-2xl shadow-secondary/40 transition-all hover:translate-y-[-2px]">
+            <Button 
+              onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20as%20viagens.", "_blank")}
+              className="bg-secondary hover:bg-secondary/90 text-white rounded-full px-8 py-6 text-sm font-bold tracking-[0.15em] uppercase shadow-2xl shadow-secondary/40 transition-all hover:translate-y-[-2px]"
+            >
               Saiba Mais
             </Button>
             <Button
               variant="outline"
+              onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20reservar%20uma%20viagem.", "_blank")}
               className="border-white/30 text-white bg-white/5 hover:bg-white/10 rounded-full px-8 py-6 text-sm font-bold tracking-[0.15em] uppercase backdrop-blur-md transition-all hover:translate-y-[-2px]"
             >
               Reserve Sua Viagem
