@@ -10,6 +10,7 @@ import BlogPost from "./pages/BlogPost.tsx";
 import NotFound from "./pages/NotFound.tsx";
 import DestinationDetail from "./pages/DestinationDetail.tsx";
 import Itineraries from "./pages/Itineraries.tsx";
+import Testimonials from "./pages/Testimonials.tsx";
 
 const queryClient = new QueryClient();
 
