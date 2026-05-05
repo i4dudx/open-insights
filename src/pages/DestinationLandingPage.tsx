@@ -1,19 +1,46 @@
 import { useParams, Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import { MapPin, Camera, Star, Users, Shield, Info, ArrowLeft, Calendar, Clock, ChevronRight } from "lucide-react";
+import { MapPin, Search, Star, ChevronRight, Calendar, Clock, Users, Shield, Compass, Camera, Quote } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
 import { destinationsData } from "@/data/destinationsData";
-import { Footer } from "@/components/Footer";
+import { Logo } from "@/components/Logo";
+
+const SkandiCard = ({ image, title, subtitle, price, rotate = 0, offsetX = 0, offsetY = 0, z = 1 }: any) => (
+  <motion.div
+    initial={{ opacity: 0, y: 30 }}
+    whileInView={{ opacity: 1, y: 0 }}
+    viewport={{ once: true }}
+    whileHover={{ y: -10, rotate: 0, zIndex: 50 }}
+    style={{ transform: `translate(${offsetX}px, ${offsetY}px) rotate(${rotate}deg)`, zIndex: z }}
+    className="relative w-64 bg-[#1a3a3a]/80 backdrop-blur-xl border border-white/10 rounded-3xl p-3 shadow-2xl transition-all"
+  >
+    <div className="relative h-40 rounded-2xl overflow-hidden mb-3">
+      <img src={image} alt={title} className="w-full h-full object-cover" />
+      <div className="absolute top-2 right-2 w-8 h-8 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center">
+        <Star size={14} className="text-white" />
+      </div>
+    </div>
+    <div className="px-2 pb-2">
+      <div className="flex items-center gap-1 mb-1">
+        {[1,2,3,4,5].map(i => <Star key={i} size={10} className="text-paradise-orange-light fill-paradise-orange-light" />)}
+      </div>
+      <h4 className="text-white text-sm font-semibold truncate">{title}</h4>
+      <p className="text-white/50 text-xs">{subtitle}</p>
+      {price && <p className="text-white text-base font-bold mt-2">{price}</p>}
+    </div>
+  </motion.div>
+);
 
 const DestinationLandingPage = () => {
   const { slug } = useParams();
   const destination = destinationsData.find((d) => d.slug === slug);
+  const others = destinationsData.filter((d) => d.slug !== slug);
 
   if (!destination) {
     return (
-      <div className="min-h-screen flex flex-col items-center justify-center bg-[#020617] text-white p-6 text-center">
+      <div className="min-h-screen flex flex-col items-center justify-center bg-[#0a2424] text-white p-6 text-center">
         <h1 className="text-4xl font-serif mb-6">Destino não encontrado</h1>
-        <p className="text-slate-400 mb-8">O paraíso que você procura ainda está sendo mapeado.</p>
         <Button asChild className="bg-paradise-orange hover:bg-paradise-orange/90 text-white rounded-full px-8 py-6">
           <Link to="/">Voltar ao Início</Link>
         </Button>
@@ -23,192 +50,280 @@ const DestinationLandingPage = () => {
 
   const whatsappLink = `https://wa.me/5581982296400?text=${encodeURIComponent(`Olá! Quero Reservar meu Lugar no Paraíso para o destino: ${destination.title}`)}`;
 
+  // Section card stacks
+  const galleryStack = destination.gallery.slice(0, 5);
+  const otherDestinations = others.slice(0, 5);
+
   return (
-    <div className="min-h-screen bg-[#020617] text-white selection:bg-paradise-orange selection:text-white overflow-x-hidden">
-      {/* Hero Section */}
-      <section className="relative h-screen w-full overflow-hidden">
-        <motion.div 
-          initial={{ scale: 1.2 }}
-          animate={{ scale: 1 }}
-          transition={{ duration: 2, ease: "easeOut" }}
-          className="absolute inset-0"
-        >
-          <img 
-            src={destination.heroImage} 
-            alt={destination.title}
-            className="w-full h-full object-cover"
-          />
-        </motion.div>
-        
-        {/* Dark Overlays */}
-        <div className="absolute inset-0 bg-gradient-to-t from-[#020617] via-transparent to-transparent" />
-        <div className="absolute inset-0 bg-black/40" />
-        
-        <div className="absolute bottom-0 left-0 w-full p-8 md:p-24 z-10">
-          <div className="max-w-7xl mx-auto">
-            <motion.div
-              initial={{ opacity: 0, y: 50 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.5, duration: 0.8 }}
-            >
-              <div className="flex items-center gap-3 mb-6 text-paradise-orange font-bold uppercase tracking-[0.4em] text-sm">
-                <MapPin size={18} />
-                Paradise Expedições
-              </div>
-              <h1 className="text-5xl md:text-8xl font-serif mb-8 leading-tight max-w-5xl">{destination.title}</h1>
-              
-              <div className="flex flex-wrap gap-6 mb-12">
-                <div className="flex items-center gap-3 bg-white/10 backdrop-blur-xl px-8 py-4 rounded-2xl border border-white/20">
-                  <Calendar className="text-paradise-orange" size={20} />
-                  <span className="font-bold tracking-wide">{destination.date}</span>
+    <div className="min-h-screen bg-[#0a2424] text-white selection:bg-paradise-orange selection:text-white overflow-x-hidden font-sans">
+      {/* Aurora gradient background */}
+      <div className="fixed inset-0 pointer-events-none z-0">
+        <div className="absolute top-0 left-1/4 w-[800px] h-[800px] bg-[#1a5050] rounded-full blur-[180px] opacity-40" />
+        <div className="absolute bottom-0 right-1/4 w-[600px] h-[600px] bg-[#4B4E9A] rounded-full blur-[160px] opacity-30" />
+      </div>
+
+      <div className="relative z-10">
+        {/* Navbar */}
+        <nav className="flex items-center justify-between px-8 lg:px-16 py-6 max-w-[1600px] mx-auto">
+          <Logo />
+          <div className="hidden lg:flex items-center gap-8 bg-white/5 backdrop-blur-xl border border-white/10 rounded-full px-8 py-3">
+            <Link to="/" className="text-white/80 hover:text-white text-xs font-semibold uppercase tracking-wider">Início</Link>
+            <Link to="/about" className="text-white/80 hover:text-white text-xs font-semibold uppercase tracking-wider">Sobre</Link>
+            <Link to="/roteiros" className="text-white text-xs font-semibold uppercase tracking-wider">Calendário</Link>
+            <Link to="/blog" className="text-white/80 hover:text-white text-xs font-semibold uppercase tracking-wider">Blog</Link>
+          </div>
+          <Button onClick={() => window.open(whatsappLink, "_blank")} className="bg-paradise-orange hover:bg-paradise-orange/90 text-white rounded-full px-6 py-5 text-xs font-bold uppercase tracking-wider border-none">
+            Reservar
+          </Button>
+        </nav>
+
+        {/* HERO */}
+        <section className="px-6 lg:px-16 max-w-[1600px] mx-auto pt-12 pb-32">
+          <div className="grid lg:grid-cols-12 gap-8 items-stretch">
+            {/* Left: text */}
+            <div className="lg:col-span-5 bg-[#0e2e2e]/60 backdrop-blur-xl border border-white/5 rounded-[2.5rem] p-10 lg:p-12 flex flex-col justify-between min-h-[560px]">
+              <div className="space-y-6">
+                <div className="flex items-center gap-2 text-paradise-orange-light text-xs font-bold uppercase tracking-[0.3em]">
+                  <MapPin size={14} />
+                  Paradise Expedições
                 </div>
-              </div>
-
-              <Button 
-                onClick={() => window.open(whatsappLink, "_blank")}
-                className="bg-paradise-orange hover:bg-paradise-orange/90 text-white font-black px-12 py-9 rounded-full text-xl uppercase tracking-widest transition-all hover:scale-105 active:scale-95 shadow-[0_20px_50px_rgba(243,146,0,0.3)] border-none"
-              >
-                Quero Reservar meu Lugar no Paraíso
-              </Button>
-            </motion.div>
-          </div>
-        </div>
-      </section>
-
-      {/* Main Content Grid */}
-      <main className="max-w-7xl mx-auto px-6 py-24 lg:py-40">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-24">
-          
-          <div className="lg:col-span-8 space-y-32">
-            
-            {/* Description & History */}
-            <section className="space-y-12">
-              <div className="inline-block px-5 py-2 rounded-full bg-paradise-orange/10 border border-paradise-orange/20 text-paradise-orange text-xs font-black uppercase tracking-widest">
-                Sobre a Viagem
-              </div>
-              <h2 className="text-4xl md:text-6xl font-serif leading-tight">
-                A História e o <br/><span className="text-paradise-orange italic">Brilho nos Olhos</span>
-              </h2>
-              <div className="space-y-8">
-                <p className="text-2xl text-slate-200 leading-relaxed font-light italic border-l-4 border-paradise-orange pl-8">
-                  "{destination.description}"
-                </p>
-                <p className="text-lg text-slate-400 leading-relaxed max-w-3xl">
-                  {destination.history}
+                <h1 className="text-5xl lg:text-6xl font-serif leading-tight tracking-tight">
+                  Descubra o Brasil <br />
+                  <span className="italic text-paradise-orange-light">com a Paradise</span>
+                </h1>
+                <p className="text-white/60 text-base leading-relaxed">
+                  {destination.description}
                 </p>
               </div>
-            </section>
 
-            {/* Experiences Section */}
-            <section className="space-y-16">
-              <h2 className="text-4xl font-serif flex items-center gap-6">
-                <span className="w-16 h-px bg-paradise-orange"></span>
-                O que viveremos
-              </h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
-                {destination.highlights.map((highlight, idx) => (
-                  <motion.div 
-                    key={idx}
-                    whileHover={{ y: -10 }}
-                    className="group p-10 bg-white/5 backdrop-blur-xl border border-white/10 rounded-[3rem] transition-all hover:bg-white/10"
-                  >
-                    <div className="w-16 h-16 rounded-3xl bg-paradise-orange/20 flex items-center justify-center mb-8 group-hover:bg-paradise-orange transition-all duration-500">
-                      <Star className="text-paradise-orange group-hover:text-white transition-colors" size={32} />
-                    </div>
-                    <h4 className="text-2xl font-bold mb-4">{highlight}</h4>
-                    <p className="text-slate-500 leading-relaxed">Momento exclusivo planejado para proporcionar uma conexão única com o destino.</p>
-                  </motion.div>
-                ))}
-              </div>
-            </section>
-
-            {/* Gallery Mosaic */}
-            <section className="space-y-16">
-              <h3 className="text-3xl font-serif flex items-center gap-6">
-                <Camera className="text-paradise-orange" />
-                Fragmentos do Paraíso
-              </h3>
-              <div className="grid grid-cols-2 md:grid-cols-3 gap-8">
-                {destination.gallery.map((img, idx) => (
-                  <motion.div 
-                    key={idx}
-                    whileHover={{ scale: 1.03 }}
-                    className={`rounded-[3rem] overflow-hidden border border-white/10 shadow-2xl ${idx === 0 ? 'md:col-span-2 md:h-[600px] h-96' : 'h-72'}`}
-                  >
-                    <img src={img} alt="" className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000" />
-                  </motion.div>
-                ))}
-              </div>
-            </section>
-          </div>
-
-          {/* Sidebar */}
-          <aside className="lg:col-span-4 space-y-16">
-            
-            {/* Paradise Differentiators */}
-            <div className="p-12 bg-white/5 backdrop-blur-3xl border border-white/10 rounded-[4rem] sticky top-32 space-y-12">
-              <h3 className="text-3xl font-serif">Por que ir com a <br/><span className="text-paradise-orange">Paradise?</span></h3>
-              
-              <div className="space-y-12">
-                {[
-                  { icon: Users, title: "Guia Especialista", desc: "Conhecimento que transforma passeios em vivências." },
-                  { icon: Shield, title: "Segurança Total", desc: "Suporte logístico e humano em cada passo do roteiro." },
-                  { icon: Info, title: "Roteiros Curados", desc: "Curadoria minuciosa para evitar o óbvio e o comum." }
-                ].map((item, i) => (
-                  <div key={i} className="flex gap-6">
-                    <div className="w-12 h-12 rounded-2xl bg-white/5 flex items-center justify-center shrink-0 border border-white/10">
-                      <item.icon size={22} className="text-paradise-orange" />
-                    </div>
-                    <div>
-                      <h5 className="font-bold text-lg mb-2">{item.title}</h5>
-                      <p className="text-sm text-slate-500 leading-relaxed">{item.desc}</p>
-                    </div>
+              {/* Search-like CTA */}
+              <div className="space-y-4 mt-10">
+                <p className="text-white/40 text-xs uppercase tracking-widest font-bold">Garanta sua vaga</p>
+                <div className="flex items-center gap-2 bg-white/5 border border-white/10 rounded-full p-2">
+                  <div className="flex-1 px-4">
+                    <p className="text-[10px] text-white/40 uppercase tracking-wider">Quando</p>
+                    <p className="text-white text-sm font-semibold">{destination.date}</p>
                   </div>
-                ))}
-              </div>
-              
-              <div className="pt-10 border-t border-white/10">
-                <Button 
-                  onClick={() => window.open(whatsappLink, "_blank")}
-                  className="w-full bg-paradise-orange hover:bg-paradise-orange/90 text-white font-bold py-8 rounded-3xl transition-all shadow-xl border-none"
-                >
-                  Consultar Disponibilidade
-                </Button>
-              </div>
-            </div>
-
-            {/* Navigation Card */}
-            <div className="p-12 bg-white/5 border border-white/10 rounded-[4rem] text-center space-y-8">
-              <h4 className="text-xl font-serif">Deseja explorar <br/>outros horizontes?</h4>
-              <Button asChild variant="link" className="text-paradise-orange font-bold text-lg hover:no-underline flex items-center justify-center gap-2 group">
-                <Link to="/roteiros">Ver Calendário Completo <ChevronRight className="group-hover:translate-x-1 transition-transform" /></Link>
-              </Button>
-            </div>
-          </aside>
-        </div>
-
-        {/* Bottom Navigation */}
-        <div className="mt-40 pt-16 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-12">
-          <Link to="/">
-            <Button variant="ghost" className="text-slate-400 hover:text-white gap-3 px-10 py-7 rounded-full group text-lg">
-              <ArrowLeft size={24} className="group-hover:-translate-x-2 transition-transform" />
-              VOLTAR AO INÍCIO
-            </Button>
-          </Link>
-          
-          <div className="flex items-center gap-6">
-            <span className="text-slate-600 font-bold uppercase tracking-widest text-sm">Compartilhe esta jornada:</span>
-            <div className="flex gap-4">
-              {['WhatsApp', 'Instagram'].map(social => (
-                <div key={social} className="w-14 h-14 rounded-full border border-white/10 flex items-center justify-center hover:bg-white/10 transition-all cursor-pointer text-xs font-bold">
-                  {social === 'WhatsApp' ? 'WA' : 'IG'}
+                  <Button onClick={() => window.open(whatsappLink, "_blank")} className="rounded-full bg-paradise-orange hover:bg-paradise-orange/90 px-6 py-5 text-xs font-bold uppercase tracking-wider border-none">
+                    <Search size={14} className="mr-2" /> Reservar
+                  </Button>
                 </div>
+              </div>
+            </div>
+
+            {/* Right: image card */}
+            <div className="lg:col-span-7 relative rounded-[2.5rem] overflow-hidden min-h-[560px] border border-white/5">
+              <motion.img 
+                initial={{ scale: 1.1 }} animate={{ scale: 1 }} transition={{ duration: 2 }}
+                src={destination.heroImage} alt={destination.title}
+                className="absolute inset-0 w-full h-full object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#0a2424]/80 via-transparent to-transparent" />
+              <div className="absolute bottom-0 left-0 right-0 p-10">
+                <h2 className="text-3xl md:text-4xl font-serif leading-tight">{destination.title}</h2>
+                <p className="text-white/60 mt-2 text-sm">{destination.date}</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* STATS / MAP */}
+        <section className="px-6 lg:px-16 max-w-[1200px] mx-auto py-24 text-center relative">
+          <div className="absolute inset-0 flex items-center justify-center opacity-[0.04] pointer-events-none">
+            <Compass size={500} className="text-white" strokeWidth={0.3} />
+          </div>
+          <div className="relative">
+            <p className="text-7xl md:text-8xl font-serif text-paradise-orange-light italic">14<span className="text-white">+</span></p>
+            <p className="text-white/40 mt-2 uppercase tracking-widest text-xs font-bold">expedições exclusivas</p>
+          </div>
+        </section>
+
+        {/* GALLERY STACK — "O que viveremos" */}
+        <section className="px-6 lg:px-16 max-w-[1600px] mx-auto py-24">
+          <h2 className="text-4xl md:text-5xl font-serif text-center mb-20">O que viveremos</h2>
+          <div className="relative h-[440px] flex items-center justify-center">
+            <div className="absolute inset-0 flex items-center justify-center">
+              {galleryStack.map((img, i) => {
+                const positions = [
+                  { x: -380, y: 20, r: -8, z: 1 },
+                  { x: -190, y: -30, r: -3, z: 2 },
+                  { x: 0, y: 0, r: 0, z: 5 },
+                  { x: 190, y: -30, r: 3, z: 2 },
+                  { x: 380, y: 20, r: 8, z: 1 },
+                ];
+                const p = positions[i] || positions[0];
+                return (
+                  <SkandiCard
+                    key={i}
+                    image={img}
+                    title={destination.highlights[i] || destination.title}
+                    subtitle={destination.date}
+                    price={i === 2 ? "EXCLUSIVO" : null}
+                    offsetX={p.x}
+                    offsetY={p.y}
+                    rotate={p.r}
+                    z={p.z}
+                  />
+                );
+              })}
+            </div>
+          </div>
+          {/* mobile fallback */}
+          <div className="lg:hidden grid grid-cols-1 sm:grid-cols-2 gap-4 mt-12">
+            {galleryStack.map((img, i) => (
+              <div key={i} className="bg-[#1a3a3a]/80 backdrop-blur-xl border border-white/10 rounded-3xl p-3">
+                <img src={img} alt="" className="w-full h-40 object-cover rounded-2xl" />
+                <h4 className="text-white text-sm font-semibold mt-2 px-2">{destination.highlights[i]}</h4>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* DIFERENCIAIS — circular images timeline */}
+        <section className="px-6 lg:px-16 max-w-[1400px] mx-auto py-24">
+          <h2 className="text-4xl md:text-5xl font-serif text-center mb-20">Diferenciais Paradise</h2>
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <div className="space-y-12">
+              {[
+                { icon: Users, title: "Guia Especialista", desc: "Profissionais com profundo conhecimento cultural e logístico de cada destino.", img: destination.gallery[0] },
+                { icon: Shield, title: "Segurança Total", desc: "Suporte 24h, transportes certificados e protocolos rigorosos para a sua tranquilidade.", img: destination.gallery[1] },
+                { icon: Compass, title: "Roteiros Curados", desc: "Cada experiência é desenhada com exclusividade — fugimos do óbvio.", img: destination.gallery[2] || destination.gallery[0] },
+              ].map((item, i) => (
+                <motion.div 
+                  key={i}
+                  initial={{ opacity: 0, x: -20 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: i * 0.1 }}
+                  className="flex items-center gap-6"
+                >
+                  <div className="w-24 h-24 rounded-full overflow-hidden border-2 border-paradise-orange/40 shrink-0">
+                    <img src={item.img} alt={item.title} className="w-full h-full object-cover" />
+                  </div>
+                  <div className="flex-1 border-l border-white/10 pl-6">
+                    <div className="flex items-center gap-2 mb-2">
+                      <item.icon size={16} className="text-paradise-orange-light" />
+                      <h4 className="font-bold text-lg">{item.title}</h4>
+                    </div>
+                    <p className="text-white/50 text-sm leading-relaxed">{item.desc}</p>
+                  </div>
+                </motion.div>
               ))}
             </div>
+            <div className="relative h-[500px] hidden lg:block">
+              <div className="absolute top-0 left-12 w-48 h-48 rounded-full overflow-hidden border-4 border-[#0a2424] shadow-2xl">
+                <img src={destination.gallery[0]} alt="" className="w-full h-full object-cover" />
+              </div>
+              <div className="absolute top-32 right-0 w-56 h-56 rounded-full overflow-hidden border-4 border-[#0a2424] shadow-2xl">
+                <img src={destination.heroImage} alt="" className="w-full h-full object-cover" />
+              </div>
+              <div className="absolute bottom-0 left-24 w-40 h-40 rounded-full overflow-hidden border-4 border-[#0a2424] shadow-2xl">
+                <img src={destination.gallery[1] || destination.gallery[0]} alt="" className="w-full h-full object-cover" />
+              </div>
+            </div>
           </div>
-        </div>
-      </main>
-      <Footer />
+        </section>
+
+        {/* HISTÓRIA / DEPOIMENTO */}
+        <section className="px-6 lg:px-16 max-w-[1400px] mx-auto py-24">
+          <h2 className="text-4xl md:text-5xl font-serif text-center mb-20">A História do Destino</h2>
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <div className="bg-[#0e2e2e]/70 backdrop-blur-xl border border-white/5 rounded-[2.5rem] p-12 relative">
+              <Quote className="absolute top-8 right-8 text-paradise-orange-light/30" size={48} />
+              <div className="flex items-center gap-1 mb-6">
+                {[1,2,3,4,5].map(i => <Star key={i} size={14} className="text-paradise-orange-light fill-paradise-orange-light" />)}
+              </div>
+              <p className="text-white/70 leading-relaxed text-lg italic font-light mb-8">
+                "{destination.history}"
+              </p>
+              <div className="flex items-center gap-4 pt-6 border-t border-white/10">
+                <div className="w-12 h-12 rounded-full bg-paradise-orange flex items-center justify-center font-bold text-lg">P</div>
+                <div>
+                  <p className="font-bold">Equipe Paradise</p>
+                  <p className="text-xs text-white/40">Curadoria de destinos</p>
+                </div>
+              </div>
+            </div>
+            <div className="rounded-[2.5rem] overflow-hidden h-[500px] border border-white/5">
+              <img src={destination.heroImage} alt={destination.title} className="w-full h-full object-cover" />
+            </div>
+          </div>
+        </section>
+
+        {/* OUTRAS EXPEDIÇÕES — stack */}
+        <section className="px-6 lg:px-16 max-w-[1600px] mx-auto py-24">
+          <h2 className="text-4xl md:text-5xl font-serif text-center mb-4">Outras Expedições</h2>
+          <p className="text-center text-white/50 mb-20">Continue explorando o calendário Paradise 2026/27</p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6 justify-items-center">
+            {otherDestinations.map((d, i) => (
+              <Link key={d.slug} to={`/expedicao/${d.slug}`}>
+                <SkandiCard
+                  image={d.heroImage}
+                  title={d.title}
+                  subtitle={d.date}
+                  price={null}
+                  rotate={[(i % 2 === 0 ? -2 : 2)][0]}
+                />
+              </Link>
+            ))}
+          </div>
+          <div className="text-center mt-16">
+            <Button asChild className="bg-paradise-orange hover:bg-paradise-orange/90 text-white rounded-full px-10 py-7 text-sm font-bold uppercase tracking-wider border-none">
+              <Link to="/roteiros">Ver Calendário Completo <ChevronRight size={16} className="ml-2" /></Link>
+            </Button>
+          </div>
+        </section>
+
+        {/* FORM CTA */}
+        <section className="px-6 lg:px-16 max-w-[1200px] mx-auto py-24">
+          <div className="bg-[#0e2e2e]/70 backdrop-blur-xl border border-white/10 rounded-[3rem] p-12 lg:p-16 text-center">
+            <p className="text-paradise-orange-light text-xs font-bold uppercase tracking-[0.3em] mb-6">Quero Reservar meu Lugar no Paraíso</p>
+            <h2 className="text-4xl md:text-5xl font-serif mb-4">Pronto para embarcar?</h2>
+            <p className="text-white/50 mb-10 max-w-xl mx-auto">Deixe seus dados e nosso especialista entra em contato com todas as informações.</p>
+            <form 
+              onSubmit={(e) => { e.preventDefault(); window.open(whatsappLink, "_blank"); }}
+              className="max-w-2xl mx-auto grid sm:grid-cols-2 gap-4"
+            >
+              <Input placeholder="Seu Nome" className="bg-white/5 border-white/10 text-white placeholder:text-white/40 rounded-full px-6 py-6" />
+              <Input placeholder="WhatsApp" className="bg-white/5 border-white/10 text-white placeholder:text-white/40 rounded-full px-6 py-6" />
+              <Button type="submit" className="sm:col-span-2 bg-paradise-orange hover:bg-paradise-orange/90 text-white rounded-full py-7 text-sm font-bold uppercase tracking-wider border-none">
+                Quero Reservar meu Lugar no Paraíso
+              </Button>
+            </form>
+          </div>
+        </section>
+
+        {/* FOOTER */}
+        <footer className="px-6 lg:px-16 max-w-[1600px] mx-auto py-16 border-t border-white/10 mt-12">
+          <div className="grid md:grid-cols-4 gap-12">
+            <div className="space-y-4">
+              <Logo />
+              <p className="text-white/40 text-sm">Curadoria de viagens premium pelo Brasil.</p>
+            </div>
+            <div>
+              <p className="text-white font-bold uppercase text-xs tracking-widest mb-4">Navegação</p>
+              <ul className="space-y-2 text-white/50 text-sm">
+                <li><Link to="/" className="hover:text-white">Início</Link></li>
+                <li><Link to="/about" className="hover:text-white">Sobre</Link></li>
+                <li><Link to="/roteiros" className="hover:text-white">Calendário</Link></li>
+                <li><Link to="/blog" className="hover:text-white">Blog</Link></li>
+              </ul>
+            </div>
+            <div>
+              <p className="text-white font-bold uppercase text-xs tracking-widest mb-4">Contato</p>
+              <p className="text-white/50 text-sm">81 982296400</p>
+              <p className="text-white/50 text-sm">contato@paradise.com</p>
+            </div>
+            <div>
+              <p className="text-white font-bold uppercase text-xs tracking-widest mb-4">Reserva</p>
+              <Button onClick={() => window.open(whatsappLink, "_blank")} className="w-full bg-paradise-orange hover:bg-paradise-orange/90 text-white rounded-full py-5 text-xs font-bold uppercase tracking-wider border-none">
+                Falar no WhatsApp
+              </Button>
+            </div>
+          </div>
+          <p className="text-white/30 text-xs text-center mt-12">© 2026 Paradise Turismo</p>
+        </footer>
+      </div>
     </div>
   );
 };
