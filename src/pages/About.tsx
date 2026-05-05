@@ -9,6 +9,7 @@ import aboutGroup1 from "@/assets/about-group-1.jpg";
 import aboutGroup2 from "@/assets/about-group-2.jpg";
 import aboutGroup3 from "@/assets/about-group-3.jpg";
 import aboutGroup4 from "@/assets/about-group-4.jpg";
+import aboutHero from "@/assets/about-hero.jpg";
 
 const About = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -50,7 +51,7 @@ const About = () => {
         {/* Background with Drone Image */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=1920" 
+            src={aboutHero} 
             alt="Tropical Island Drone View" 
             className="w-full h-full object-cover"
           />
