@@ -5,6 +5,10 @@ import { motion } from "framer-motion";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Footer } from "@/components/Footer";
+import aboutGroup1 from "@/assets/about-group-1.jpg";
+import aboutGroup2 from "@/assets/about-group-2.jpg";
+import aboutGroup3 from "@/assets/about-group-3.jpg";
+import aboutGroup4 from "@/assets/about-group-4.jpg";
 
 const About = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -162,8 +166,8 @@ const About = () => {
           >
             <div className="relative rounded-2xl overflow-hidden aspect-[4/3] shadow-2xl">
               <img 
-                src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=1200" 
-                alt="Equipe Paradise Turismo" 
+                src={aboutGroup1} 
+                alt="Equipe Paradise Turismo com clientes" 
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-8">
@@ -242,6 +246,46 @@ const About = () => {
               <div className="h-px bg-white/20 w-1/2 mx-auto" />
               <p className="text-white/80 italic">"Consolidando parcerias estratégicas com fornecedores, prestadores locais e instituições educacionais."</p>
             </motion.div>
+          </div>
+        </div>
+      </section>
+
+      {/* Galeria de Momentos */}
+      <section className="bg-white py-24 px-6 lg:px-12">
+        <div className="max-w-7xl mx-auto">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="text-center mb-16 space-y-4"
+          >
+            <span className="text-secondary font-bold tracking-[0.2em] uppercase block">NOSSOS VIAJANTES</span>
+            <h2 className="text-4xl md:text-5xl font-serif font-bold text-foreground">
+              Momentos inesquecíveis
+            </h2>
+            <p className="text-slate-600 text-lg max-w-2xl mx-auto">
+              Mais de três décadas criando memórias com pessoas reais em destinos incríveis pelo Brasil.
+            </p>
+          </motion.div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {[aboutGroup2, aboutGroup3, aboutGroup4].map((img, idx) => (
+              <motion.div
+                key={idx}
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: idx * 0.1 }}
+                className="relative rounded-2xl overflow-hidden aspect-[4/5] shadow-xl group"
+              >
+                <img
+                  src={img}
+                  alt={`Grupo de viajantes Paradise Turismo ${idx + 1}`}
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
+              </motion.div>
+            ))}
           </div>
         </div>
       </section>
