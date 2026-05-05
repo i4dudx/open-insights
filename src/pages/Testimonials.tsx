@@ -179,8 +179,12 @@ const TestimonialsPage = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
-              className="bg-white rounded-[40px] p-8 shadow-xl hover:shadow-2xl transition-all duration-300 flex flex-col gap-6 border border-slate-100 h-full"
+              className="bg-white rounded-[40px] p-8 shadow-xl hover:shadow-2xl transition-all duration-300 flex flex-col gap-6 border border-slate-100 h-full relative overflow-hidden group"
             >
+              {/* Blue accents similar to the photos */}
+              <div className="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full -translate-y-1/2 translate-x-1/2 blur-2xl group-hover:bg-primary/10 transition-colors" />
+              <div className="absolute bottom-0 left-0 w-24 h-24 bg-secondary/5 rounded-full translate-y-1/2 -translate-x-1/2 blur-xl group-hover:bg-secondary/10 transition-colors" />
+              
               {/* Card Top: Author and Accommodation */}
               <div className="flex justify-between items-start">
                 <div className="flex items-center gap-4">
