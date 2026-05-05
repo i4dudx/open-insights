@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Star, Menu, X, Search, User, ChevronDown, CheckCircle2, Play, Phone, ArrowRight, Facebook, Twitter, Instagram, MessageCircle, Globe, Quote } from "lucide-react";
+import { Star, Menu, X, Search, User, ChevronDown, CheckCircle2, Play, Phone, ArrowRight, Facebook, Twitter, Instagram, MessageCircle, Globe, Quote, Calendar, MapPin, Clock } from "lucide-react";
 import { Logo } from "@/components/Logo";
 import { motion } from "framer-motion";
 import { useState } from "react";
@@ -11,38 +11,43 @@ import aboutGroup3 from "@/assets/about-group-3.jpg";
 import aboutGroup4 from "@/assets/about-group-4.jpg";
 import aboutHero from "@/assets/about-hero.jpg";
 
+const itineraries = [
+  {
+    "id": 1,
+    "titulo": "São João na Paraíba Ano VII",
+    "inicio": "2026-06-20",
+    "fim": "2026-06-24",
+    "duracao": 5,
+    "slug": "sao-joao-paraiba",
+    "imagem": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&q=80&w=800",
+    "local": "Campina Grande, PB"
+  },
+  {
+    "id": 2,
+    "titulo": "Festival de Inverno de Garanhuns + Castelos de Pesqueira",
+    "inicio": "2026-07-18",
+    "fim": "2026-07-19",
+    "duracao": 2,
+    "slug": "festival-garanhuns",
+    "imagem": "https://images.unsplash.com/photo-1601581875309-fafbf2d3ed3a?auto=format&fit=crop&q=80&w=800",
+    "local": "Garanhuns, PE"
+  },
+  {
+    "id": 3,
+    "titulo": "Triunfo",
+    "inicio": "2026-08-28",
+    "fim": "2026-08-30",
+    "duracao": 3,
+    "slug": "triunfo",
+    "imagem": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&q=80&w=800",
+    "local": "Triunfo, PE"
+  }
+];
+
 const About = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
-  const packages = [
-    {
-      id: 1,
-      country: "Suíça",
-      image: "https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?auto=format&fit=crop&q=80&w=800",
-      title: "Caminhadas e Trekking nas Montanhas dos Alpes",
-      pax: 12,
-      time: "7 Dias",
-      price: 1250,
-    },
-    {
-      id: 2,
-      country: "Indonésia",
-      image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=800",
-      title: "Explore o Paraíso Tropical de Bali",
-      pax: 10,
-      time: "5 Dias",
-      price: 850,
-    },
-    {
-      id: 3,
-      country: "Vietnã",
-      image: "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&q=80&w=800",
-      title: "Descubra a Beleza Natural da Baía de Ha Long",
-      pax: 15,
-      time: "6 Dias",
-      price: 980,
-    },
-  ];
+  // Removido pacotes fictícios para usar os reais do calendário
 
   return (
     <div className="min-h-screen font-sans selection:bg-paradise-orange selection:text-white bg-white">
@@ -247,6 +252,72 @@ const About = () => {
               <div className="h-px bg-white/20 w-1/2 mx-auto" />
               <p className="text-white/80 italic">"Consolidando parcerias estratégicas com fornecedores, prestadores locais e instituições educacionais."</p>
             </motion.div>
+          </div>
+        </div>
+      </section>
+
+      {/* Oferecendo os Melhores Destinos */}
+      <section className="py-24 bg-slate-50 px-6 lg:px-12">
+        <div className="max-w-7xl mx-auto">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="text-center mb-16 space-y-4"
+          >
+            <span className="text-secondary font-bold tracking-[0.2em] uppercase block">DESTINOS EM DESTAQUE</span>
+            <h2 className="text-4xl md:text-5xl font-serif font-bold text-foreground">
+              Oferecendo os Melhores Destinos
+            </h2>
+            <p className="text-slate-600 text-lg max-w-2xl mx-auto">
+              Confira os próximos roteiros exclusivos que preparamos para você.
+            </p>
+          </motion.div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {itineraries.map((item, idx) => (
+              <motion.div
+                key={item.id}
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: idx * 0.1 }}
+                className="bg-white rounded-[2.5rem] overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-500 group flex flex-col h-full border border-slate-100"
+              >
+                <div className="relative h-64 overflow-hidden">
+                  <img 
+                    src={item.imagem} 
+                    alt={item.titulo}
+                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                  />
+                  <div className="absolute top-4 left-4">
+                    <div className="bg-white/90 backdrop-blur-sm px-4 py-1.5 rounded-full text-primary font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 shadow-sm">
+                      <Clock size={14} />
+                      {item.duracao} {item.duracao === 1 ? 'Dia' : 'Dias'}
+                    </div>
+                  </div>
+                </div>
+                <div className="p-8 flex flex-col flex-grow space-y-4">
+                  <div className="flex items-center gap-2 text-secondary font-bold text-xs uppercase tracking-widest">
+                    <MapPin size={14} />
+                    {item.local}
+                  </div>
+                  <h3 className="text-2xl font-serif font-bold text-foreground leading-tight group-hover:text-primary transition-colors line-clamp-2">
+                    {item.titulo}
+                  </h3>
+                  <div className="flex items-center gap-2 text-slate-500 text-sm pt-2">
+                    <Calendar size={16} />
+                    <span>Início em {new Date(item.inicio).toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' })}</span>
+                  </div>
+                  <div className="pt-4 mt-auto">
+                    <Link to="/" className="text-primary font-bold flex items-center gap-2 group/link">
+                      VER DETALHES
+                      <ArrowRight size={18} className="group-hover/link:translate-x-2 transition-transform" />
+                    </Link>
+                  </div>
+                </div>
+              </motion.div>
+            ))}
           </div>
         </div>
       </section>
