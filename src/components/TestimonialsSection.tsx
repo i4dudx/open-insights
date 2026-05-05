@@ -116,23 +116,20 @@ export const TestimonialsSection = () => {
                       transform: isActive ? "scale(1)" : "scale(0.92)"
                     }}
                   >
-                    <div className="bg-white rounded-[40px] p-10 lg:p-12 shadow-2xl h-full flex flex-col gap-8 min-h-[420px]">
-                      {/* Card Top: Author and Accommodation */}
-                      <div className="flex justify-between items-start">
+                    <div className="bg-white rounded-[40px] p-10 lg:p-12 shadow-2xl h-full flex flex-col gap-8 min-h-[420px] relative overflow-hidden group">
+                      {/* Blue accents similar to the photos and testimonials page */}
+                      <div className="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full -translate-y-1/2 translate-x-1/2 blur-2xl group-hover:bg-primary/10 transition-colors" />
+                      <div className="absolute bottom-0 left-0 w-24 h-24 bg-secondary/5 rounded-full translate-y-1/2 -translate-x-1/2 blur-xl group-hover:bg-secondary/10 transition-colors" />
+
+                      {/* Card Top: Author Initials */}
+                      <div className="flex justify-between items-start relative z-10">
                         <div className="flex items-center gap-4">
-                          <div className="w-14 h-14 rounded-full overflow-hidden border-2 border-slate-50 shadow-sm">
-                            <img src={testimonial.authorImage} alt="" className="w-full h-full object-cover" />
+                          <div className="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center border-2 border-primary/20 shadow-sm overflow-hidden">
+                            <span className="text-primary font-bold text-xl">
+                              {testimonial.author.charAt(0)}
+                            </span>
                           </div>
                           <span className="font-bold text-slate-900 text-lg leading-tight">{testimonial.author}</span>
-                        </div>
-                        <div className="flex items-center gap-3 bg-slate-50/50 p-2 rounded-2xl">
-                          <div className="flex flex-col items-end">
-                            <span className="text-[10px] uppercase tracking-wider text-slate-400 font-bold leading-none mb-1">Acomodação</span>
-                            <span className="text-xs text-slate-700 font-semibold line-clamp-1">{testimonial.accommodation.split(' - ')[0]}</span>
-                          </div>
-                          <div className="w-11 h-11 rounded-xl overflow-hidden shadow-sm">
-                            <img src={testimonial.accommodationImage} alt="" className="w-full h-full object-cover" />
-                          </div>
                         </div>
                       </div>
 
