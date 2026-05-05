@@ -67,9 +67,16 @@ const About = () => {
           <div className="hidden lg:flex items-center gap-8 text-white/90">
             <Link to="/" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Início</Link>
             <Link to="/about" className="text-primary text-sm font-bold tracking-wider uppercase transition-colors">Sobre Nós</Link>
-            <a href="#" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</a>
-            <a href="#" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Blog</a>
-            <a href="#" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Contato</a>
+            <a href="/#packages" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</a>
+            <Link to="/blog" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Blog</Link>
+            <a 
+              href="https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20entrar%20em%20contato." 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors"
+            >
+              Contato
+            </a>
           </div>
 
           {/* Actions */}
@@ -77,7 +84,10 @@ const About = () => {
             <button className="text-white hover:text-secondary transition-colors">
               <User size={20} />
             </button>
-            <Button className="bg-secondary hover:bg-secondary/90 text-white rounded-full px-8 py-6 text-sm font-bold tracking-wider uppercase transition-all shadow-lg hover:shadow-secondary/20">
+            <Button 
+              onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20fazer%20uma%20reserva.", "_blank")}
+              className="bg-secondary hover:bg-secondary/90 text-white rounded-full px-8 py-6 text-sm font-bold tracking-wider uppercase transition-all shadow-lg hover:shadow-secondary/20"
+            >
               Reserve Agora
             </Button>
           </div>
