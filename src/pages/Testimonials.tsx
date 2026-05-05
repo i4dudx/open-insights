@@ -5,6 +5,9 @@ import { Star, Menu, X, User, MessageCircle, ChevronDown } from "lucide-react";
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Button } from "@/components/ui/button";
+import depoimentoCliente1 from "@/assets/depoimento-cliente-1.png";
+import depoimentoCliente2 from "@/assets/depoimento-cliente-2.png";
+import depoimentoCliente3 from "@/assets/depoimento-cliente-3.png";
 
 const testimonials = [
   {
