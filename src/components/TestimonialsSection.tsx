@@ -1,6 +1,7 @@
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronLeft, ChevronRight, Star, ArrowUpRight } from "lucide-react";
 import { useState, useEffect } from "react";
+import { Link } from "react-router-dom";
 
 const testimonials = [
   {
@@ -100,9 +101,9 @@ export const TestimonialsSection = () => {
         <h2 className="text-white text-4xl lg:text-6xl font-serif max-w-2xl leading-[1.1]" style={{ fontFamily: "'Cormorant Garamond', serif" }}>
           Estamos melhorando e agradecemos muito pelo seu feedback
         </h2>
-        <a href="#" className="flex items-center gap-2 text-white text-sm lg:text-base font-medium tracking-wider hover:opacity-80 transition-opacity border-b border-white/30 pb-1 group">
-          Deixe uma avaliação <ArrowUpRight size={18} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-        </a>
+        <Link to="/depoimentos" className="flex items-center gap-2 text-white text-sm lg:text-base font-medium tracking-wider hover:opacity-80 transition-opacity border-b border-white/30 pb-1 group">
+          Veja todos os depoimentos <ArrowUpRight size={18} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+        </Link>
       </div>
 
       {/* Carousel Container */}
