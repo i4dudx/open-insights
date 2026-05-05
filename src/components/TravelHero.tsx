@@ -1,15 +1,16 @@
 import { Play, Star } from "lucide-react";
 import { motion } from "framer-motion";
 import { Button } from "./ui/button";
+import heroNoronha from "@/assets/hero-noronha.jpg";
 
 export const TravelHero = () => {
   return (
     <section className="relative bg-background pt-32 pb-32 lg:pt-48 lg:pb-48 overflow-hidden">
-      {/* Background Image (aerial tropical island) + Overlays */}
+      {/* Background Image (Fernando de Noronha) + Overlays */}
       <div className="absolute inset-0 z-0">
         <img
-          src="https://images.unsplash.com/photo-1589903308904-1010c2294adc?auto=format&fit=crop&q=80&w=2400"
-          alt="Vista aérea de ilha tropical"
+          src={heroNoronha}
+          alt="Fernando de Noronha - Morro Dois Irmãos"
           className="w-full h-full object-cover"
         />
         {/* Deep blue gradient overlay */}
