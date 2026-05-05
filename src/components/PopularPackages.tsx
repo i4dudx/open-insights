@@ -1,6 +1,7 @@
 import { MapPin, Users, Clock, Phone, ArrowRight, Star } from "lucide-react";
 import { motion } from "framer-motion";
 import { Button } from "./ui/button";
+import { Link } from "react-router-dom";
 
 const packages = [
   {
@@ -11,6 +12,7 @@ const packages = [
     pax: 40,
     time: "5 Dias",
     price: 1850,
+    slug: "sao-joao-paraiba"
   },
   {
     id: 2,
@@ -20,6 +22,7 @@ const packages = [
     pax: 44,
     time: "2 Dias",
     price: 480,
+    slug: "festival-inverno-garanhuns"
   },
   {
     id: 3,
@@ -29,6 +32,7 @@ const packages = [
     pax: 40,
     time: "3 Dias",
     price: 890,
+    slug: "triunfo"
   },
 ];
 
@@ -115,14 +119,12 @@ export const PopularPackages = () => {
                     <span className="text-slate-400 text-xs uppercase font-bold tracking-widest">A partir de:</span>
                     <span className="text-secondary text-2xl font-bold">${pkg.price}</span>
                   </div>
-                  <a 
-                    href={`https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20reservar%20o%20pacote:%20${encodeURIComponent(pkg.title)}`}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                  <Link 
+                    to={`/expedicao/${pkg.slug}`}
                     className="flex items-center gap-2 text-primary font-bold text-sm uppercase tracking-wider hover:gap-3 transition-all group/btn"
                   >
                     RESERVE AGORA <ArrowRight size={16} className="text-secondary group-hover/btn:translate-x-1 transition-transform" />
-                  </a>
+                  </Link>
                 </div>
               </div>
             </motion.div>

@@ -428,9 +428,9 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
                           
                           <div className="flex items-center gap-3 mt-4">
                             <Button asChild className="flex-1 bg-slate-900 hover:bg-paradise-blue text-white rounded-xl h-10 transition-all font-bold text-sm">
-                              <Link to={`/roteiros/${item.slug}`}>
-                                Ver Detalhes
-                              </Link>
+                               <Link to={`/expedicao/${item.slug}`}>
+                                 Ver Detalhes
+                               </Link>
                             </Button>
                             <Button variant="outline" className="flex-1 border-slate-200 text-slate-600 hover:border-paradise-green hover:text-paradise-green hover:bg-paradise-green/5 rounded-xl h-10 transition-all font-bold text-sm">
                               <MessageSquare className="w-4 h-4 mr-2" />
