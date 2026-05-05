@@ -51,7 +51,10 @@ export const Footer = () => {
               Nossa dedicada equipe de suporte está disponível 24 horas por dia para garantir que suas viagens sejam tranquilas e sem preocupações.
             </p>
             <div className="space-y-6">
-              <div className="flex items-center gap-5 group cursor-pointer">
+              <div 
+                onClick={() => window.open("https://wa.me/5581982296400", "_blank")}
+                className="flex items-center gap-5 group cursor-pointer"
+              >
                 <div className="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center transition-all group-hover:bg-white/20 group-hover:scale-105">
                   <Phone size={20} />
                 </div>
