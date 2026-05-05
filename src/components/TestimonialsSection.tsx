@@ -6,58 +6,43 @@ import { Link } from "react-router-dom";
 const testimonials = [
   {
     id: 1,
-    author: "Gina com amigos",
-    authorImage: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&h=150&fit=crop",
-    accommodation: "Casa Bolha Família",
-    accommodationImage: "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?w=150&h=150&fit=crop",
+    author: "Alzenir Nascimento",
     stars: 5,
-    date: "Julho de 2023",
-    title: "Uma experiência inesquecível!",
-    text: "A casa bolha foi incrível. Ver as estrelas da cama foi mágico. Ótimo serviço e arredores lindos. Com certeza voltaremos no próximo verão."
+    date: "Cliente fiel",
+    title: "Minha agência preferida",
+    text: "Sou cliente da Paradise Turismo há alguns anos, sempre realizando, junto com meu esposo e com a minha família, viagens nacionais e internacionais. Fico sempre muito satisfeita com a acolhida dessa empresa."
   },
   {
     id: 2,
-    author: "Marco & Sofia",
-    authorImage: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=150&h=150&fit=crop",
-    accommodation: "Tenda Safari de Luxo",
-    accommodationImage: "https://images.unsplash.com/photo-1533167649158-6d508895b680?w=150&h=150&fit=crop",
+    author: "Antônio Percebão",
     stars: 5,
-    date: "Agosto de 2023",
-    title: "Refúgio romântico perfeito",
-    text: "Tudo foi perfeito. A tenda era super confortável e a vista do pôr do sol era de tirar o fôlego. Altamente recomendado para casais que amam a natureza."
+    date: "Viajante Paradise",
+    title: "Segurança em primeiro lugar",
+    text: "Turismo é viajar, sonhar com lugares lindos, renovar as experiências com novos amigos, e o item mais importante é a segurança que a Paradise Turismo nos proporciona. É top, é 10."
   },
   {
     id: 3,
-    author: "David Wilson",
-    authorImage: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop",
-    accommodation: "Suíte na Árvore",
-    accommodationImage: "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=150&h=150&fit=crop",
+    author: "Fátima Silva",
     stars: 5,
-    date: "Setembro de 2023",
-    title: "Único e tranquilo",
-    text: "Estar nas árvores foi a realização de um sonho de infância. As comodidades eram de primeira e a equipe foi incrivelmente prestativa durante nossa estadia."
+    date: "Viajante Paradise",
+    title: "Confiança e credibilidade",
+    text: "Viajar com a Paradise Turismo é sinônimo de confiança, seriedade e credibilidade. Se quiser fazer um turismo responsável, unindo cultura e lazer, você está no lugar certo."
   },
   {
     id: 4,
-    author: "Elena Rossi",
-    authorImage: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop",
-    accommodation: "Domo de Observação",
-    accommodationImage: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=150&h=150&fit=crop",
+    author: "Maria Ceci",
     stars: 5,
-    date: "Junho de 2023",
-    title: "Simplesmente mágico",
-    text: "O domo de observação superou todas as expectativas. Vistas cristalinas da Via Láctea. Uma experiência de glamping premium em todos os sentidos."
+    date: "Viajante há 25 anos",
+    title: "Competência e alegria",
+    text: "Empresa que viaja há mais de 25 anos. Destaca a competência, a seriedade, a segurança, a responsabilidade e a alegria do nosso amado Luiz Buarque. Não penso duas vezes nas escolhas dos roteiros."
   },
   {
     id: 5,
-    author: "Sarah Johnson",
-    authorImage: "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=150&h=150&fit=crop",
-    accommodation: "Cabana Eco",
-    accommodationImage: "https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=150&h=150&fit=crop",
+    author: "Zelma Aquino",
     stars: 5,
-    date: "Maio de 2023",
-    title: "Luxo ecológico",
-    text: "Adorei o foco na sustentabilidade sem comprometer o luxo. O design é lindo e a energia do lugar é revigorante."
+    date: "Família Paradise",
+    title: "Atendimento de excelência",
+    text: "O atendimento da Paradise Turismo é sempre de excelência. Gosto muito de fazer viagem com ela, pois eu tenho total confiança no serviço prestado. Falar da Paradise e de Lula é muito fácil."
   }
 ];
 
@@ -131,23 +116,20 @@ export const TestimonialsSection = () => {
                       transform: isActive ? "scale(1)" : "scale(0.92)"
                     }}
                   >
-                    <div className="bg-white rounded-[40px] p-10 lg:p-12 shadow-2xl h-full flex flex-col gap-8 min-h-[420px]">
-                      {/* Card Top: Author and Accommodation */}
-                      <div className="flex justify-between items-start">
+                    <div className="bg-white rounded-[40px] p-10 lg:p-12 shadow-2xl h-full flex flex-col gap-8 min-h-[420px] relative overflow-hidden group">
+                      {/* Blue accents similar to the photos and testimonials page */}
+                      <div className="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full -translate-y-1/2 translate-x-1/2 blur-2xl group-hover:bg-primary/10 transition-colors" />
+                      <div className="absolute bottom-0 left-0 w-24 h-24 bg-secondary/5 rounded-full translate-y-1/2 -translate-x-1/2 blur-xl group-hover:bg-secondary/10 transition-colors" />
+
+                      {/* Card Top: Author Initials */}
+                      <div className="flex justify-between items-start relative z-10">
                         <div className="flex items-center gap-4">
-                          <div className="w-14 h-14 rounded-full overflow-hidden border-2 border-slate-50 shadow-sm">
-                            <img src={testimonial.authorImage} alt="" className="w-full h-full object-cover" />
+                          <div className="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center border-2 border-primary/20 shadow-sm overflow-hidden">
+                            <span className="text-primary font-bold text-xl">
+                              {testimonial.author.charAt(0)}
+                            </span>
                           </div>
                           <span className="font-bold text-slate-900 text-lg leading-tight">{testimonial.author}</span>
-                        </div>
-                        <div className="flex items-center gap-3 bg-slate-50/50 p-2 rounded-2xl">
-                          <div className="flex flex-col items-end">
-                            <span className="text-[10px] uppercase tracking-wider text-slate-400 font-bold leading-none mb-1">Acomodação</span>
-                            <span className="text-xs text-slate-700 font-semibold line-clamp-1">{testimonial.accommodation.split(' - ')[0]}</span>
-                          </div>
-                          <div className="w-11 h-11 rounded-xl overflow-hidden shadow-sm">
-                            <img src={testimonial.accommodationImage} alt="" className="w-full h-full object-cover" />
-                          </div>
                         </div>
                       </div>
 
