@@ -139,7 +139,10 @@ export const PopularPackages = () => {
           <span className="text-foreground text-xl font-serif">Não encontrou o destino ideal?</span>
           
           <div className="flex flex-wrap items-center justify-center gap-6">
-            <Button className="bg-white hover:bg-slate-100 text-primary-dark font-bold px-8 py-6 rounded-md flex items-center gap-3 shadow-xl border border-border">
+            <Button 
+              onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20tirar%20algumas%20dúvidas.", "_blank")}
+              className="bg-white hover:bg-slate-100 text-primary-dark font-bold px-8 py-6 rounded-md flex items-center gap-3 shadow-xl border border-border"
+            >
               <Phone size={20} className="fill-secondary text-secondary" />
               81- 982296400
             </Button>
