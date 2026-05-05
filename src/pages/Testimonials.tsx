@@ -2,8 +2,8 @@ import { Logo } from "@/components/Logo";
 import { Footer } from "@/components/Footer";
 import { motion } from "framer-motion";
 import { Star, Menu, X, User, MessageCircle, ChevronDown } from "lucide-react";
-import { useState } from "react";
-import { Link } from "react-router-dom";
+import { useState, useEffect } from "react";
+import { Link, useLocation } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 
 const testimonials = [
@@ -77,6 +77,11 @@ const testimonials = [
 
 const TestimonialsPage = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
 
   return (
     <div className="min-h-screen bg-slate-50 font-sans selection:bg-paradise-orange selection:text-white">
