@@ -187,9 +187,11 @@ const TestimonialsPage = () => {
               
               {/* Card Top: Author and Accommodation */}
               <div className="flex justify-between items-start">
-                <div className="flex items-center gap-4">
-                  <div className="w-12 h-12 rounded-full overflow-hidden border-2 border-slate-50 shadow-sm">
-                    <img src={testimonial.authorImage} alt={testimonial.author} className="w-full h-full object-cover" />
+                <div className="flex items-center gap-4 relative z-10">
+                  <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center border-2 border-primary/20 shadow-sm overflow-hidden">
+                    <span className="text-primary font-bold text-lg">
+                      {testimonial.author.charAt(0)}
+                    </span>
                   </div>
                   <div className="flex flex-col">
                     <span className="font-bold text-slate-900 leading-tight">{testimonial.author}</span>
