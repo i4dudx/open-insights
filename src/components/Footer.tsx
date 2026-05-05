@@ -114,7 +114,7 @@ export const Footer = () => {
               { label: 'FAQ', key: 'Faq' },
               { label: 'Termos e Condições', key: 'Terms & Conditions' }
             ].map((link) => (
-              <Link key={link.key} to={link.key === 'About us' ? '/about' : '#'} className="hover:text-white transition-colors relative group">
+              <Link key={link.key} to={link.key === 'About us' ? '/about' : link.key === 'Testimonials' ? '/depoimentos' : '#'} className="hover:text-white transition-colors relative group">
                 {link.label}
                 <span className="absolute -bottom-1.5 left-0 w-0 h-0.5 bg-white transition-all duration-300 group-hover:w-full" />
               </Link>
