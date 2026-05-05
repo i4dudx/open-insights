@@ -12,69 +12,84 @@ import depoimentoCliente3 from "@/assets/depoimento-cliente-3.png";
 const testimonials = [
   {
     id: 1,
-    author: "Gina com amigos",
+    author: "Alzenir Nascimento",
     authorImage: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&h=150&fit=crop",
-    accommodation: "Casa Bolha Família",
-    accommodationImage: "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?w=150&h=150&fit=crop",
     stars: 5,
-    date: "Julho de 2023",
-    title: "Uma experiência inesquecível!",
-    text: "A casa bolha foi incrível. Ver as estrelas da cama foi mágico. Ótimo serviço e arredores lindos. Com certeza voltaremos no próximo verão."
+    date: "Cliente fiel",
+    title: "Minha agência preferida",
+    text: "Sou cliente da Paradise Turismo há alguns anos, sempre realizando, junto com meu esposo e com a minha família, viagens nacionais e internacionais. Depois da pandemia, a Paradise Turismo vem fazendo viagens locais maravilhosas, seguindo rigorosamente todos os protocolos de segurança. Fico sempre muito satisfeita com a acolhida dessa empresa."
   },
   {
     id: 2,
-    author: "Marco & Sofia",
+    author: "Antônio Percebão",
     authorImage: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=150&h=150&fit=crop",
-    accommodation: "Tenda Safari de Luxo",
-    accommodationImage: "https://images.unsplash.com/photo-1533167649158-6d508895b680?w=150&h=150&fit=crop",
     stars: 5,
-    date: "Agosto de 2023",
-    title: "Refúgio romântico perfeito",
-    text: "Tudo foi perfeito. A tenda era super confortável e a vista do pôr do sol era de tirar o fôlego. Altamente recomendado para casais que amam a natureza."
+    date: "Viajante Paradise",
+    title: "Segurança em primeiro lugar",
+    text: "Turismo é viajar, sonhar com lugares lindos, renovar as experiências com novos amigos, e o item mais importante é a segurança que a Paradise Turismo nos proporciona. É top, é 10."
   },
   {
     id: 3,
-    author: "David Wilson",
-    authorImage: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop",
-    accommodation: "Suíte na Árvore",
-    accommodationImage: "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=150&h=150&fit=crop",
+    author: "Fátima Silva",
+    authorImage: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop",
     stars: 5,
-    date: "Setembro de 2023",
-    title: "Único e tranquilo",
-    text: "Estar nas árvores foi a realização de um sonho de infância. As comodidades eram de primeira e a equipe foi incrivelmente prestativa durante nossa estadia."
+    date: "Viajante Paradise",
+    title: "Confiança e credibilidade",
+    text: "Viajar com a Paradise Turismo é sinônimo de confiança, seriedade e credibilidade. Se quiser fazer um turismo responsável, unindo cultura e lazer, você está no lugar certo. Além disso, a pontualidade, a facilidade no pagamento, a organização e a cordialidade dos guias tornam a viagem inesquecível."
   },
   {
     id: 4,
-    author: "Elena Rossi",
-    authorImage: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop",
-    accommodation: "Domo de Observação",
-    accommodationImage: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=150&h=150&fit=crop",
+    author: "Maria Ceci",
+    authorImage: "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=150&h=150&fit=crop",
     stars: 5,
-    date: "Junho de 2023",
-    title: "Simplesmente mágico",
-    text: "O domo de observação superou todas as expectativas. Vistas cristalinas da Via Láctea. Uma experiência de glamping premium em todos os sentidos."
+    date: "Viajante há 25 anos",
+    title: "Competência e alegria",
+    text: "Empresa que viaja há mais de 25 anos. Destaca a competência, a seriedade, a segurança, a responsabilidade e a alegria do nosso amado Luiz Buarque, tanto nas viagens locais como nas viagens internacionais. Por isso, não penso duas vezes nas escolhas dos roteiros."
   },
   {
     id: 5,
-    author: "Sarah Johnson",
-    authorImage: "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=150&h=150&fit=crop",
-    accommodation: "Cabana Eco",
-    accommodationImage: "https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=150&h=150&fit=crop",
+    author: "Zelma Aquino",
+    authorImage: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&h=150&fit=crop",
     stars: 5,
-    date: "Maio de 2023",
-    title: "Luxo ecológico",
-    text: "Adorei o foco na sustentabilidade sem comprometer o luxo. O design é lindo e a energia do lugar é revigorante."
+    date: "Família Paradise",
+    title: "Atendimento de excelência",
+    text: "O atendimento da Paradise Turismo é sempre de excelência. Gosto muito de fazer viagem com ela, pois eu tenho total confiança no serviço prestado. Falar da Paradise e de Lula é muito fácil, pois ele é engajado, criativo e atencioso com seus clientes. Minha experiência e cultura vêm se expandindo desde que iniciei minhas viagens com a empresa."
   },
   {
     id: 6,
-    author: "Ricardo Oliveira",
-    authorImage: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop",
-    accommodation: "Bangalô Premium",
-    accommodationImage: "https://images.unsplash.com/photo-1540541338287-41700207dee6?w=150&h=150&fit=crop",
+    author: "Marilin Ferreira",
+    authorImage: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&h=150&fit=crop",
     stars: 5,
-    date: "Abril de 2023",
-    title: "Serviço impecável",
-    text: "A equipe da Paradise cuidou de cada detalhe. O roteiro foi muito bem planejado e os guias eram extremamente conhecedores da região."
+    date: "Viajante Paradise",
+    title: "Higiene mental e renovação",
+    text: "A confiança e a responsabilidade em viajar encontrei na Paradise Turismo. Viagens bastante saudáveis, onde há interação entre o guia e os demais participantes. A viagem é uma higiene mental, uma renovação e descanso para a alma. Por tudo isso, indico a Paradise Turismo."
+  },
+  {
+    id: 7,
+    author: "Maria do Socorro Lima",
+    authorImage: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&h=150&fit=crop",
+    stars: 5,
+    date: "Viajante há 20 anos",
+    title: "Momentos felizes",
+    text: "Conheço e viajo com a Paradise Turismo há mais de 20 anos. Só tenho a agradecer pelos momentos felizes, descontraídos e alegres que sempre vivemos em nossas viagens maravilhosas. Viajar com a Paradise é tudo de bom. A empresa tem na frente nosso querido Luiz Buarque, uma pessoa muito carismática e profissional."
+  },
+  {
+    id: 8,
+    author: "Lucilia Batista",
+    authorImage: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&h=150&fit=crop",
+    stars: 5,
+    date: "Viajante Paradise",
+    title: "Empresa confiável",
+    text: "É muito fácil falar sobre a Paradise Turismo. Trata-se de uma empresa confiável, com excelentes programações de viagens, com guia perfeito e profissionais muito competentes. Obrigado, Paradise Turismo, pelos belos momentos proporcionados ao longo desses anos."
+  },
+  {
+    id: 9,
+    author: "Fernando Torres",
+    authorImage: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop",
+    stars: 5,
+    date: "Viajante Paradise",
+    title: "Altamente comprometido",
+    text: "Excelente empresa de turismo, com guia altamente comprometido, transporte de qualidade e hotéis de primeira linha. Um forte abraço a todos que fazem a Paradise Turismo."
   }
 ];
 
