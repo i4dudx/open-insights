@@ -210,6 +210,43 @@ const TestimonialsPage = () => {
           ))}
         </div>
 
+        {/* Featured Client Photos */}
+        <div className="mt-24">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="text-center mb-12 space-y-4"
+          >
+            <span className="text-secondary font-bold tracking-[0.2em] uppercase block">NOSSAS VIAJANTES</span>
+            <h2 className="text-3xl md:text-5xl font-serif font-bold text-slate-900" style={{ fontFamily: "'Cormorant Garamond', serif" }}>
+              Histórias que inspiram
+            </h2>
+            <p className="text-slate-600 text-lg max-w-2xl mx-auto">
+              Mulheres que escolheram viver mais com a Paradise Turismo.
+            </p>
+          </motion.div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {[depoimentoCliente1, depoimentoCliente2, depoimentoCliente3].map((img, idx) => (
+              <motion.div
+                key={idx}
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: idx * 0.1 }}
+                className="relative rounded-[32px] overflow-hidden aspect-[4/5] shadow-xl group bg-white"
+              >
+                <img
+                  src={img}
+                  alt={`Depoimento de cliente Paradise Turismo ${idx + 1}`}
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                />
+              </motion.div>
+            ))}
+          </div>
+        </div>
+
         {/* CTA Section */}
         <div className="mt-24 bg-primary-dark rounded-[40px] p-12 text-center text-white relative overflow-hidden shadow-2xl">
           <div className="absolute top-0 right-0 w-64 h-64 bg-secondary/10 rounded-full -translate-y-1/2 translate-x-1/2 blur-3xl" />
