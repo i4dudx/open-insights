@@ -35,7 +35,7 @@ const Index = () => {
             Páginas <ChevronDown size={14} />
           </a>
           <Link to="/blog" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Blog</Link>
-          <a href="#contact" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Contato</a>
+          <a href="https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20entrar%20em%20contato." target="_blank" rel="noopener noreferrer" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Contato</a>
         </div>
 
         {/* Right Actions */}
@@ -46,7 +46,10 @@ const Index = () => {
           <button className="w-11 h-11 rounded-full border border-white/20 flex items-center justify-center text-white bg-white/10 backdrop-blur-md hover:bg-white/20 transition-colors">
             <Search size={18} />
           </button>
-          <Button className="bg-secondary hover:bg-secondary/90 text-white rounded-md px-7 py-6 text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 active:scale-95 border-none">
+          <Button 
+            onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20fazer%20uma%20reserva.", "_blank")}
+            className="bg-secondary hover:bg-secondary/90 text-white rounded-md px-7 py-6 text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 active:scale-95 border-none"
+          >
             Reserve Agora
           </Button>
         </div>
@@ -70,9 +73,27 @@ const Index = () => {
           <div className="flex flex-col gap-6 text-center">
             {["Início", "Sobre Nós", "Destinos", "Páginas", "Blog", "Contato"].map((item) => {
               const to = item === "Sobre Nós" ? "/about" : item === "Blog" ? "/blog" : "/";
+              if (item === "Contato") {
+                return (
+                  <a 
+                    key={item} 
+                    href="https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20entrar%20em%20contato." 
+                    target="_blank" 
+                    rel="noopener noreferrer" 
+                    className="text-white text-lg font-semibold uppercase tracking-wider"
+                  >
+                    {item}
+                  </a>
+                );
+              }
               return <Link key={item} to={to} className="text-white text-lg font-semibold uppercase tracking-wider">{item}</Link>
             })}
-            <Button className="bg-[#2563eb] hover:bg-blue-700 w-full rounded-md py-6 text-sm font-bold uppercase tracking-wider">Reserve Agora</Button>
+            <Button 
+              onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20fazer%20uma%20reserva.", "_blank")}
+              className="bg-[#2563eb] hover:bg-blue-700 w-full rounded-md py-6 text-sm font-bold uppercase tracking-wider"
+            >
+              Reserve Agora
+            </Button>
           </div>
         </motion.div>
       )}

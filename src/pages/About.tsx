@@ -67,9 +67,16 @@ const About = () => {
           <div className="hidden lg:flex items-center gap-8 text-white/90">
             <Link to="/" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Início</Link>
             <Link to="/about" className="text-primary text-sm font-bold tracking-wider uppercase transition-colors">Sobre Nós</Link>
-            <a href="#" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</a>
-            <a href="#" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Blog</a>
-            <a href="#" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Contato</a>
+            <a href="/#packages" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</a>
+            <Link to="/blog" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Blog</Link>
+            <a 
+              href="https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20entrar%20em%20contato." 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors"
+            >
+              Contato
+            </a>
           </div>
 
           {/* Actions */}
@@ -77,7 +84,10 @@ const About = () => {
             <button className="text-white hover:text-secondary transition-colors">
               <User size={20} />
             </button>
-            <Button className="bg-secondary hover:bg-secondary/90 text-white rounded-full px-8 py-6 text-sm font-bold tracking-wider uppercase transition-all shadow-lg hover:shadow-secondary/20">
+            <Button 
+              onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20fazer%20uma%20reserva.", "_blank")}
+              className="bg-secondary hover:bg-secondary/90 text-white rounded-full px-8 py-6 text-sm font-bold tracking-wider uppercase transition-all shadow-lg hover:shadow-secondary/20"
+            >
               Reserve Agora
             </Button>
           </div>
@@ -96,10 +106,32 @@ const About = () => {
             className="lg:hidden absolute top-24 left-6 right-6 z-50 bg-[#0A0E1A]/95 backdrop-blur-xl p-8 rounded-3xl border border-white/10 shadow-2xl"
           >
             <div className="flex flex-col gap-6 text-center">
-              {["Início", "Sobre Nós", "Destinos", "Blog", "Contato"].map((item) => (
-                <Link key={item} to={item === "Início" ? "/" : "/about"} className="text-white text-lg font-semibold uppercase tracking-wider">{item}</Link>
-              ))}
-              <Button className="bg-secondary hover:bg-secondary/90 w-full rounded-full py-6 text-sm font-bold uppercase tracking-wider">Reserve Agora</Button>
+              {["Início", "Sobre Nós", "Destinos", "Blog", "Contato"].map((item) => {
+                const isExternal = item === "Contato" || item === "Destinos";
+                const href = item === "Contato" ? "https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20entrar%20em%20contato." : "/#packages";
+                const to = item === "Início" ? "/" : "/about";
+                
+                if (isExternal) {
+                  return (
+                    <a 
+                      key={item} 
+                      href={href} 
+                      target={item === "Contato" ? "_blank" : undefined}
+                      rel={item === "Contato" ? "noopener noreferrer" : undefined}
+                      className="text-white text-lg font-semibold uppercase tracking-wider"
+                    >
+                      {item}
+                    </a>
+                  );
+                }
+                return <Link key={item} to={to} className="text-white text-lg font-semibold uppercase tracking-wider">{item}</Link>
+              })}
+              <Button 
+                onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20fazer%20uma%20reserva.", "_blank")}
+                className="bg-secondary hover:bg-secondary/90 w-full rounded-full py-6 text-sm font-bold uppercase tracking-wider"
+              >
+                Reserve Agora
+              </Button>
             </div>
           </motion.div>
         )}
@@ -197,7 +229,10 @@ const About = () => {
             </div>
 
             <div className="pt-4">
-              <Button className="bg-secondary hover:bg-secondary/90 text-white rounded-full px-10 py-7 text-sm font-bold tracking-wider uppercase shadow-xl flex items-center gap-3">
+              <Button 
+                onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20falar%20com%20um%20consultor.", "_blank")}
+                className="bg-secondary hover:bg-secondary/90 text-white rounded-full px-10 py-7 text-sm font-bold tracking-wider uppercase shadow-xl flex items-center gap-3"
+              >
                 <MessageCircle size={20} />
                 FALE COM UM CONSULTOR
               </Button>

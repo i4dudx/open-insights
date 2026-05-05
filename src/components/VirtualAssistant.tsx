@@ -46,13 +46,21 @@ export const VirtualAssistant = () => {
 
     // Simulate bot response
     setTimeout(() => {
+      const botResponseText = getBotResponse(message);
       const botMsg: Message = {
         id: (Date.now() + 1).toString(),
-        text: getBotResponse(message),
+        text: botResponseText,
         sender: "bot",
         timestamp: new Date(),
       };
       setMessages((prev) => [...prev, botMsg]);
+
+      // If response mentions WhatsApp, offer a redirect after a short delay
+      if (botResponseText.includes("WhatsApp")) {
+        setTimeout(() => {
+          window.open("https://wa.me/5581982296400?text=Olá!%20Vim%20pelo%20chat%20do%20site.", "_blank");
+        }, 1500);
+      }
     }, 1000);
   };
 
@@ -65,7 +73,7 @@ export const VirtualAssistant = () => {
       return "Os valores variam de acordo com o destino e duração. Você pode conferir nossos destinos populares na página inicial ou me dizer um destino específico!";
     }
     if (lowerInput.includes("ajuda") || lowerInput.includes("contato")) {
-      return "Você pode entrar em contato conosco pelo telefone 81- 982296400 ou através do nosso formulário de contato abaixo.";
+      return "Você pode entrar em contato conosco pelo WhatsApp: 81 98229-6400. Deseja ser redirecionado para lá agora?";
     }
     return "Entendi! Para que eu possa te ajudar melhor com os roteiros, poderia me dar mais detalhes sobre o que você procura?";
   };

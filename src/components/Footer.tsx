@@ -34,7 +34,9 @@ export const Footer = () => {
               ].map(({ Icon, label }, i) => (
                 <a 
                   key={i} 
-                  href="#" 
+                  href={label === "WhatsApp" ? "https://wa.me/5581982296400" : "#"} 
+                  target={label === "WhatsApp" ? "_blank" : undefined}
+                  rel={label === "WhatsApp" ? "noopener noreferrer" : undefined}
                   aria-label={label}
                   className="w-11 h-11 rounded-full border border-white/30 flex items-center justify-center transition-all hover:bg-white hover:text-primary hover:scale-110 active:scale-95 bg-transparent"
                 >
@@ -51,7 +53,10 @@ export const Footer = () => {
               Nossa dedicada equipe de suporte está disponível 24 horas por dia para garantir que suas viagens sejam tranquilas e sem preocupações.
             </p>
             <div className="space-y-6">
-              <div className="flex items-center gap-5 group cursor-pointer">
+              <div 
+                onClick={() => window.open("https://wa.me/5581982296400", "_blank")}
+                className="flex items-center gap-5 group cursor-pointer"
+              >
                 <div className="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center transition-all group-hover:bg-white/20 group-hover:scale-105">
                   <Phone size={20} />
                 </div>

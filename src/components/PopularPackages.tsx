@@ -116,7 +116,9 @@ export const PopularPackages = () => {
                     <span className="text-secondary text-2xl font-bold">${pkg.price}</span>
                   </div>
                   <a 
-                    href="#" 
+                    href={`https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20reservar%20o%20pacote:%20${encodeURIComponent(pkg.title)}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="flex items-center gap-2 text-primary font-bold text-sm uppercase tracking-wider hover:gap-3 transition-all group/btn"
                   >
                     RESERVE AGORA <ArrowRight size={16} className="text-secondary group-hover/btn:translate-x-1 transition-transform" />
@@ -137,7 +139,10 @@ export const PopularPackages = () => {
           <span className="text-foreground text-xl font-serif">Não encontrou o destino ideal?</span>
           
           <div className="flex flex-wrap items-center justify-center gap-6">
-            <Button className="bg-white hover:bg-slate-100 text-primary-dark font-bold px-8 py-6 rounded-md flex items-center gap-3 shadow-xl border border-border">
+            <Button 
+              onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20tirar%20algumas%20dúvidas.", "_blank")}
+              className="bg-white hover:bg-slate-100 text-primary-dark font-bold px-8 py-6 rounded-md flex items-center gap-3 shadow-xl border border-border"
+            >
               <Phone size={20} className="fill-secondary text-secondary" />
               81- 982296400
             </Button>
