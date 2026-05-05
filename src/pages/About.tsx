@@ -106,10 +106,32 @@ const About = () => {
             className="lg:hidden absolute top-24 left-6 right-6 z-50 bg-[#0A0E1A]/95 backdrop-blur-xl p-8 rounded-3xl border border-white/10 shadow-2xl"
           >
             <div className="flex flex-col gap-6 text-center">
-              {["Início", "Sobre Nós", "Destinos", "Blog", "Contato"].map((item) => (
-                <Link key={item} to={item === "Início" ? "/" : "/about"} className="text-white text-lg font-semibold uppercase tracking-wider">{item}</Link>
-              ))}
-              <Button className="bg-secondary hover:bg-secondary/90 w-full rounded-full py-6 text-sm font-bold uppercase tracking-wider">Reserve Agora</Button>
+              {["Início", "Sobre Nós", "Destinos", "Blog", "Contato"].map((item) => {
+                const isExternal = item === "Contato" || item === "Destinos";
+                const href = item === "Contato" ? "https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20entrar%20em%20contato." : "/#packages";
+                const to = item === "Início" ? "/" : "/about";
+                
+                if (isExternal) {
+                  return (
+                    <a 
+                      key={item} 
+                      href={href} 
+                      target={item === "Contato" ? "_blank" : undefined}
+                      rel={item === "Contato" ? "noopener noreferrer" : undefined}
+                      className="text-white text-lg font-semibold uppercase tracking-wider"
+                    >
+                      {item}
+                    </a>
+                  );
+                }
+                return <Link key={item} to={to} className="text-white text-lg font-semibold uppercase tracking-wider">{item}</Link>
+              })}
+              <Button 
+                onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20fazer%20uma%20reserva.", "_blank")}
+                className="bg-secondary hover:bg-secondary/90 w-full rounded-full py-6 text-sm font-bold uppercase tracking-wider"
+              >
+                Reserve Agora
+              </Button>
             </div>
           </motion.div>
         )}
