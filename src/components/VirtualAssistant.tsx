@@ -65,7 +65,7 @@ export const VirtualAssistant = () => {
       return "Os valores variam de acordo com o destino e duração. Você pode conferir nossos destinos populares na página inicial ou me dizer um destino específico!";
     }
     if (lowerInput.includes("ajuda") || lowerInput.includes("contato")) {
-      return "Você pode entrar em contato conosco pelo telefone 81- 982296400 ou através do nosso formulário de contato abaixo.";
+      return "Você pode entrar em contato conosco pelo WhatsApp: 81 98229-6400. Deseja ser redirecionado para lá agora?";
     }
     return "Entendi! Para que eu possa te ajudar melhor com os roteiros, poderia me dar mais detalhes sobre o que você procura?";
   };
