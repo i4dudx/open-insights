@@ -144,7 +144,7 @@ const TestimonialsPage = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2 }}
-            className="text-white/80 text-lg max-w-2xl"
+            className="text-white/80 text-lg max-w-2xl px-4"
           >
             Sua satisfação é o que nos move há 33 anos. Confira as experiências reais de nossos clientes.
           </motion.p>
