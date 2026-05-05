@@ -1,48 +1,16 @@
 import { useParams, Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import { MapPin, Camera, Info, ArrowRight, ArrowLeft, Send, Star } from "lucide-react";
+import { MapPin, Camera, Info, ArrowRight, ArrowLeft, Send, Star, Shield, Users, Clock } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
+import { itineraries } from "@/data/itineraries";
 
-const destinations = [
-  {
-    slug: "fernando-de-noronha",
-    title: "Descubra Fernando de Noronha",
-    heroImage: "https://images.unsplash.com/photo-1589903308904-1010c2294adc?auto=format&fit=crop&q=80&w=2000",
-    content: "Fernando de Noronha é um arquipélago brasileiro no Oceano Atlântico, considerado um dos destinos mais deslumbrantes do planeta. Com praias de areia branca, águas cristalinas em tons de azul e verde, e uma fauna marinha exuberante, o arquipélago oferece uma experiência única de ecoturismo e preservação ambiental.",
-    sections: [
-      {
-        subtitle: "Natureza Preservada",
-        text: "O Parque Nacional Marinho abriga tartarugas marinhas, golfinhos-rotadores e uma impressionante variedade de peixes e corais. O controle de visitantes garante a preservação desse patrimônio natural da humanidade."
-      },
-      {
-        subtitle: "Praias Inesquecíveis",
-        text: "Da icônica Baía do Sancho, eleita várias vezes como a praia mais bonita do mundo, até a Praia do Leão e a Baía dos Porcos, cada canto de Noronha oferece paisagens de tirar o fôlego."
-      }
-    ],
-    highlights: [
-      { label: "Melhor época para visitar", value: "Agosto a Fevereiro (temporada de golfinhos)" },
-      { label: "Principais praias", value: "Baía do Sancho, Praia do Leão, Cacimba do Padre" },
-      { label: "Atividades", value: "Mergulho, snorkeling, trilhas, observação de golfinhos" },
-      { label: "Taxa de preservação", value: "Obrigatória — limita número de visitantes" }
-    ],
-    gallery: [
-      "https://images.unsplash.com/photo-1589903308904-1010c2294adc?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1516912481808-3406841bd33c?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1587595431973-160d0d94add1?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&q=80&w=800"
-    ]
-  }
-];
-
-const otherDestinations = [
-  { title: "Lençóis Maranhenses", image: "https://images.unsplash.com/photo-1516912481808-3406841bd33c?auto=format&fit=crop&q=80&w=300", slug: "lencois" },
-  { title: "Rio de Janeiro", image: "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&q=80&w=300", slug: "rio" },
-  { title: "Jericoacoara", image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=300", slug: "jeri" }
-];
+const otherDestinations = itineraries.slice(0, 3).map(it => ({
+  title: it.titulo,
+  image: it.imagem,
+  slug: it.slug
+}));
 
 const DestinationDetail = () => {
   const { slug } = useParams();
