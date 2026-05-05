@@ -46,13 +46,21 @@ export const VirtualAssistant = () => {
 
     // Simulate bot response
     setTimeout(() => {
+      const botResponseText = getBotResponse(message);
       const botMsg: Message = {
         id: (Date.now() + 1).toString(),
-        text: getBotResponse(message),
+        text: botResponseText,
         sender: "bot",
         timestamp: new Date(),
       };
       setMessages((prev) => [...prev, botMsg]);
+
+      // If response mentions WhatsApp, offer a redirect after a short delay
+      if (botResponseText.includes("WhatsApp")) {
+        setTimeout(() => {
+          window.open("https://wa.me/5581982296400?text=Olá!%20Vim%20pelo%20chat%20do%20site.", "_blank");
+        }, 1500);
+      }
     }, 1000);
   };
 
