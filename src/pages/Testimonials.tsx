@@ -210,17 +210,6 @@ const TestimonialsPage = () => {
                   {testimonial.text}
                 </p>
               </div>
-
-              {/* Accommodation Mini Tag */}
-              <div className="flex items-center gap-3 bg-slate-50 p-3 rounded-2xl mt-auto">
-                <div className="w-10 h-10 rounded-xl overflow-hidden shadow-sm flex-shrink-0">
-                  <img src={testimonial.accommodationImage} alt="" className="w-full h-full object-cover" />
-                </div>
-                <div className="flex flex-col">
-                  <span className="text-[10px] uppercase tracking-wider text-slate-400 font-bold leading-none mb-1">Acomodação</span>
-                  <span className="text-xs text-slate-700 font-semibold line-clamp-1">{testimonial.accommodation}</span>
-                </div>
-              </div>
             </motion.div>
           ))}
         </div>
