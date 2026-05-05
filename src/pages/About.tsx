@@ -166,8 +166,8 @@ const About = () => {
           >
             <div className="relative rounded-2xl overflow-hidden aspect-[4/3] shadow-2xl">
               <img 
-                src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=1200" 
-                alt="Equipe Paradise Turismo" 
+                src={aboutGroup1} 
+                alt="Equipe Paradise Turismo com clientes" 
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-8">
