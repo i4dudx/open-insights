@@ -1,6 +1,7 @@
 import { MapPin, Users, Clock, Phone, ArrowRight, Star } from "lucide-react";
 import { motion } from "framer-motion";
 import { Button } from "./ui/button";
+import { Link } from "react-router-dom";
 
 const packages = [
   {
@@ -11,6 +12,7 @@ const packages = [
     pax: 40,
     time: "5 Dias",
     price: 1850,
+    slug: "sao-joao-paraiba"
   },
   {
     id: 2,
@@ -20,6 +22,7 @@ const packages = [
     pax: 44,
     time: "2 Dias",
     price: 480,
+    slug: "festival-inverno-garanhuns"
   },
   {
     id: 3,
@@ -29,6 +32,7 @@ const packages = [
     pax: 40,
     time: "3 Dias",
     price: 890,
+    slug: "triunfo"
   },
 ];
 
