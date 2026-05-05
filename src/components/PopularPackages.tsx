@@ -1,20 +1,38 @@
 import { MapPin, Users, Clock, Phone, ArrowRight, Star } from "lucide-react";
 import { motion } from "framer-motion";
 import { Button } from "./ui/button";
-import { itineraries } from "@/data/itineraries";
+
+const packages = [
+  {
+    id: 1,
+    country: "Campina Grande, PB",
+    image: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&q=80&w=800",
+    title: "São João na Paraíba Ano VII",
+    pax: 40,
+    time: "5 Dias",
+    price: 1850,
+  },
+  {
+    id: 2,
+    country: "Garanhuns, PE",
+    image: "https://images.unsplash.com/photo-1601581875309-fafbf2d3ed3a?auto=format&fit=crop&q=80&w=800",
+    title: "Festival de Inverno de Garanhuns + Castelos de Pesqueira",
+    pax: 44,
+    time: "2 Dias",
+    price: 480,
+  },
+  {
+    id: 3,
+    country: "Triunfo, PE",
+    image: "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&q=80&w=800",
+    title: "Triunfo",
+    pax: 40,
+    time: "3 Dias",
+    price: 890,
+  },
+];
 
 export const PopularPackages = () => {
-  const packages = itineraries.slice(0, 3).map(it => ({
-    id: it.id,
-    country: it.local,
-    image: it.imagem,
-    title: it.titulo,
-    pax: 40, // Mantendo padrão ou simulando
-    time: `${it.duracao} ${it.duracao === 1 ? 'Dia' : 'Dias'}`,
-    price: it.id === 1 ? 1850 : it.id === 2 ? 480 : 890, // Mantendo preços anteriores se existirem ou simulando
-    slug: it.slug
-  }));
-
   return (
     <section id="packages" className="bg-background py-24 px-6 lg:px-12 overflow-hidden">
       <div className="max-w-7xl mx-auto">
