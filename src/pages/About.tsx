@@ -229,7 +229,10 @@ const About = () => {
             </div>
 
             <div className="pt-4">
-              <Button className="bg-secondary hover:bg-secondary/90 text-white rounded-full px-10 py-7 text-sm font-bold tracking-wider uppercase shadow-xl flex items-center gap-3">
+              <Button 
+                onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20falar%20com%20um%20consultor.", "_blank")}
+                className="bg-secondary hover:bg-secondary/90 text-white rounded-full px-10 py-7 text-sm font-bold tracking-wider uppercase shadow-xl flex items-center gap-3"
+              >
                 <MessageCircle size={20} />
                 FALE COM UM CONSULTOR
               </Button>
