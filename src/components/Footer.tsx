@@ -34,7 +34,9 @@ export const Footer = () => {
               ].map(({ Icon, label }, i) => (
                 <a 
                   key={i} 
-                  href="#" 
+                  href={label === "WhatsApp" ? "https://wa.me/5581982296400" : "#"} 
+                  target={label === "WhatsApp" ? "_blank" : undefined}
+                  rel={label === "WhatsApp" ? "noopener noreferrer" : undefined}
                   aria-label={label}
                   className="w-11 h-11 rounded-full border border-white/30 flex items-center justify-center transition-all hover:bg-white hover:text-primary hover:scale-110 active:scale-95 bg-transparent"
                 >
