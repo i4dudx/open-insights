@@ -69,8 +69,9 @@ const DestinationLandingPage = () => {
           <div className="hidden lg:flex items-center gap-8 bg-white/5 backdrop-blur-xl border border-white/10 rounded-full px-8 py-3">
             <Link to="/" className="text-white/80 hover:text-white text-xs font-semibold uppercase tracking-wider">Início</Link>
             <Link to="/about" className="text-white/80 hover:text-white text-xs font-semibold uppercase tracking-wider">Sobre</Link>
-            <Link to="/roteiros" className="text-white text-xs font-semibold uppercase tracking-wider">Calendário</Link>
+            <Link to="/roteiros" className="text-white/80 hover:text-white text-xs font-semibold uppercase tracking-wider">Calendário</Link>
             <Link to="/blog" className="text-white/80 hover:text-white text-xs font-semibold uppercase tracking-wider">Blog</Link>
+            <Link to="/contato" className="text-white/80 hover:text-white text-xs font-semibold uppercase tracking-wider">Contato</Link>
           </div>
           <Button onClick={() => window.open(whatsappLink, "_blank")} className="bg-primary hover:bg-primary/90 text-white rounded-full px-6 py-5 text-xs font-bold uppercase tracking-wider border-none">
             Reservar
@@ -307,6 +308,7 @@ const DestinationLandingPage = () => {
                 <li><Link to="/about" className="hover:text-white">Sobre</Link></li>
                 <li><Link to="/roteiros" className="hover:text-white">Calendário</Link></li>
                 <li><Link to="/blog" className="hover:text-white">Blog</Link></li>
+                <li><Link to="/contato" className="hover:text-white">Contato</Link></li>
               </ul>
             </div>
             <div>
