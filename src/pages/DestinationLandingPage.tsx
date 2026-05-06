@@ -198,8 +198,8 @@ const DestinationLandingPage = () => {
                   transition={{ delay: i * 0.1 }}
                   className="flex items-center gap-6"
                 >
-                  <div className="w-24 h-24 rounded-full overflow-hidden border-2 border-paradise-orange/40 shrink-0">
-                    <img src={item.img} alt={item.title} className="w-full h-full object-cover" />
+                  <div className="w-24 h-24 rounded-full bg-paradise-orange/10 border-2 border-paradise-orange/40 shrink-0 flex items-center justify-center">
+                    <item.icon size={36} className="text-paradise-orange" strokeWidth={1.5} />
                   </div>
                   <div className="flex-1 border-l border-white/10 pl-6">
                     <div className="flex items-center gap-2 mb-2">
