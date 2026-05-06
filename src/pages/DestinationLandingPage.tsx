@@ -23,7 +23,7 @@ const SkandiCard = ({ image, title, subtitle, price, rotate = 0, offsetX = 0, of
     </div>
     <div className="px-2 pb-2">
       <div className="flex items-center gap-1 mb-1">
-        {[1,2,3,4,5].map(i => <Star key={i} size={10} className="text-paradise-gold fill-paradise-gold" />)}
+        {[1,2,3,4,5].map(i => <Star key={i} size={10} className="text-secondary fill-secondary" />)}
       </div>
       <h4 className="text-white text-sm font-semibold truncate">{title}</h4>
       <p className="text-white/50 text-xs">{subtitle}</p>
@@ -83,13 +83,13 @@ const DestinationLandingPage = () => {
             {/* Left: text */}
             <div className="lg:col-span-5 bg-paradise-purple-dark/60 backdrop-blur-xl border border-white/5 rounded-[2.5rem] p-10 lg:p-12 flex flex-col justify-between min-h-[560px]">
               <div className="space-y-6">
-                <div className="flex items-center gap-2 text-paradise-gold text-xs font-bold uppercase tracking-[0.3em]">
+                <div className="flex items-center gap-2 text-secondary text-xs font-bold uppercase tracking-[0.3em]">
                   <MapPin size={14} />
                   Paradise Expedições
                 </div>
                 <h1 className="text-5xl lg:text-6xl font-serif leading-tight tracking-tight">
                   Descubra o Brasil <br />
-                  <span className="italic text-paradise-gold">com a Paradise</span>
+                  <span className="italic text-secondary">com a Paradise</span>
                 </h1>
                 <p className="text-white/60 text-base leading-relaxed">
                   {destination.description}
@@ -197,12 +197,12 @@ const DestinationLandingPage = () => {
                   transition={{ delay: i * 0.1 }}
                   className="flex items-center gap-6"
                 >
-                  <div className="w-24 h-24 rounded-full overflow-hidden border-2 border-paradise-gold/40 shrink-0">
+                  <div className="w-24 h-24 rounded-full overflow-hidden border-2 border-secondary/40 shrink-0">
                     <img src={item.img} alt={item.title} className="w-full h-full object-cover" />
                   </div>
                   <div className="flex-1 border-l border-white/10 pl-6">
                     <div className="flex items-center gap-2 mb-2">
-                      <item.icon size={16} className="text-paradise-gold" />
+                      <item.icon size={16} className="text-secondary" />
                       <h4 className="font-bold text-lg">{item.title}</h4>
                     </div>
                     <p className="text-white/50 text-sm leading-relaxed">{item.desc}</p>
@@ -229,9 +229,9 @@ const DestinationLandingPage = () => {
           <h2 className="text-4xl md:text-5xl font-serif text-center mb-20">A História do Destino</h2>
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="bg-paradise-purple-dark/70 backdrop-blur-xl border border-white/5 rounded-[2.5rem] p-12 relative">
-              <Quote className="absolute top-8 right-8 text-paradise-gold/30" size={48} />
+              <Quote className="absolute top-8 right-8 text-secondary/30" size={48} />
               <div className="flex items-center gap-1 mb-6">
-                {[1,2,3,4,5].map(i => <Star key={i} size={14} className="text-paradise-gold fill-paradise-gold" />)}
+                {[1,2,3,4,5].map(i => <Star key={i} size={14} className="text-secondary fill-secondary" />)}
               </div>
               <p className="text-white/70 leading-relaxed text-lg italic font-light mb-8">
                 "{destination.history}"
@@ -277,7 +277,7 @@ const DestinationLandingPage = () => {
         {/* FORM CTA */}
         <section className="px-6 lg:px-16 max-w-[1200px] mx-auto py-24">
           <div className="bg-paradise-purple-dark/70 backdrop-blur-xl border border-white/10 rounded-[3rem] p-12 lg:p-16 text-center">
-            <p className="text-paradise-gold text-xs font-bold uppercase tracking-[0.3em] mb-6">Quero Reservar meu Lugar no Paraíso</p>
+            <p className="text-secondary text-xs font-bold uppercase tracking-[0.3em] mb-6">Quero Reservar meu Lugar no Paraíso</p>
             <h2 className="text-4xl md:text-5xl font-serif mb-4">Pronto para embarcar?</h2>
             <p className="text-white/50 mb-10 max-w-xl mx-auto">Deixe seus dados e nosso especialista entra em contato com todas as informações.</p>
             <form 
