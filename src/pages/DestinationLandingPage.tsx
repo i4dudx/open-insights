@@ -12,8 +12,7 @@ const SkandiCard = ({ image, title, subtitle, price, rotate = 0, offsetX = 0, of
     whileInView={{ opacity: 1, y: 0 }}
     viewport={{ once: true }}
     whileHover={{ y: -10, rotate: 0, zIndex: 50 }}
-    style={{ transform: `translate(${offsetX}px, ${offsetY}px) rotate(${rotate}deg)`, zIndex: z }}
-    className="relative w-64 bg-[#1e3a8a]/80 backdrop-blur-xl border border-white/10 rounded-3xl p-3 shadow-2xl transition-all"
+    className="relative w-full max-w-[280px] bg-[#1e3a8a]/80 backdrop-blur-xl border border-white/10 rounded-3xl p-3 shadow-2xl transition-all"
   >
     <div className="relative h-40 rounded-2xl overflow-hidden mb-3">
       <img src={image} alt={title} className="w-full h-full object-cover" />
@@ -142,32 +141,16 @@ const DestinationLandingPage = () => {
         {/* GALLERY STACK — "O que viveremos" */}
         <section className="px-6 lg:px-16 max-w-[1600px] mx-auto py-24">
           <h2 className="text-4xl md:text-5xl font-serif text-center mb-20">O que viveremos</h2>
-          <div className="relative h-[440px] flex items-center justify-center">
-            <div className="absolute inset-0 flex items-center justify-center">
-              {galleryStack.map((img, i) => {
-                const positions = [
-                  { x: -380, y: 20, r: -8, z: 1 },
-                  { x: -190, y: -30, r: -3, z: 2 },
-                  { x: 0, y: 0, r: 0, z: 5 },
-                  { x: 190, y: -30, r: 3, z: 2 },
-                  { x: 380, y: 20, r: 8, z: 1 },
-                ];
-                const p = positions[i] || positions[0];
-                return (
-                  <SkandiCard
-                    key={i}
-                    image={img}
-                    title={destination.highlights[i] || destination.title}
-                    subtitle={destination.date}
-                    price={i === 2 ? "EXCLUSIVO" : null}
-                    offsetX={p.x}
-                    offsetY={p.y}
-                    rotate={p.r}
-                    z={p.z}
-                  />
-                );
-              })}
-            </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-8 justify-items-center">
+            {galleryStack.map((img, i) => (
+              <SkandiCard
+                key={i}
+                image={img}
+                title={destination.highlights[i] || destination.title}
+                subtitle={destination.date}
+                price={i === 2 ? "EXCLUSIVO" : null}
+              />
+            ))}
           </div>
           {/* mobile fallback */}
           <div className="lg:hidden grid grid-cols-1 sm:grid-cols-2 gap-4 mt-12">
@@ -263,7 +246,7 @@ const DestinationLandingPage = () => {
                   title={d.title}
                   subtitle={d.date}
                   price={null}
-                  rotate={[(i % 2 === 0 ? -2 : 2)][0]}
+                  rotate={0}
                 />
               </Link>
             ))}
