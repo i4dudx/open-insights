@@ -13,7 +13,7 @@ const SkandiCard = ({ image, title, subtitle, price, rotate = 0, offsetX = 0, of
     viewport={{ once: true }}
     whileHover={{ y: -10, rotate: 0, zIndex: 50 }}
     style={{ transform: `translate(${offsetX}px, ${offsetY}px) rotate(${rotate}deg)`, zIndex: z }}
-    className="relative w-64 bg-paradise-purple-dark/80 backdrop-blur-xl border border-white/10 rounded-3xl p-3 shadow-2xl transition-all"
+    className="relative w-64 bg-[#1a3a3a]/80 backdrop-blur-xl border border-white/10 rounded-3xl p-3 shadow-2xl transition-all"
   >
     <div className="relative h-40 rounded-2xl overflow-hidden mb-3">
       <img src={image} alt={title} className="w-full h-full object-cover" />
@@ -55,11 +55,11 @@ const DestinationLandingPage = () => {
   const otherDestinations = others.slice(0, 5);
 
   return (
-    <div className="min-h-screen bg-black text-white selection:bg-paradise-orange selection:text-white overflow-x-hidden font-sans">
+    <div className="min-h-screen bg-[#0a2424] text-white selection:bg-paradise-orange selection:text-white overflow-x-hidden font-sans">
       {/* Aurora gradient background */}
       <div className="fixed inset-0 pointer-events-none z-0">
-        <div className="absolute top-0 left-1/4 w-[800px] h-[800px] bg-paradise-purple/30 rounded-full blur-[180px] opacity-40" />
-        <div className="absolute bottom-0 right-1/4 w-[600px] h-[600px] bg-paradise-purple-dark rounded-full blur-[160px] opacity-30" />
+        <div className="absolute top-0 left-1/4 w-[800px] h-[800px] bg-[#1a5050]/30 rounded-full blur-[180px] opacity-40" />
+        <div className="absolute bottom-0 right-1/4 w-[600px] h-[600px] bg-[#4B4E9A]/20 rounded-full blur-[160px] opacity-30" />
       </div>
 
       <div className="relative z-10">
@@ -81,7 +81,7 @@ const DestinationLandingPage = () => {
         <section className="px-6 lg:px-16 max-w-[1600px] mx-auto pt-12 pb-32">
           <div className="grid lg:grid-cols-12 gap-8 items-stretch">
             {/* Left: text */}
-            <div className="lg:col-span-5 bg-paradise-purple-dark/60 backdrop-blur-xl border border-white/5 rounded-[2.5rem] p-10 lg:p-12 flex flex-col justify-between min-h-[560px]">
+            <div className="lg:col-span-5 bg-[#0e2e2e]/60 backdrop-blur-xl border border-white/5 rounded-[2.5rem] p-10 lg:p-12 flex flex-col justify-between min-h-[560px]">
               <div className="space-y-6">
                 <div className="flex items-center gap-2 text-secondary text-xs font-bold uppercase tracking-[0.3em]">
                   <MapPin size={14} />
@@ -171,7 +171,7 @@ const DestinationLandingPage = () => {
           {/* mobile fallback */}
           <div className="lg:hidden grid grid-cols-1 sm:grid-cols-2 gap-4 mt-12">
             {galleryStack.map((img, i) => (
-              <div key={i} className="bg-paradise-purple-dark/80 backdrop-blur-xl border border-white/10 rounded-3xl p-3">
+              <div key={i} className="bg-[#1a3a3a]/80 backdrop-blur-xl border border-white/10 rounded-3xl p-3">
                 <img src={img} alt="" className="w-full h-40 object-cover rounded-2xl" />
                 <h4 className="text-white text-sm font-semibold mt-2 px-2">{destination.highlights[i]}</h4>
               </div>
@@ -228,7 +228,7 @@ const DestinationLandingPage = () => {
         <section className="px-6 lg:px-16 max-w-[1400px] mx-auto py-24">
           <h2 className="text-4xl md:text-5xl font-serif text-center mb-20">A História do Destino</h2>
           <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div className="bg-paradise-purple-dark/70 backdrop-blur-xl border border-white/5 rounded-[2.5rem] p-12 relative">
+            <div className="bg-[#0e2e2e]/70 backdrop-blur-xl border border-white/5 rounded-[2.5rem] p-12 relative">
               <Quote className="absolute top-8 right-8 text-secondary/30" size={48} />
               <div className="flex items-center gap-1 mb-6">
                 {[1,2,3,4,5].map(i => <Star key={i} size={14} className="text-secondary fill-secondary" />)}
@@ -276,7 +276,7 @@ const DestinationLandingPage = () => {
 
         {/* FORM CTA */}
         <section className="px-6 lg:px-16 max-w-[1200px] mx-auto py-24">
-          <div className="bg-paradise-purple-dark/70 backdrop-blur-xl border border-white/10 rounded-[3rem] p-12 lg:p-16 text-center">
+          <div className="bg-[#0e2e2e]/70 backdrop-blur-xl border border-white/10 rounded-[3rem] p-12 lg:p-16 text-center">
             <p className="text-secondary text-xs font-bold uppercase tracking-[0.3em] mb-6">Quero Reservar meu Lugar no Paraíso</p>
             <h2 className="text-4xl md:text-5xl font-serif mb-4">Pronto para embarcar?</h2>
             <p className="text-white/50 mb-10 max-w-xl mx-auto">Deixe seus dados e nosso especialista entra em contato com todas as informações.</p>
