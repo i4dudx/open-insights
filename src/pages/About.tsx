@@ -69,14 +69,7 @@ const About = () => {
             <Link to="/about" className="text-primary text-sm font-bold tracking-wider uppercase transition-colors">Sobre Nós</Link>
             <a href="/#packages" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</a>
             <Link to="/blog" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Blog</Link>
-            <a 
-              href="https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20entrar%20em%20contato." 
-              target="_blank" 
-              rel="noopener noreferrer" 
-              className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors"
-            >
-              Contato
-            </a>
+            <Link to="/contato" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Contato</Link>
           </div>
 
           {/* Actions */}
@@ -107,23 +100,7 @@ const About = () => {
           >
             <div className="flex flex-col gap-6 text-center">
               {["Início", "Sobre Nós", "Destinos", "Blog", "Contato"].map((item) => {
-                const isExternal = item === "Contato" || item === "Destinos";
-                const href = item === "Contato" ? "https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20entrar%20em%20contato." : "/#packages";
-                const to = item === "Início" ? "/" : "/about";
-                
-                if (isExternal) {
-                  return (
-                    <a 
-                      key={item} 
-                      href={href} 
-                      target={item === "Contato" ? "_blank" : undefined}
-                      rel={item === "Contato" ? "noopener noreferrer" : undefined}
-                      className="text-white text-lg font-semibold uppercase tracking-wider"
-                    >
-                      {item}
-                    </a>
-                  );
-                }
+                const to = item === "Início" ? "/" : item === "Sobre Nós" ? "/about" : item === "Blog" ? "/blog" : item === "Contato" ? "/contato" : "/#packages";
                 return <Link key={item} to={to} className="text-white text-lg font-semibold uppercase tracking-wider">{item}</Link>
               })}
               <Button 
