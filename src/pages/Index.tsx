@@ -27,15 +27,15 @@ const Index = () => {
         <Logo />
 
         {/* Desktop Menu - Pill */}
-        <div className="hidden lg:flex items-center gap-8 bg-white/95 backdrop-blur-md shadow-sm border border-border/50 rounded-full px-10 py-4">
+        <div className="hidden lg:flex items-center gap-8 bg-black/40 backdrop-blur-xl shadow-sm border border-white/10 rounded-full px-10 py-4">
           <a href="#home" className="text-primary text-sm font-bold tracking-wider uppercase">Início</a>
-          <Link to="/about" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Sobre Nós</Link>
-          <a href="#packages" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</a>
-          <a href="#pages" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors flex items-center gap-1">
+          <Link to="/about" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Sobre Nós</Link>
+          <a href="#packages" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</a>
+          <a href="#pages" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors flex items-center gap-1">
             Páginas <ChevronDown size={14} />
           </a>
-          <Link to="/blog" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Blog</Link>
-          <a href="https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20entrar%20em%20contato." target="_blank" rel="noopener noreferrer" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Contato</a>
+          <Link to="/blog" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Blog</Link>
+          <a href="https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20entrar%20em%20contato." target="_blank" rel="noopener noreferrer" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Contato</a>
         </div>
 
         {/* Right Actions */}

@@ -13,7 +13,7 @@ const SkandiCard = ({ image, title, subtitle, price, rotate = 0, offsetX = 0, of
     viewport={{ once: true }}
     whileHover={{ y: -10, rotate: 0, zIndex: 50 }}
     style={{ transform: `translate(${offsetX}px, ${offsetY}px) rotate(${rotate}deg)`, zIndex: z }}
-    className="relative w-64 bg-[#1a3a3a]/80 backdrop-blur-xl border border-white/10 rounded-3xl p-3 shadow-2xl transition-all"
+    className="relative w-64 bg-paradise-purple-dark/80 backdrop-blur-xl border border-white/10 rounded-3xl p-3 shadow-2xl transition-all"
   >
     <div className="relative h-40 rounded-2xl overflow-hidden mb-3">
       <img src={image} alt={title} className="w-full h-full object-cover" />
@@ -23,7 +23,7 @@ const SkandiCard = ({ image, title, subtitle, price, rotate = 0, offsetX = 0, of
     </div>
     <div className="px-2 pb-2">
       <div className="flex items-center gap-1 mb-1">
-        {[1,2,3,4,5].map(i => <Star key={i} size={10} className="text-paradise-orange-light fill-paradise-orange-light" />)}
+        {[1,2,3,4,5].map(i => <Star key={i} size={10} className="text-secondary fill-secondary" />)}
       </div>
       <h4 className="text-white text-sm font-semibold truncate">{title}</h4>
       <p className="text-white/50 text-xs">{subtitle}</p>
@@ -39,9 +39,9 @@ const DestinationLandingPage = () => {
 
   if (!destination) {
     return (
-      <div className="min-h-screen flex flex-col items-center justify-center bg-[#0a2424] text-white p-6 text-center">
+      <div className="min-h-screen flex flex-col items-center justify-center bg-black text-white p-6 text-center">
         <h1 className="text-4xl font-serif mb-6">Destino não encontrado</h1>
-        <Button asChild className="bg-paradise-orange hover:bg-paradise-orange/90 text-white rounded-full px-8 py-6">
+        <Button asChild className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 py-6">
           <Link to="/">Voltar ao Início</Link>
         </Button>
       </div>
@@ -55,11 +55,11 @@ const DestinationLandingPage = () => {
   const otherDestinations = others.slice(0, 5);
 
   return (
-    <div className="min-h-screen bg-[#0a2424] text-white selection:bg-paradise-orange selection:text-white overflow-x-hidden font-sans">
+    <div className="min-h-screen bg-black text-white selection:bg-paradise-orange selection:text-white overflow-x-hidden font-sans">
       {/* Aurora gradient background */}
       <div className="fixed inset-0 pointer-events-none z-0">
-        <div className="absolute top-0 left-1/4 w-[800px] h-[800px] bg-[#1a5050] rounded-full blur-[180px] opacity-40" />
-        <div className="absolute bottom-0 right-1/4 w-[600px] h-[600px] bg-[#4B4E9A] rounded-full blur-[160px] opacity-30" />
+        <div className="absolute top-0 left-1/4 w-[800px] h-[800px] bg-paradise-purple/30 rounded-full blur-[180px] opacity-40" />
+        <div className="absolute bottom-0 right-1/4 w-[600px] h-[600px] bg-paradise-purple-dark rounded-full blur-[160px] opacity-30" />
       </div>
 
       <div className="relative z-10">
@@ -72,7 +72,7 @@ const DestinationLandingPage = () => {
             <Link to="/roteiros" className="text-white text-xs font-semibold uppercase tracking-wider">Calendário</Link>
             <Link to="/blog" className="text-white/80 hover:text-white text-xs font-semibold uppercase tracking-wider">Blog</Link>
           </div>
-          <Button onClick={() => window.open(whatsappLink, "_blank")} className="bg-paradise-orange hover:bg-paradise-orange/90 text-white rounded-full px-6 py-5 text-xs font-bold uppercase tracking-wider border-none">
+          <Button onClick={() => window.open(whatsappLink, "_blank")} className="bg-primary hover:bg-primary/90 text-white rounded-full px-6 py-5 text-xs font-bold uppercase tracking-wider border-none">
             Reservar
           </Button>
         </nav>
@@ -81,15 +81,15 @@ const DestinationLandingPage = () => {
         <section className="px-6 lg:px-16 max-w-[1600px] mx-auto pt-12 pb-32">
           <div className="grid lg:grid-cols-12 gap-8 items-stretch">
             {/* Left: text */}
-            <div className="lg:col-span-5 bg-[#0e2e2e]/60 backdrop-blur-xl border border-white/5 rounded-[2.5rem] p-10 lg:p-12 flex flex-col justify-between min-h-[560px]">
+            <div className="lg:col-span-5 bg-paradise-purple-dark/60 backdrop-blur-xl border border-white/5 rounded-[2.5rem] p-10 lg:p-12 flex flex-col justify-between min-h-[560px]">
               <div className="space-y-6">
-                <div className="flex items-center gap-2 text-paradise-orange-light text-xs font-bold uppercase tracking-[0.3em]">
+                <div className="flex items-center gap-2 text-secondary text-xs font-bold uppercase tracking-[0.3em]">
                   <MapPin size={14} />
                   Paradise Expedições
                 </div>
                 <h1 className="text-5xl lg:text-6xl font-serif leading-tight tracking-tight">
                   Descubra o Brasil <br />
-                  <span className="italic text-paradise-orange-light">com a Paradise</span>
+                  <span className="italic text-secondary">com a Paradise</span>
                 </h1>
                 <p className="text-white/60 text-base leading-relaxed">
                   {destination.description}
@@ -104,7 +104,7 @@ const DestinationLandingPage = () => {
                     <p className="text-[10px] text-white/40 uppercase tracking-wider">Quando</p>
                     <p className="text-white text-sm font-semibold">{destination.date}</p>
                   </div>
-                  <Button onClick={() => window.open(whatsappLink, "_blank")} className="rounded-full bg-paradise-orange hover:bg-paradise-orange/90 px-6 py-5 text-xs font-bold uppercase tracking-wider border-none">
+                  <Button onClick={() => window.open(whatsappLink, "_blank")} className="rounded-full bg-primary hover:bg-primary/90 px-6 py-5 text-xs font-bold uppercase tracking-wider border-none">
                     <Search size={14} className="mr-2" /> Reservar
                   </Button>
                 </div>
@@ -118,7 +118,7 @@ const DestinationLandingPage = () => {
                 src={destination.heroImage} alt={destination.title}
                 className="absolute inset-0 w-full h-full object-cover"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0a2424]/80 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
               <div className="absolute bottom-0 left-0 right-0 p-10">
                 <h2 className="text-3xl md:text-4xl font-serif leading-tight">{destination.title}</h2>
                 <p className="text-white/60 mt-2 text-sm">{destination.date}</p>
@@ -133,7 +133,7 @@ const DestinationLandingPage = () => {
             <Compass size={500} className="text-white" strokeWidth={0.3} />
           </div>
           <div className="relative">
-            <p className="text-7xl md:text-8xl font-serif text-paradise-orange-light italic">14<span className="text-white">+</span></p>
+            <p className="text-7xl md:text-8xl font-serif text-secondary italic">14<span className="text-white">+</span></p>
             <p className="text-white/40 mt-2 uppercase tracking-widest text-xs font-bold">expedições exclusivas</p>
           </div>
         </section>
@@ -171,7 +171,7 @@ const DestinationLandingPage = () => {
           {/* mobile fallback */}
           <div className="lg:hidden grid grid-cols-1 sm:grid-cols-2 gap-4 mt-12">
             {galleryStack.map((img, i) => (
-              <div key={i} className="bg-[#1a3a3a]/80 backdrop-blur-xl border border-white/10 rounded-3xl p-3">
+              <div key={i} className="bg-paradise-purple-dark/80 backdrop-blur-xl border border-white/10 rounded-3xl p-3">
                 <img src={img} alt="" className="w-full h-40 object-cover rounded-2xl" />
                 <h4 className="text-white text-sm font-semibold mt-2 px-2">{destination.highlights[i]}</h4>
               </div>
@@ -197,12 +197,12 @@ const DestinationLandingPage = () => {
                   transition={{ delay: i * 0.1 }}
                   className="flex items-center gap-6"
                 >
-                  <div className="w-24 h-24 rounded-full overflow-hidden border-2 border-paradise-orange/40 shrink-0">
+                  <div className="w-24 h-24 rounded-full overflow-hidden border-2 border-secondary/40 shrink-0">
                     <img src={item.img} alt={item.title} className="w-full h-full object-cover" />
                   </div>
                   <div className="flex-1 border-l border-white/10 pl-6">
                     <div className="flex items-center gap-2 mb-2">
-                      <item.icon size={16} className="text-paradise-orange-light" />
+                      <item.icon size={16} className="text-secondary" />
                       <h4 className="font-bold text-lg">{item.title}</h4>
                     </div>
                     <p className="text-white/50 text-sm leading-relaxed">{item.desc}</p>
@@ -211,13 +211,13 @@ const DestinationLandingPage = () => {
               ))}
             </div>
             <div className="relative h-[500px] hidden lg:block">
-              <div className="absolute top-0 left-12 w-48 h-48 rounded-full overflow-hidden border-4 border-[#0a2424] shadow-2xl">
+              <div className="absolute top-0 left-12 w-48 h-48 rounded-full overflow-hidden border-4 border-black shadow-2xl">
                 <img src={destination.gallery[0]} alt="" className="w-full h-full object-cover" />
               </div>
-              <div className="absolute top-32 right-0 w-56 h-56 rounded-full overflow-hidden border-4 border-[#0a2424] shadow-2xl">
+              <div className="absolute top-32 right-0 w-56 h-56 rounded-full overflow-hidden border-4 border-black shadow-2xl">
                 <img src={destination.heroImage} alt="" className="w-full h-full object-cover" />
               </div>
-              <div className="absolute bottom-0 left-24 w-40 h-40 rounded-full overflow-hidden border-4 border-[#0a2424] shadow-2xl">
+              <div className="absolute bottom-0 left-24 w-40 h-40 rounded-full overflow-hidden border-4 border-black shadow-2xl">
                 <img src={destination.gallery[1] || destination.gallery[0]} alt="" className="w-full h-full object-cover" />
               </div>
             </div>
@@ -228,10 +228,10 @@ const DestinationLandingPage = () => {
         <section className="px-6 lg:px-16 max-w-[1400px] mx-auto py-24">
           <h2 className="text-4xl md:text-5xl font-serif text-center mb-20">A História do Destino</h2>
           <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div className="bg-[#0e2e2e]/70 backdrop-blur-xl border border-white/5 rounded-[2.5rem] p-12 relative">
-              <Quote className="absolute top-8 right-8 text-paradise-orange-light/30" size={48} />
+            <div className="bg-paradise-purple-dark/70 backdrop-blur-xl border border-white/5 rounded-[2.5rem] p-12 relative">
+              <Quote className="absolute top-8 right-8 text-secondary/30" size={48} />
               <div className="flex items-center gap-1 mb-6">
-                {[1,2,3,4,5].map(i => <Star key={i} size={14} className="text-paradise-orange-light fill-paradise-orange-light" />)}
+                {[1,2,3,4,5].map(i => <Star key={i} size={14} className="text-secondary fill-secondary" />)}
               </div>
               <p className="text-white/70 leading-relaxed text-lg italic font-light mb-8">
                 "{destination.history}"
@@ -268,7 +268,7 @@ const DestinationLandingPage = () => {
             ))}
           </div>
           <div className="text-center mt-16">
-            <Button asChild className="bg-paradise-orange hover:bg-paradise-orange/90 text-white rounded-full px-10 py-7 text-sm font-bold uppercase tracking-wider border-none">
+            <Button asChild className="bg-primary hover:bg-primary/90 text-white rounded-full px-10 py-7 text-sm font-bold uppercase tracking-wider border-none">
               <Link to="/roteiros">Ver Calendário Completo <ChevronRight size={16} className="ml-2" /></Link>
             </Button>
           </div>
@@ -276,8 +276,8 @@ const DestinationLandingPage = () => {
 
         {/* FORM CTA */}
         <section className="px-6 lg:px-16 max-w-[1200px] mx-auto py-24">
-          <div className="bg-[#0e2e2e]/70 backdrop-blur-xl border border-white/10 rounded-[3rem] p-12 lg:p-16 text-center">
-            <p className="text-paradise-orange-light text-xs font-bold uppercase tracking-[0.3em] mb-6">Quero Reservar meu Lugar no Paraíso</p>
+          <div className="bg-paradise-purple-dark/70 backdrop-blur-xl border border-white/10 rounded-[3rem] p-12 lg:p-16 text-center">
+            <p className="text-secondary text-xs font-bold uppercase tracking-[0.3em] mb-6">Quero Reservar meu Lugar no Paraíso</p>
             <h2 className="text-4xl md:text-5xl font-serif mb-4">Pronto para embarcar?</h2>
             <p className="text-white/50 mb-10 max-w-xl mx-auto">Deixe seus dados e nosso especialista entra em contato com todas as informações.</p>
             <form 
@@ -286,7 +286,7 @@ const DestinationLandingPage = () => {
             >
               <Input placeholder="Seu Nome" className="bg-white/5 border-white/10 text-white placeholder:text-white/40 rounded-full px-6 py-6" />
               <Input placeholder="WhatsApp" className="bg-white/5 border-white/10 text-white placeholder:text-white/40 rounded-full px-6 py-6" />
-              <Button type="submit" className="sm:col-span-2 bg-paradise-orange hover:bg-paradise-orange/90 text-white rounded-full py-7 text-sm font-bold uppercase tracking-wider border-none">
+              <Button type="submit" className="sm:col-span-2 bg-primary hover:bg-primary/90 text-white rounded-full py-7 text-sm font-bold uppercase tracking-wider border-none">
                 Quero Reservar meu Lugar no Paraíso
               </Button>
             </form>
