@@ -166,29 +166,45 @@ const DestinationLandingPage = () => {
         {/* DIFERENCIAIS — circular images timeline */}
         <section className="px-6 lg:px-16 max-w-[1400px] mx-auto py-24">
           <h2 className="text-4xl md:text-5xl font-serif text-center mb-20">Diferenciais Paradise</h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {[
-              { icon: Users, title: "Guia Especialista", desc: "Profissionais com profundo conhecimento cultural e logístico de cada destino." },
-              { icon: Shield, title: "Segurança Total", desc: "Suporte 24h, transportes certificados e protocolos rigorosos para a sua tranquilidade." },
-              { icon: Compass, title: "Roteiros Curados", desc: "Cada experiência é desenhada com exclusividade — fugimos do óbvio." },
-            ].map((item, i) => (
-              <motion.div 
-                key={i}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.1 }}
-                className="bg-[#0f1f4d]/60 backdrop-blur-xl border border-white/10 rounded-[2.5rem] p-8 flex flex-col items-center text-center gap-6 shadow-xl hover:border-paradise-orange/30 transition-colors group"
-              >
-                <div className="w-20 h-20 rounded-full bg-paradise-orange/10 border-2 border-paradise-orange/40 flex items-center justify-center group-hover:bg-paradise-orange/20 transition-colors">
-                  <item.icon size={32} className="text-paradise-orange" strokeWidth={1.5} />
-                </div>
-                <div className="space-y-3">
-                  <h4 className="font-bold text-xl">{item.title}</h4>
-                  <p className="text-white/50 text-sm leading-relaxed">{item.desc}</p>
-                </div>
-              </motion.div>
-            ))}
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <div className="space-y-12">
+              {[
+                { icon: Users, title: "Guia Especialista", desc: "Profissionais com profundo conhecimento cultural e logístico de cada destino." },
+                { icon: Shield, title: "Segurança Total", desc: "Suporte 24h, transportes certificados e protocolos rigorosos para a sua tranquilidade." },
+                { icon: Compass, title: "Roteiros Curados", desc: "Cada experiência é desenhada com exclusividade — fugimos do óbvio." },
+              ].map((item, i) => (
+                <motion.div 
+                  key={i}
+                  initial={{ opacity: 0, x: -20 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: i * 0.1 }}
+                  className="flex items-center gap-6"
+                >
+                  <div className="w-24 h-24 rounded-full bg-paradise-orange/10 border-2 border-paradise-orange/40 shrink-0 flex items-center justify-center">
+                    <item.icon size={36} className="text-paradise-orange" strokeWidth={1.5} />
+                  </div>
+                  <div className="flex-1 border-l border-white/10 pl-6">
+                    <div className="flex items-center gap-2 mb-2">
+                      <item.icon size={16} className="text-paradise-orange" />
+                      <h4 className="font-bold text-lg">{item.title}</h4>
+                    </div>
+                    <p className="text-white/50 text-sm leading-relaxed">{item.desc}</p>
+                  </div>
+                </motion.div>
+              ))}
+            </div>
+            <div className="relative h-[500px] hidden lg:block">
+              <div className="absolute top-0 left-12 w-48 h-48 rounded-full overflow-hidden border-4 border-black shadow-2xl">
+                <img src={destination.gallery[0]} alt="" className="w-full h-full object-cover" />
+              </div>
+              <div className="absolute top-32 right-0 w-56 h-56 rounded-full overflow-hidden border-4 border-black shadow-2xl">
+                <img src={destination.heroImage} alt="" className="w-full h-full object-cover" />
+              </div>
+              <div className="absolute bottom-0 left-24 w-40 h-40 rounded-full overflow-hidden border-4 border-black shadow-2xl">
+                <img src={destination.gallery[1] || destination.gallery[0]} alt="" className="w-full h-full object-cover" />
+              </div>
+            </div>
           </div>
         </section>
 
