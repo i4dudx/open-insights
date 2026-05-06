@@ -1,3 +1,9 @@
+import saoJoao1 from "@/assets/sao-joao-1.png";
+import saoJoao2 from "@/assets/sao-joao-2.png";
+import saoJoao3 from "@/assets/sao-joao-3.png";
+import saoJoao4 from "@/assets/sao-joao-4.png";
+import saoJoao5 from "@/assets/sao-joao-5.png";
+
 export interface DestinationContent {
   slug: string;
   title: string;
@@ -16,13 +22,9 @@ export const destinationsData: DestinationContent[] = [
     date: "20 a 24/06/2026",
     description: "Viva a 7ª edição da expedição que é referência em conforto no Maior São João do Mundo. Sinta o pulsar do triângulo no Parque do Povo com exclusividade VIP.",
     history: "Em sua sétima edição, nossa expedição para o São João de Campina Grande consolidou-se como a escolha premium para quem busca vivenciar a maior festa junina do mundo sem abrir mão do conforto. Desde a nossa primeira edição, buscamos os melhores acessos e as experiências mais autênticas da cultura paraibana.",
-    heroImage: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&q=80&w=2000",
+    heroImage: saoJoao2,
     highlights: ["Camarote Exclusivo no Parque do Povo", "Tour pelos Engenhos da Região", "Hospedagem de Alto Padrão", "Guia Especialista em Cultura Nordestina"],
-    gallery: [
-      "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1509315811347-67fd033d41cb?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1563823214126-6466f28242a8?auto=format&fit=crop&q=80&w=800"
-    ]
+    gallery: [saoJoao1, saoJoao2, saoJoao3, saoJoao4, saoJoao5]
   },
   {
     slug: "festival-inverno-garanhuns",
