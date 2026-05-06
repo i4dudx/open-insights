@@ -222,7 +222,7 @@ const DestinationLandingPage = () => {
         <section className="px-6 lg:px-16 max-w-[1600px] mx-auto py-24">
           <h2 className="text-4xl md:text-5xl font-serif text-center mb-4">Outras Expedições</h2>
           <p className="text-center text-white/50 mb-20">Continue explorando o calendário Paradise 2026/27</p>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6 justify-items-center">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-8 justify-items-center">
             {otherDestinations.map((d, i) => (
               <Link key={d.slug} to={`/expedicao/${d.slug}`}>
                 <SkandiCard
