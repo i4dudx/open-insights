@@ -12,6 +12,7 @@ import DestinationDetail from "./pages/DestinationDetail.tsx";
 import DestinationLandingPage from "./pages/DestinationLandingPage.tsx";
 import Itineraries from "./pages/Itineraries.tsx";
 import Testimonials from "./pages/Testimonials.tsx";
+import Contact from "./pages/Contact.tsx";
 
 const queryClient = new QueryClient();
 
@@ -30,6 +31,7 @@ const App = () => (
           <Route path="/expedicao/:slug" element={<DestinationLandingPage />} />
           <Route path="/roteiros" element={<Itineraries />} />
           <Route path="/depoimentos" element={<Testimonials />} />
+          <Route path="/contato" element={<Contact />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>

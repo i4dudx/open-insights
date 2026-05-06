@@ -35,7 +35,7 @@ const Index = () => {
             Páginas <ChevronDown size={14} />
           </a>
           <Link to="/blog" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Blog</Link>
-          <a href="https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20entrar%20em%20contato." target="_blank" rel="noopener noreferrer" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Contato</a>
+          <Link to="/contato" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Contato</Link>
         </div>
 
         {/* Right Actions */}
@@ -71,21 +71,8 @@ const Index = () => {
           className="lg:hidden absolute top-24 left-6 right-6 z-50 bg-[#020617]/95 backdrop-blur-xl p-8 rounded-3xl border border-white/10 shadow-2xl"
         >
           <div className="flex flex-col gap-6 text-center">
-            {["Início", "Sobre Nós", "Destinos", "Páginas", "Blog", "Contato"].map((item) => {
-              const to = item === "Sobre Nós" ? "/about" : item === "Blog" ? "/blog" : "/";
-              if (item === "Contato") {
-                return (
-                  <a 
-                    key={item} 
-                    href="https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20entrar%20em%20contato." 
-                    target="_blank" 
-                    rel="noopener noreferrer" 
-                    className="text-white text-lg font-semibold uppercase tracking-wider"
-                  >
-                    {item}
-                  </a>
-                );
-              }
+            {["Início", "Sobre Nós", "Destinos", "Blog", "Contato"].map((item) => {
+              const to = item === "Sobre Nós" ? "/about" : item === "Blog" ? "/blog" : item === "Contato" ? "/contato" : "/";
               return <Link key={item} to={to} className="text-white text-lg font-semibold uppercase tracking-wider">{item}</Link>
             })}
             <Button 
