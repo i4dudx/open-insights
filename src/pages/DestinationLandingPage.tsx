@@ -41,7 +41,7 @@ const DestinationLandingPage = () => {
     return (
       <div className="min-h-screen flex flex-col items-center justify-center bg-black text-white p-6 text-center">
         <h1 className="text-4xl font-serif mb-6">Destino não encontrado</h1>
-        <Button asChild className="bg-paradise-orange hover:bg-paradise-orange/90 text-white rounded-full px-8 py-6">
+        <Button asChild className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 py-6">
           <Link to="/">Voltar ao Início</Link>
         </Button>
       </div>
@@ -72,7 +72,7 @@ const DestinationLandingPage = () => {
             <Link to="/roteiros" className="text-white text-xs font-semibold uppercase tracking-wider">Calendário</Link>
             <Link to="/blog" className="text-white/80 hover:text-white text-xs font-semibold uppercase tracking-wider">Blog</Link>
           </div>
-          <Button onClick={() => window.open(whatsappLink, "_blank")} className="bg-paradise-orange hover:bg-paradise-orange/90 text-white rounded-full px-6 py-5 text-xs font-bold uppercase tracking-wider border-none">
+          <Button onClick={() => window.open(whatsappLink, "_blank")} className="bg-primary hover:bg-primary/90 text-white rounded-full px-6 py-5 text-xs font-bold uppercase tracking-wider border-none">
             Reservar
           </Button>
         </nav>
@@ -104,7 +104,7 @@ const DestinationLandingPage = () => {
                     <p className="text-[10px] text-white/40 uppercase tracking-wider">Quando</p>
                     <p className="text-white text-sm font-semibold">{destination.date}</p>
                   </div>
-                  <Button onClick={() => window.open(whatsappLink, "_blank")} className="rounded-full bg-paradise-orange hover:bg-paradise-orange/90 px-6 py-5 text-xs font-bold uppercase tracking-wider border-none">
+                  <Button onClick={() => window.open(whatsappLink, "_blank")} className="rounded-full bg-primary hover:bg-primary/90 px-6 py-5 text-xs font-bold uppercase tracking-wider border-none">
                     <Search size={14} className="mr-2" /> Reservar
                   </Button>
                 </div>
@@ -268,7 +268,7 @@ const DestinationLandingPage = () => {
             ))}
           </div>
           <div className="text-center mt-16">
-            <Button asChild className="bg-paradise-orange hover:bg-paradise-orange/90 text-white rounded-full px-10 py-7 text-sm font-bold uppercase tracking-wider border-none">
+            <Button asChild className="bg-primary hover:bg-primary/90 text-white rounded-full px-10 py-7 text-sm font-bold uppercase tracking-wider border-none">
               <Link to="/roteiros">Ver Calendário Completo <ChevronRight size={16} className="ml-2" /></Link>
             </Button>
           </div>
@@ -286,7 +286,7 @@ const DestinationLandingPage = () => {
             >
               <Input placeholder="Seu Nome" className="bg-white/5 border-white/10 text-white placeholder:text-white/40 rounded-full px-6 py-6" />
               <Input placeholder="WhatsApp" className="bg-white/5 border-white/10 text-white placeholder:text-white/40 rounded-full px-6 py-6" />
-              <Button type="submit" className="sm:col-span-2 bg-paradise-orange hover:bg-paradise-orange/90 text-white rounded-full py-7 text-sm font-bold uppercase tracking-wider border-none">
+              <Button type="submit" className="sm:col-span-2 bg-primary hover:bg-primary/90 text-white rounded-full py-7 text-sm font-bold uppercase tracking-wider border-none">
                 Quero Reservar meu Lugar no Paraíso
               </Button>
             </form>
