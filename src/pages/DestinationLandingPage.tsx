@@ -133,7 +133,7 @@ const DestinationLandingPage = () => {
             <Compass size={500} className="text-white" strokeWidth={0.3} />
           </div>
           <div className="relative">
-            <p className="text-7xl md:text-8xl font-serif text-paradise-gold italic">14<span className="text-white">+</span></p>
+            <p className="text-7xl md:text-8xl font-serif text-secondary italic">14<span className="text-white">+</span></p>
             <p className="text-white/40 mt-2 uppercase tracking-widest text-xs font-bold">expedições exclusivas</p>
           </div>
         </section>
