@@ -57,18 +57,27 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
-        "primary-dark": "hsl(225 70% 30%)",
+        "primary-dark": "#4B4E9A",
+        "paradise-purple": {
+          DEFAULT: "#4B4E9A",
+          dark: "#1A1B3A",
+        },
+        "paradise-gold": {
+          DEFAULT: "#D4AF37",
+          light: "#F4D03F",
+        },
         "paradise-blue": {
           DEFAULT: "hsl(225 60% 45%)",
           light: "hsl(200 50% 85%)",
           dark: "hsl(225 70% 30%)",
         },
         "paradise-orange": {
-          DEFAULT: "hsl(25 95% 55%)",
-          light: "hsl(35 100% 70%)",
+          DEFAULT: "#FF8C00",
+          light: "#FFA500",
         },
         "paradise-green": {
           DEFAULT: "hsl(110 40% 45%)",
+          light: "hsl(110 50% 65%)",
           dark: "hsl(120 50% 25%)",
         },
       },
