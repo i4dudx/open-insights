@@ -377,6 +377,9 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
                         day_range_start: "rounded-l-full",
                         day_range_end: "rounded-r-full",
                       }}
+                      components={{
+                        Day: CustomDay
+                      }}
                     />
                   </div>
 
