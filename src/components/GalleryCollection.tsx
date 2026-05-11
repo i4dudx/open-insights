@@ -128,7 +128,7 @@ export const GalleryCollection = () => {
               className="rounded-2xl overflow-hidden h-[360px] relative group"
             >
               <img
-                src={aboutGroup4}
+                src={galleryGaranhuns}
                 alt="Festival de Inverno de Garanhuns"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
               />
