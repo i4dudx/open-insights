@@ -13,23 +13,17 @@ const DestinationsLandingPage = () => {
     { name: "Amérique Latine", image: "https://images.unsplash.com/photo-1589394815804-c140491fa13d?auto=format&fit=crop&q=80&w=800" },
   ];
 
-  const stats = [
-    { label: "+3000000 de touristes par an", pos: "top-10 left-10" },
-    { label: "+150 destinations de rêve", pos: "bottom-20 right-10" },
-    { label: "100% satisfaction", pos: "top-1/2 left-1/2 -translate-x-1/2" },
-  ];
-
   return (
     <div className="min-h-screen bg-white font-sans text-[#1A1A1A]">
       {/* Navigation */}
       <nav className="flex items-center justify-center py-6 px-12 border-b border-gray-100">
         <div className="flex items-center gap-12 text-sm font-medium uppercase tracking-widest text-gray-600">
           <Link to="/" className="hover:text-[#FF7F50] transition-colors">Home</Link>
-          <Link to="/about" className="hover:text-[#FF7F50] transition-colors">Territories</Link>
+          <Link to="/destinos" className="hover:text-[#FF7F50] transition-colors">Territories</Link>
           <div className="mx-4 scale-75">
             <Logo />
           </div>
-          <Link to="/blog" className="hover:text-[#FF7F50] transition-colors">About</Link>
+          <Link to="/about" className="hover:text-[#FF7F50] transition-colors">About</Link>
           <Link to="/blog" className="hover:text-[#FF7F50] transition-colors">Blog</Link>
           <Link to="/contato" className="hover:text-[#FF7F50] transition-colors">Contact</Link>
         </div>
@@ -57,14 +51,14 @@ const DestinationsLandingPage = () => {
             transition={{ delay: 0.2 }}
             className="text-xl md:text-2xl text-white font-light mb-10 tracking-wide"
           >
-            Le premier guide dédié aux territoires d'outre-mer
+            Le premier guide dédié aos territoires d'outre-mer
           </motion.p>
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4 }}
           >
-            <Button className="bg-[#FF7F50] hover:bg-[#FF6347] text-white rounded-none px-10 py-7 text-sm font-bold tracking-[0.2em] uppercase transition-all">
+            <Button className="bg-[#FF7F50] hover:bg-[#FF6347] text-white rounded-none px-10 py-7 text-sm font-bold tracking-[0.2em] uppercase transition-all shadow-xl">
               EN SAVOIR PLUS
             </Button>
           </motion.div>
@@ -123,15 +117,15 @@ const DestinationsLandingPage = () => {
           <div className="space-y-6 text-gray-600 leading-relaxed">
             <div>
               <h3 className="text-xl font-bold text-[#1A1A1A] mb-2 uppercase tracking-wider">Guadeloupe</h3>
-              <p>L'archipel aux mille visages vous attend avec ses plages de sable fin e sa nature luxuriante. Un véritable paradis au cœur des Antilles.</p>
+              <p>L'archipel aos mille visages vous attend avec ses plages de sable fin e sa nature luxuriante. Un véritable paradis ao cœur des Antilles.</p>
             </div>
             <div>
               <h3 className="text-xl font-bold text-[#1A1A1A] mb-2 uppercase tracking-wider">Guyane</h3>
-              <p>Une terre d'aventure et de biodiversité unique au monde. Découvrez la forêt amazonienne et l'histoire fascinante de ce territoire sud-américain.</p>
+              <p>Une terre d'aventure et de biodiversité unique ao monde. Découvrez la forêt amazonienne et l'histoire fascinante de ce territoire sud-américain.</p>
             </div>
             <div>
               <h3 className="text-xl font-bold text-[#1A1A1A] mb-2 uppercase tracking-wider">Martinique</h3>
-              <p>L'île aux fleurs vous séduira par sa culture riche, sa gastronomie savoureuse et ses paysages volcaniques spectaculaires.</p>
+              <p>L'île aos fleurs vous séduira par sa culture riche, sa gastronomie savoureuse et ses paysages volcaniques spectaculaires.</p>
             </div>
           </div>
 
@@ -142,36 +136,44 @@ const DestinationsLandingPage = () => {
       </section>
 
       {/* Footer / CTA Section */}
-      <footer className="relative bg-gradient-to-r from-[#E0F2FE] to-[#F0F9FF] py-32 px-6 overflow-hidden mt-20">
-        <div className="max-w-[1400px] mx-auto flex flex-col lg:flex-row items-center justify-between">
+      <footer className="relative bg-gradient-to-r from-[#0F172A] to-[#1E293B] py-32 px-6 overflow-hidden">
+        <div className="max-w-[1400px] mx-auto flex flex-col lg:flex-row items-center justify-between relative z-10">
           <div className="max-w-2xl space-y-8 text-center lg:text-left">
-            <h2 className="text-5xl md:text-6xl font-bold text-[#1A1A1A] uppercase tracking-tighter leading-none">
-              AUGMENTEZ VOTRE <br /> VISIBILITÉ
+            <h2 className="text-5xl md:text-7xl font-bold text-white uppercase tracking-tighter leading-[0.9]">
+              AUGMENTEZ VOTRE <br /> <span className="text-[#FF7F50]">VISIBILITÉ</span>
             </h2>
-            <p className="text-lg text-gray-600 max-w-lg mx-auto lg:mx-0">
-              Rejoignez notre réseau de partenaires et présentez votre établissement à des milliers de voyageurs passionnés par les outre-mer.
+            <p className="text-lg text-gray-400 max-w-lg mx-auto lg:mx-0 font-light">
+              Rejoignez notre réseau de partenaires et présentez votre établissement à des milhares de voyageurs passionnés por les outre-mer.
             </p>
-            <Button className="bg-[#FF7F50] hover:bg-[#FF6347] text-white rounded-none px-10 py-7 text-sm font-bold tracking-[0.2em] uppercase">
+            <Button className="bg-[#FF7F50] hover:bg-[#FF6347] text-white rounded-none px-12 py-8 text-sm font-black tracking-[0.2em] uppercase transition-all shadow-2xl shadow-[#FF7F50]/20">
               JE PROPOSE MON ÉTABLISSEMENT
             </Button>
           </div>
           
           <div className="mt-16 lg:mt-0 relative">
-            <img 
-              src="https://images.unsplash.com/photo-1526600329881-9e2f6ae4f5ea?auto=format&fit=crop&q=80&w=600" 
-              alt="Coconut and Hibiscus" 
-              className="w-full max-w-md drop-shadow-2xl"
-            />
+            <motion.div
+              initial={{ rotate: -10, scale: 0.9 }}
+              whileInView={{ rotate: 0, scale: 1 }}
+              transition={{ duration: 1, type: "spring" }}
+              className="relative"
+            >
+              <img 
+                src="https://images.unsplash.com/photo-1526600329881-9e2f6ae4f5ea?auto=format&fit=crop&q=80&w=600" 
+                alt="Coconut and Hibiscus" 
+                className="w-full max-w-md drop-shadow-[0_35px_35px_rgba(0,0,0,0.5)] relative z-20"
+              />
+              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-80 h-80 bg-[#FF7F50]/20 rounded-full blur-[100px] z-10" />
+            </motion.div>
           </div>
         </div>
         
         {/* World Map Background watermark */}
-        <div className="absolute inset-0 opacity-[0.03] pointer-events-none flex items-center justify-center">
+        <div className="absolute inset-0 opacity-[0.05] pointer-events-none flex items-center justify-center mix-blend-overlay">
           <div 
             className="w-full h-full"
             style={{
               backgroundImage: `url('https://www.transparenttextures.com/patterns/gray-world-map.png')`,
-              backgroundSize: 'contain',
+              backgroundSize: '1200px',
               backgroundPosition: 'center',
               backgroundRepeat: 'no-repeat'
             }}
