@@ -52,7 +52,7 @@ const itineraries: Itinerary[] = [
     "fim": "2026-06-24",
     "duracao": 5,
     "slug": "sao-joao-paraiba",
-    "imagem": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&q=80&w=800",
+    "imagem": gallerySaoJoao,
     "local": "Campina Grande, PB"
   },
   {
