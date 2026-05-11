@@ -81,7 +81,7 @@ export const Footer = () => {
           <div className="space-y-8">
             <h3 className="text-3xl font-serif font-bold tracking-tight text-white">Receba Atualizações</h3>
             <p className="text-white/70 leading-relaxed font-light text-lg">
-              Junte-se à nossa comunidade e ganhe <span className="text-white font-bold underline decoration-white/30 underline-offset-4">15% de desconto</span> em sua próxima aventura ao se inscrever hoje.
+              Junte-se à nossa comunidade e receba roteiros exclusivos e novidades em primeira mão ao se inscrever hoje.
             </p>
             <div className="space-y-4">
               <input 
