@@ -4,7 +4,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { ptBR } from "date-fns/locale";
-import { DateRange } from "react-day-picker";
+import { DateRange, DayProps, useDayRender } from "react-day-picker";
 import { 
   format, 
   parseISO, 
@@ -24,6 +24,12 @@ import {
 } from "lucide-react";
 import { Link } from "react-router-dom";
 import { cn } from "@/lib/utils";
+import {
+  Tooltip,
+  TooltipContent,
+  TooltipProvider,
+  TooltipTrigger,
+} from "@/components/ui/tooltip";
 
 interface Itinerary {
   id: number;
