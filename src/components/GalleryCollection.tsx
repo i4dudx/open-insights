@@ -80,7 +80,7 @@ export const GalleryCollection = () => {
               <div className="absolute inset-0 flex items-center justify-center">
                 <div className="border-2 border-dashed border-white/60 p-6 md:p-8 backdrop-blur-sm">
                   <span className="text-white text-2xl md:text-3xl font-black tracking-tighter">
-                    GANHE ATÉ 15% OFF
+                    VIVA O PARAÍSO
                   </span>
                 </div>
               </div>
