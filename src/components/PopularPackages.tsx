@@ -1,4 +1,6 @@
 import { MapPin, Users, Clock, Phone, ArrowRight, Star } from "lucide-react";
+import gallerySaoJoao from "@/assets/gallery-sao-joao.jpg";
+import galleryGaranhuns from "@/assets/gallery-garanhuns.jpg";
 import { motion } from "framer-motion";
 import { Button } from "./ui/button";
 import { Link } from "react-router-dom";
