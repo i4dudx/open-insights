@@ -31,9 +31,7 @@ const Index = () => {
           <a href="#home" className="text-primary text-sm font-bold tracking-wider uppercase">Início</a>
           <Link to="/about" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Sobre Nós</Link>
           <a href="#packages" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</a>
-          <a href="#pages" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors flex items-center gap-1">
-            Páginas <ChevronDown size={14} />
-          </a>
+          <a href="#calendar" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Calendário</a>
           <Link to="/blog" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Blog</Link>
           <Link to="/contato" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Contato</Link>
         </div>
