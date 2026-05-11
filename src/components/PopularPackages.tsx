@@ -19,7 +19,7 @@ const packages = [
   {
     id: 2,
     country: "Garanhuns, PE",
-    image: "https://images.unsplash.com/photo-1601581875309-fafbf2d3ed3a?auto=format&fit=crop&q=80&w=800",
+    image: galleryGaranhuns,
     title: "Festival de Inverno de Garanhuns + Castelos de Pesqueira",
     pax: 44,
     time: "2 Dias",
