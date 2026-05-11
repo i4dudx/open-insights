@@ -5,24 +5,28 @@ import { Button } from "./ui/button";
 
 const faqData = [
   {
-    question: "O que é a Paradise Turismo? O que vocês oferecem?",
-    answer: "A Paradise Turismo é uma agência de viagens premium dedicada a criar jornadas inesquecíveis e experiências personalizadas. Oferecemos destinos exclusivos, suporte completo e serviços de alto padrão para garantir sua viagem dos sonhos."
+    question: "Quais são as formas de pagamento?",
+    answer: "Aceitamos diversas formas de pagamento para sua comodidade: PIX, cartões de crédito (com possibilidade de parcelamento em até 10x dependendo do pacote) e boleto bancário (sujeito a análise e antecedência da viagem)."
   },
   {
-    question: "O que preciso levar para as férias?",
-    answer: "Recomendamos trazer roupas confortáveis, calçados adequados para suas atividades, itens de higiene pessoal e seus documentos de viagem. Para destinos específicos, forneceremos um guia detalhado do que levar."
+    question: "O que está incluso nos pacotes de viagem?",
+    answer: "Geralmente, nossos pacotes incluem transporte premium (ônibus de turismo ou aéreo), hospedagem em hotéis selecionados, guias especializados e alguns passeios específicos. Itens como alimentação e entradas em atrativos variam conforme cada roteiro."
   },
   {
-    question: "Animais de estimação são permitidos nas viagens?",
-    answer: "Depende do destino escolhido! Muitos de nossos parceiros são pet-friendly. Pedimos que nos informe seu interesse para que possamos selecionar as melhores opções para você e seu amigo peludo."
+    question: "Como funciona a política de cancelamento?",
+    answer: "Nossa política segue as normas da EMBRATUR. Cancelamentos realizados com maior antecedência garantem reembolsos maiores. Em casos de força maior ou problemas de saúde comprovados, buscamos sempre a melhor solução para o cliente junto aos fornecedores."
   },
   {
-    question: "Posso personalizar meu próprio roteiro?",
-    answer: "Com certeza! Somos especialistas em viagens personalizadas. Nossa equipe trabalhará com você para criar um roteiro que atenda a todos os seus desejos e necessidades específicos."
+    question: "As viagens possuem seguro viagem incluso?",
+    answer: "Sim! A segurança dos nossos viajantes é prioridade. Todos os nossos pacotes rodoviários e aéreos incluem seguro viagem com cobertura para acidentes e emergências médicas durante todo o período da expedição."
   },
   {
-    question: "Quais atividades estão disponíveis no glamping?",
-    answer: "Há muitas atividades para aproveitar, incluindo trilhas, sessões de observação de estrelas, aulas de ioga e passeios guiados pela natureza. Também temos áreas comuns para fogueiras e socialização."
+    question: "Viajar sozinho é seguro com a Paradise Turismo?",
+    answer: "Com certeza! Grande parte dos nossos viajantes embarca sozinho e acaba fazendo novas amizades durante a expedição. Nossos guias e nossa equipe garantem um ambiente acolhedor e seguro para todos."
+  },
+  {
+    question: "Crianças pagam valor integral?",
+    answer: "Crianças geralmente possuem descontos especiais que variam conforme a idade e o destino. Crianças de colo (até 5 anos incompletos) que viajam no colo não pagam na maioria dos nossos roteiros rodoviários."
   }
 ];
 
