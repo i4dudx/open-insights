@@ -24,6 +24,8 @@ import {
 } from "lucide-react";
 import { Link } from "react-router-dom";
 import { cn } from "@/lib/utils";
+import gallerySaoJoao from "@/assets/gallery-sao-joao.jpg";
+import galleryGaranhuns from "@/assets/gallery-garanhuns.jpg";
 import {
   Tooltip,
   TooltipContent,
