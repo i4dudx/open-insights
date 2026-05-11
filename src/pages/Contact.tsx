@@ -123,7 +123,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <h4 className="font-bold text-gray-900 mb-1">Horário de Atendimento</h4>
-                  <p className="text-gray-600">Segunda a Sexta: 09h às 18h<br />Sábado: 09h às 13h</p>
+                  <p className="text-gray-600">Segunda a Sexta: 09:00 às 12:00 e das 14:00 às 18:00 hrs<br />Sábado: 09:00 às 12:00 hrs<br />Domingo/Feriados: Fechado</p>
                 </div>
               </div>
             </div>
