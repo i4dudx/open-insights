@@ -260,7 +260,7 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
     setDurationFilter("all");
   };
 
-  const CustomDay = (props: DayProps) => {
+  const CustomDay = (props: any) => {
     const { date, displayMonth } = props;
     const dayRender = useDayRender(date, displayMonth, props);
     
@@ -291,12 +291,13 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
           <Tooltip>
             <TooltipTrigger asChild>
               <div className="flex items-center justify-center w-full h-full relative">
+                {/* Visual indicator of itinerary */}
                 <div className="absolute inset-1 bg-paradise-orange/10 rounded-full" />
                 <div className="absolute bottom-1 left-1/2 -translate-x-1/2 w-1 h-1 bg-paradise-orange rounded-full" />
                 {dayElement}
               </div>
             </TooltipTrigger>
-            <TooltipContent className="bg-white border-slate-100 text-slate-900 font-medium">
+            <TooltipContent className="bg-white border-slate-100 text-slate-900 font-medium z-[100]">
               <p>{itineraryOnDay.titulo}</p>
               <p className="text-[10px] text-slate-500 uppercase tracking-widest mt-1">Disponível para reserva</p>
             </TooltipContent>
