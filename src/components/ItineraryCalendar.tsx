@@ -321,8 +321,22 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
                         day_disabled: "text-slate-300 opacity-40 cursor-not-allowed",
                         day_range_start: "rounded-l-full",
                         day_range_end: "rounded-r-full",
+                        nav_button: "h-10 w-10 bg-white shadow-md border border-slate-100 hover:bg-slate-50 hover:text-paradise-blue transition-all opacity-100",
+                        nav_button_previous: "absolute left-1",
+                        nav_button_next: "absolute right-1",
+                        caption_label: "text-base font-bold text-slate-800",
                       }}
                     />
+                    <div className="flex items-center justify-center gap-6 mt-4 pt-4 border-t border-slate-100">
+                      <div className="flex items-center gap-2">
+                        <div className="w-3 h-3 rounded-full bg-paradise-orange shadow-sm shadow-paradise-orange/30"></div>
+                        <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">Roteiros Disponíveis</span>
+                      </div>
+                      <div className="flex items-center gap-2">
+                        <div className="w-3 h-3 rounded-full bg-paradise-blue shadow-sm shadow-paradise-blue/30"></div>
+                        <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">Data Selecionada</span>
+                      </div>
+                    </div>
                   </div>
 
                   <div className="space-y-4 pt-4 border-t border-slate-100">
