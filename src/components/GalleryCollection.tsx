@@ -83,7 +83,7 @@ export const GalleryCollection = () => {
             {/* Top Image */}
             <div className="h-1/2 overflow-hidden relative">
               <img
-                src="https://images.unsplash.com/photo-1589903308904-1010c2294adc?auto=format&fit=crop&q=80"
+                src={gallerySaoJoao}
                 alt="São João da Paraíba"
                 className="w-full h-full object-cover"
               />
