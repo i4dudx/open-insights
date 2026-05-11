@@ -9,7 +9,7 @@ const packages = [
   {
     id: 1,
     country: "Campina Grande, PB",
-    image: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&q=80&w=800",
+    image: gallerySaoJoao,
     title: "São João na Paraíba Ano VII",
     pax: 40,
     time: "5 Dias",
