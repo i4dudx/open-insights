@@ -3,6 +3,7 @@ import aboutGroup2 from "@/assets/about-group-2.jpg";
 import aboutGroup3 from "@/assets/about-group-3.jpg";
 import aboutGroup4 from "@/assets/about-group-4.jpg";
 import galleryChile from "@/assets/gallery-chile.jpg";
+import gallerySaoJoao from "@/assets/gallery-sao-joao.jpg";
 
 export const GalleryCollection = () => {
   return (
@@ -82,7 +83,7 @@ export const GalleryCollection = () => {
             {/* Top Image */}
             <div className="h-1/2 overflow-hidden relative">
               <img
-                src="https://images.unsplash.com/photo-1589903308904-1010c2294adc?auto=format&fit=crop&q=80"
+                src={gallerySaoJoao}
                 alt="São João da Paraíba"
                 className="w-full h-full object-cover"
               />
