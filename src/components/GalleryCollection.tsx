@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import aboutGroup2 from "@/assets/about-group-2.jpg";
 import aboutGroup3 from "@/assets/about-group-3.jpg";
 import aboutGroup4 from "@/assets/about-group-4.jpg";
+import galleryChile from "@/assets/gallery-chile.jpg";
 
 export const GalleryCollection = () => {
   return (
@@ -138,13 +139,16 @@ export const GalleryCollection = () => {
               initial={{ opacity: 0, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.5, delay: 0.3 }}
-              className="rounded-2xl overflow-hidden h-[172px]"
+              className="rounded-2xl overflow-hidden h-[172px] relative group"
             >
               <img
-                src="https://images.unsplash.com/photo-1587595431973-160d0d94add1?auto=format&fit=crop&q=80"
-                alt="Chapada Diamantina"
-                className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
+                src={galleryChile}
+                alt="Chile"
+                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
               />
+              <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                <span className="text-white font-bold text-lg">Chile</span>
+              </div>
             </motion.div>
           </div>
         </div>
