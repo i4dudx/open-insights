@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { Logo } from "@/components/Logo";
+import { ArrowRight, Plane, Globe, Star, Users, MapPin } from "lucide-react";
 
 const DestinationsLandingPage = () => {
   const regions = [
