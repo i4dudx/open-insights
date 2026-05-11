@@ -83,14 +83,14 @@ export const GalleryCollection = () => {
             <div className="h-1/2 overflow-hidden relative">
               <img
                 src="https://images.unsplash.com/photo-1589903308904-1010c2294adc?auto=format&fit=crop&q=80"
-                alt="Fernando de Noronha"
+                alt="São João da Paraíba"
                 className="w-full h-full object-cover"
               />
               {/* Overlay Text */}
               <div className="absolute inset-0 flex items-center justify-center">
                 <div className="border-2 border-dashed border-white/60 p-6 md:p-8 backdrop-blur-sm">
                   <span className="text-white text-2xl md:text-3xl font-black tracking-tighter">
-                    VIVA O PARAÍSO
+                    SÃO JOÃO DA PARAÍBA
                   </span>
                 </div>
               </div>
