@@ -111,8 +111,8 @@ const Contact = () => {
                 <div>
                   <h4 className="font-bold text-gray-900 mb-1">Endereço</h4>
                   <p className="text-gray-600 text-sm leading-relaxed">
-                    Rua Professor Silvio Rabelo 1115 – Candeias<br />
-                    Jaboatão dos Guararapes - PE
+                    Av. Barreto de Menezes 809<br />
+                    Jaboatão dos Guararapes - PE, 54410-100
                   </p>
                 </div>
               </div>
@@ -198,13 +198,17 @@ const Contact = () => {
       </section>
 
       {/* Map Placeholder */}
-      <section className="h-[400px] bg-gray-100 relative grayscale hover:grayscale-0 transition-all duration-700">
-        <div className="absolute inset-0 flex items-center justify-center bg-gray-200">
-          <div className="text-center">
-            <MapPin size={48} className="text-primary mx-auto mb-4 opacity-30" />
-            <p className="text-gray-400 font-medium tracking-widest uppercase text-xs">Jaboatão dos Guararapes - Pernambuco</p>
-          </div>
-        </div>
+      <section className="h-[450px] relative overflow-hidden">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3949.12461877651!2d-34.935104!3d-8.190184!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7ab1ef3500000001%3A0xc3f58a36c867201b!2sAv.%20Barreto%20de%20Menezes%2C%20809%20-%20Piedade%2C%20Jaboat%C3%A3o%20dos%20Guararapes%20-%20PE%2C%2054410-100!5e0!3m2!1spt-BR!2sbr!4v1715432000000!5m2!1spt-BR!2sbr"
+          width="100%"
+          height="100%"
+          style={{ border: 0 }}
+          allowFullScreen
+          loading="lazy"
+          referrerPolicy="no-referrer-when-downgrade"
+          className="grayscale hover:grayscale-0 transition-all duration-700"
+        />
       </section>
 
       <Footer />
