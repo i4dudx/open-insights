@@ -1,4 +1,7 @@
 import { motion } from "framer-motion";
+import aboutGroup2 from "@/assets/about-group-2.jpg";
+import aboutGroup3 from "@/assets/about-group-3.jpg";
+import aboutGroup4 from "@/assets/about-group-4.jpg";
 
 export const GalleryCollection = () => {
   return (
@@ -43,8 +46,8 @@ export const GalleryCollection = () => {
               className="rounded-2xl overflow-hidden h-64"
             >
               <img
-                src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&q=80"
-                alt="Rio de Janeiro"
+                src={aboutGroup2}
+                alt="Grupo de viajantes Paradise"
                 className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
               />
             </motion.div>
@@ -55,8 +58,8 @@ export const GalleryCollection = () => {
               className="rounded-2xl overflow-hidden h-64"
             >
               <img
-                src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&q=80"
-                alt="Serra Gaúcha"
+                src={aboutGroup3}
+                alt="Momentos Paradise"
                 className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
               />
             </motion.div>
@@ -117,8 +120,8 @@ export const GalleryCollection = () => {
               className="rounded-2xl overflow-hidden h-[360px]"
             >
               <img
-                src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80"
-                alt="Jericoacoara"
+                src={aboutGroup4}
+                alt="Expedição Paradise"
                 className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
               />
             </motion.div>
