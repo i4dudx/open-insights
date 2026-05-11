@@ -43,25 +43,31 @@ export const GalleryCollection = () => {
               initial={{ opacity: 0, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.5 }}
-              className="rounded-2xl overflow-hidden h-64"
+              className="rounded-2xl overflow-hidden h-64 relative group"
             >
               <img
                 src={aboutGroup2}
-                alt="Grupo de viajantes Paradise"
-                className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
+                alt="Brejo da Madre de Deus"
+                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
               />
+              <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                <span className="text-white font-bold text-lg">Brejo da Madre de Deus</span>
+              </div>
             </motion.div>
             <motion.div
               initial={{ opacity: 0, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.5, delay: 0.1 }}
-              className="rounded-2xl overflow-hidden h-64"
+              className="rounded-2xl overflow-hidden h-64 relative group"
             >
               <img
                 src={aboutGroup3}
-                alt="Momentos Paradise"
-                className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
+                alt="João Pessoa"
+                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
               />
+              <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                <span className="text-white font-bold text-lg">João Pessoa</span>
+              </div>
             </motion.div>
           </div>
 
@@ -117,13 +123,16 @@ export const GalleryCollection = () => {
               initial={{ opacity: 0, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.5, delay: 0.2 }}
-              className="rounded-2xl overflow-hidden h-[360px]"
+              className="rounded-2xl overflow-hidden h-[360px] relative group"
             >
               <img
                 src={aboutGroup4}
-                alt="Expedição Paradise"
-                className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
+                alt="Festival de Inverno de Garanhuns"
+                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
               />
+              <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                <span className="text-white font-bold text-lg">Festival de Inverno de Garanhuns</span>
+              </div>
             </motion.div>
             <motion.div
               initial={{ opacity: 0, scale: 0.95 }}
