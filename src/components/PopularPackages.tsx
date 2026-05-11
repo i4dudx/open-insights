@@ -1,6 +1,7 @@
 import { MapPin, Users, Clock, Phone, ArrowRight, Star } from "lucide-react";
 import gallerySaoJoao from "@/assets/gallery-sao-joao.jpg";
 import galleryGaranhuns from "@/assets/gallery-garanhuns.jpg";
+import galleryTriunfo from "@/assets/gallery-triunfo.jpg";
 import { motion } from "framer-motion";
 import { Button } from "./ui/button";
 import { Link } from "react-router-dom";
@@ -29,7 +30,7 @@ const packages = [
   {
     id: 3,
     country: "Triunfo, PE",
-    image: "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&q=80&w=800",
+    image: galleryTriunfo,
     title: "Triunfo",
     pax: 40,
     time: "3 Dias",
