@@ -4,7 +4,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { ptBR } from "date-fns/locale";
-import { DateRange } from "react-day-picker";
+import { DateRange, DayProps, useDayRender } from "react-day-picker";
 import { 
   format, 
   parseISO, 
@@ -24,6 +24,12 @@ import {
 } from "lucide-react";
 import { Link } from "react-router-dom";
 import { cn } from "@/lib/utils";
+import {
+  Tooltip,
+  TooltipContent,
+  TooltipProvider,
+  TooltipTrigger,
+} from "@/components/ui/tooltip";
 
 interface Itinerary {
   id: number;
@@ -254,6 +260,55 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
     setDurationFilter("all");
   };
 
+  const CustomDay = (props: any) => {
+    const { date, displayMonth } = props;
+    const dayRender = useDayRender(date, displayMonth, props);
+    
+    if (dayRender.isHidden) return null;
+
+    const itineraryOnDay = itineraries.find(item => {
+      const start = parseISO(item.inicio);
+      const end = parseISO(item.fim);
+      return (isAfter(date, start) || isSameDay(date, start)) && 
+             (isBefore(date, end) || isSameDay(date, end));
+    });
+
+    const dayElement = (
+      <button
+        {...dayRender.buttonProps}
+        className={cn(
+          dayRender.buttonProps.className,
+          itineraryOnDay && "relative font-bold text-paradise-blue"
+        )}
+      >
+        {date.getDate()}
+      </button>
+    );
+
+    if (itineraryOnDay) {
+      return (
+        <TooltipProvider>
+          <Tooltip>
+            <TooltipTrigger asChild>
+              <div className="flex items-center justify-center w-full h-full relative">
+                {/* Visual indicator of itinerary */}
+                <div className="absolute inset-1 bg-paradise-orange/10 rounded-full" />
+                <div className="absolute bottom-1 left-1/2 -translate-x-1/2 w-1 h-1 bg-paradise-orange rounded-full" />
+                {dayElement}
+              </div>
+            </TooltipTrigger>
+            <TooltipContent className="bg-white border-slate-100 text-slate-900 font-medium z-[100]">
+              <p>{itineraryOnDay.titulo}</p>
+              <p className="text-[10px] text-slate-500 uppercase tracking-widest mt-1">Disponível para reserva</p>
+            </TooltipContent>
+          </Tooltip>
+        </TooltipProvider>
+      );
+    }
+
+    return dayElement;
+  };
+
   return (
     <section id="calendar" className="py-24 bg-paradise-blue relative overflow-hidden text-white">
       {/* Background patterns */}
@@ -321,6 +376,9 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
                         day_disabled: "text-slate-300 opacity-40 cursor-not-allowed",
                         day_range_start: "rounded-l-full",
                         day_range_end: "rounded-r-full",
+                      }}
+                      components={{
+                        Day: CustomDay
                       }}
                     />
                   </div>
