@@ -3,6 +3,7 @@ import aboutGroup2 from "@/assets/about-group-2.jpg";
 import aboutGroup3 from "@/assets/about-group-3.jpg";
 import aboutGroup4 from "@/assets/about-group-4.jpg";
 import galleryChile from "@/assets/gallery-chile.jpg";
+import gallerySaoJoao from "@/assets/gallery-sao-joao.jpg";
 
 export const GalleryCollection = () => {
   return (
