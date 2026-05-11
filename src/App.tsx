@@ -9,7 +9,7 @@ import BlogArchive from "./pages/BlogArchive.tsx";
 import BlogPost from "./pages/BlogPost.tsx";
 import NotFound from "./pages/NotFound.tsx";
 import DestinationDetail from "./pages/DestinationDetail.tsx";
-import DestinationLandingPage from "./pages/DestinationLandingPage.tsx";
+import DestinationsLandingPage from "./pages/DestinationsLandingPage.tsx";
 import Itineraries from "./pages/Itineraries.tsx";
 import Testimonials from "./pages/Testimonials.tsx";
 import Contact from "./pages/Contact.tsx";
@@ -31,7 +31,7 @@ const App = () => (
           <Route path="/blog/:id" element={<BlogPost />} />
           <Route path="/destinos/:slug" element={<DestinationDetail />} />
           <Route path="/expedicao/:slug" element={<DestinationDetail />} />
-          <Route path="/destinos" element={<DestinationLandingPage />} />
+          <Route path="/destinos" element={<DestinationsLandingPage />} />
           <Route path="/roteiros" element={<Itineraries />} />
           <Route path="/depoimentos" element={<Testimonials />} />
           <Route path="/contato" element={<Contact />} />

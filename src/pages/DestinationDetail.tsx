@@ -7,6 +7,87 @@ import { Textarea } from "@/components/ui/textarea";
 
 const destinations = [
   {
+    slug: "sao-joao-paraiba",
+    title: "São João na Paraíba Ano VII",
+    heroImage: "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&q=80&w=2000",
+    content: "O Maior São João do Mundo em Campina Grande é uma experiência inigualável de cultura, música e gastronomia nordestina. Durante o mês de junho, a cidade se transforma no epicentro da cultura popular brasileira.",
+    sections: [
+      {
+        subtitle: "Parque do Povo",
+        text: "O coração da festa, onde as quadrilhas se apresentam e os grandes shows acontecem. Uma infraestrutura completa para receber turistas de todo o Brasil."
+      },
+      {
+        subtitle: "Tradição e Forró",
+        text: "Do forró pé-de-serra às grandes produções, a música não para. Venha vivenciar a energia contagiante das festas juninas paraibanas."
+      }
+    ],
+    highlights: [
+      { label: "Data", value: "Junho" },
+      { label: "Local", value: "Campina Grande, PB" },
+      { label: "Atrações", value: "Shows, Quadrilhas, Comidas Típicas" },
+      { label: "Experiência", value: "Cultural e Gastronômica" }
+    ],
+    gallery: [
+      "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&q=80&w=800",
+      "https://images.unsplash.com/photo-1514525253344-f814d074e01b?auto=format&fit=crop&q=80&w=800",
+      "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&q=80&w=800"
+    ]
+  },
+  {
+    slug: "festival-inverno-garanhuns",
+    title: "Festival de Inverno de Garanhuns",
+    heroImage: "https://images.unsplash.com/photo-1514525253344-f814d074e01b?auto=format&fit=crop&q=80&w=2000",
+    content: "O Festival de Inverno de Garanhuns (FIG) é um dos maiores eventos multiculturais do Brasil, unindo música, artes cênicas, literatura e gastronomia no clima serrano de Pernambuco.",
+    sections: [
+      {
+        subtitle: "Clima de Montanha",
+        text: "Garanhuns, a Cidade das Flores, oferece um clima ameno e charmoso, ideal para apreciar as diversas manifestações artísticas do festival."
+      },
+      {
+        subtitle: "Castelos de Pesqueira",
+        text: "Nossa expedição inclui uma visita aos fascinantes Castelos de Pesqueira, uma joia arquitetônica e histórica no agreste pernambucano."
+      }
+    ],
+    highlights: [
+      { label: "Data", value: "Julho" },
+      { label: "Local", value: "Garanhuns, PE" },
+      { label: "Atividades", value: "Shows, Oficinas, Visitas Culturais" },
+      { label: "Duração", value: "2 Dias" }
+    ],
+    gallery: [
+      "https://images.unsplash.com/photo-1514525253344-f814d074e01b?auto=format&fit=crop&q=80&w=800",
+      "https://images.unsplash.com/photo-1459749411177-042180ce673c?auto=format&fit=crop&q=80&w=800",
+      "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&q=80&w=800"
+    ]
+  },
+  {
+    slug: "triunfo",
+    title: "Triunfo: O Oásis do Sertão",
+    heroImage: "https://images.unsplash.com/photo-1508739773434-c26b3d09e071?auto=format&fit=crop&q=80&w=2000",
+    content: "Localizada no ponto mais alto de Pernambuco, Triunfo encanta com seu clima serrano, arquitetura histórica e o famoso Lago João Barbosa Sitônio.",
+    sections: [
+      {
+        subtitle: "Teleférico e Paisagens",
+        text: "Desfrute de vistas panorâmicas da cidade e das montanhas através do teleférico que cruza o centro histórico."
+      },
+      {
+        subtitle: "Cultura e História",
+        text: "O Cine Teatro Guarany e os casarões antigos contam a história de uma das cidades mais charmosas do Nordeste."
+      }
+    ],
+    highlights: [
+      { label: "Altitude", value: "1.010 metros" },
+      { label: "Local", value: "Sertão do Pajeú, PE" },
+      { label: "Atrações", value: "Teleférico, Cine Guarany, Pico do Papagaio" },
+      { label: "Clima", value: "Serrano (Média 18°C)" }
+    ],
+    gallery: [
+      "https://images.unsplash.com/photo-1508739773434-c26b3d09e071?auto=format&fit=crop&q=80&w=800",
+      "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=800",
+      "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&q=80&w=800"
+    ]
+  },
+  {
     slug: "fernando-de-noronha",
     title: "Descubra Fernando de Noronha",
     heroImage: "https://images.unsplash.com/photo-1589903308904-1010c2294adc?auto=format&fit=crop&q=80&w=2000",
@@ -46,7 +127,19 @@ const otherDestinations = [
 
 const DestinationDetail = () => {
   const { slug } = useParams();
-  const destination = destinations.find(d => d.slug === slug) || destinations[0];
+  const destination = destinations.find(d => d.slug === slug);
+
+  if (!destination) {
+    return (
+      <div className="min-h-screen flex flex-col items-center justify-center bg-background text-foreground p-4">
+        <h2 className="text-3xl font-serif mb-4">Destino não encontrado</h2>
+        <p className="text-muted-foreground mb-8 text-center max-w-md">Desculpe, não conseguimos encontrar as informações para este destino específico.</p>
+        <Link to="/">
+          <Button className="bg-primary text-white">Voltar para Início</Button>
+        </Link>
+      </div>
+    );
+  }
 
   return (
     <div className="min-h-screen bg-background text-foreground">
