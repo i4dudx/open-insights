@@ -1,9 +1,9 @@
 import { motion } from "framer-motion";
 import aboutGroup2 from "@/assets/about-group-2.jpg";
 import aboutGroup3 from "@/assets/about-group-3.jpg";
-import aboutGroup4 from "@/assets/about-group-4.jpg";
 import galleryChile from "@/assets/gallery-chile.jpg";
 import gallerySaoJoao from "@/assets/gallery-sao-joao.jpg";
+import galleryGaranhuns from "@/assets/gallery-garanhuns.jpg";
 
 export const GalleryCollection = () => {
   return (
@@ -128,7 +128,7 @@ export const GalleryCollection = () => {
               className="rounded-2xl overflow-hidden h-[360px] relative group"
             >
               <img
-                src={aboutGroup4}
+                src={galleryGaranhuns}
                 alt="Festival de Inverno de Garanhuns"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
               />
