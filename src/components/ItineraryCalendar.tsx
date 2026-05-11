@@ -62,7 +62,7 @@ const itineraries: Itinerary[] = [
     "fim": "2026-07-19",
     "duracao": 2,
     "slug": "festival-garanhuns",
-    "imagem": "https://images.unsplash.com/photo-1601581875309-fafbf2d3ed3a?auto=format&fit=crop&q=80&w=800",
+    "imagem": galleryGaranhuns,
     "local": "Garanhuns, PE"
   },
   {
