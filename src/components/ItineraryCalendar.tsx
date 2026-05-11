@@ -307,16 +307,20 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
                       onMonthChange={setMonth}
                       locale={ptBR}
                       className="rounded-xl"
+                      disabled={{ before: new Date() }}
                       modifiers={{
                         event: eventDays,
                       }}
                       modifiersClassNames={{
-                        event: "relative after:absolute after:bottom-1 after:left-1/2 after:-translate-x-1/2 after:w-1 after:h-1 after:bg-paradise-orange after:rounded-full font-bold text-paradise-blue"
+                        event: "relative before:absolute before:inset-1 before:bg-paradise-orange/10 before:rounded-full after:absolute after:bottom-1 after:left-1/2 after:-translate-x-1/2 after:w-1 after:h-1 after:bg-paradise-orange after:rounded-full font-bold text-paradise-blue"
                       }}
                       classNames={{
-                        day_selected: "bg-paradise-blue text-white hover:bg-paradise-blue hover:text-white focus:bg-paradise-blue focus:text-white",
-                        day_range_middle: "bg-paradise-blue/10 text-paradise-blue",
-                        day_today: "border border-paradise-blue/30 text-paradise-blue",
+                        day_selected: "bg-paradise-blue text-white hover:bg-paradise-blue hover:text-white focus:bg-paradise-blue focus:text-white !rounded-full transition-all duration-300 transform scale-110 shadow-lg shadow-paradise-blue/30",
+                        day_range_middle: "bg-paradise-blue/10 text-paradise-blue !rounded-none",
+                        day_today: "border-2 border-paradise-blue/30 text-paradise-blue font-black",
+                        day_disabled: "text-slate-300 opacity-40 cursor-not-allowed",
+                        day_range_start: "rounded-l-full",
+                        day_range_end: "rounded-r-full",
                       }}
                     />
                   </div>
