@@ -1,4 +1,6 @@
 import { MapPin, Users, Clock, Phone, ArrowRight, Star } from "lucide-react";
+import gallerySaoJoao from "@/assets/gallery-sao-joao.jpg";
+import galleryGaranhuns from "@/assets/gallery-garanhuns.jpg";
 import { motion } from "framer-motion";
 import { Button } from "./ui/button";
 import { Link } from "react-router-dom";
@@ -7,7 +9,7 @@ const packages = [
   {
     id: 1,
     country: "Campina Grande, PB",
-    image: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&q=80&w=800",
+    image: gallerySaoJoao,
     title: "São João na Paraíba Ano VII",
     pax: 40,
     time: "5 Dias",
@@ -17,7 +19,7 @@ const packages = [
   {
     id: 2,
     country: "Garanhuns, PE",
-    image: "https://images.unsplash.com/photo-1601581875309-fafbf2d3ed3a?auto=format&fit=crop&q=80&w=800",
+    image: galleryGaranhuns,
     title: "Festival de Inverno de Garanhuns + Castelos de Pesqueira",
     pax: 44,
     time: "2 Dias",

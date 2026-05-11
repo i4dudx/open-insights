@@ -24,6 +24,8 @@ import {
 } from "lucide-react";
 import { Link } from "react-router-dom";
 import { cn } from "@/lib/utils";
+import gallerySaoJoao from "@/assets/gallery-sao-joao.jpg";
+import galleryGaranhuns from "@/assets/gallery-garanhuns.jpg";
 import {
   Tooltip,
   TooltipContent,
@@ -50,7 +52,7 @@ const itineraries: Itinerary[] = [
     "fim": "2026-06-24",
     "duracao": 5,
     "slug": "sao-joao-paraiba",
-    "imagem": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&q=80&w=800",
+    "imagem": gallerySaoJoao,
     "local": "Campina Grande, PB"
   },
   {
@@ -60,7 +62,7 @@ const itineraries: Itinerary[] = [
     "fim": "2026-07-19",
     "duracao": 2,
     "slug": "festival-garanhuns",
-    "imagem": "https://images.unsplash.com/photo-1601581875309-fafbf2d3ed3a?auto=format&fit=crop&q=80&w=800",
+    "imagem": galleryGaranhuns,
     "local": "Garanhuns, PE"
   },
   {
