@@ -70,7 +70,7 @@ const Index = () => {
         >
           <div className="flex flex-col gap-6 text-center">
             {["Início", "Sobre Nós", "Destinos", "Blog", "Contato"].map((item) => {
-              const to = item === "Sobre Nós" ? "/about" : item === "Blog" ? "/blog" : item === "Contato" ? "/contato" : "/";
+              const to = item === "Sobre Nós" ? "/about" : item === "Blog" ? "/blog" : item === "Contato" ? "/contato" : item === "Destinos" ? "/destinos" : "/";
               return <Link key={item} to={to} className="text-white text-lg font-semibold uppercase tracking-wider">{item}</Link>
             })}
             <Button 
