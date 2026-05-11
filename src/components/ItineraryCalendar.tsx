@@ -73,7 +73,7 @@ const itineraries: Itinerary[] = [
     "fim": "2026-08-30",
     "duracao": 3,
     "slug": "triunfo",
-    "imagem": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&q=80&w=800",
+    "imagem": galleryTriunfo,
     "local": "Triunfo, PE"
   },
   {
