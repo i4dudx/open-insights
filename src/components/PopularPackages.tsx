@@ -154,9 +154,11 @@ export const PopularPackages = () => {
             
             <span className="text-foreground/30 font-bold">OU</span>
             
-            <Button className="bg-secondary hover:bg-secondary/90 text-white font-bold px-8 py-6 rounded-md shadow-xl uppercase tracking-wider">
-              MAIS DESTINOS
-            </Button>
+            <Link to="/destinos">
+              <Button className="bg-secondary hover:bg-secondary/90 text-white font-bold px-8 py-6 rounded-md shadow-xl uppercase tracking-wider">
+                MAIS DESTINOS
+              </Button>
+            </Link>
           </div>
         </motion.div>
       </div>
