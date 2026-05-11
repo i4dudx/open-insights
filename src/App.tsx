@@ -9,7 +9,7 @@ import BlogArchive from "./pages/BlogArchive.tsx";
 import BlogPost from "./pages/BlogPost.tsx";
 import NotFound from "./pages/NotFound.tsx";
 import DestinationDetail from "./pages/DestinationDetail.tsx";
-import DestinationLandingPage from "./pages/DestinationLandingPage.tsx";
+import DestinationsLandingPage from "./pages/DestinationsLandingPage.tsx";
 import Itineraries from "./pages/Itineraries.tsx";
 import Testimonials from "./pages/Testimonials.tsx";
 import Contact from "./pages/Contact.tsx";
