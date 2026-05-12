@@ -58,29 +58,32 @@ const DestinationsLandingPage = () => {
         </div>
       </section>
 
-      {/* Regions Gallery */}
       <section className="max-w-[1400px] mx-auto px-6 py-20">
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6">
-          {regions.map((region, idx) => (
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+          {destinations.map((dest, idx) => (
             <motion.div
               key={idx}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: idx * 0.1 }}
-              className="flex flex-col items-center text-center"
+              className="flex flex-col items-center text-center group"
             >
-              <div className="w-full aspect-[3/4] rounded-[2rem] overflow-hidden mb-4 shadow-lg">
-                <img
-                  src={region.image}
-                  alt={region.name}
-                  className="w-full h-full object-cover transition-transform hover:scale-110 duration-500"
-                />
-              </div>
-              <h3 className="text-sm font-bold text-[#FF7F50] mb-1">{region.name}</h3>
-              <p className="text-[11px] text-gray-500 leading-snug whitespace-pre-line">
-                {region.subtitle}
-              </p>
+              <Link to={`/destino/${dest.slug}`} className="w-full">
+                <div className="w-full aspect-[3/4] rounded-[2rem] overflow-hidden mb-4 shadow-lg">
+                  <img
+                    src={dest.image}
+                    alt={dest.name}
+                    className="w-full h-full object-cover transition-transform group-hover:scale-110 duration-500"
+                  />
+                </div>
+                <h3 className="text-sm font-bold text-[#FF7F50] mb-1 group-hover:text-[#FF6347] transition-colors line-clamp-2 px-4">
+                  {dest.name}
+                </h3>
+                <p className="text-[11px] text-gray-500 leading-snug whitespace-pre-line">
+                  {dest.subtitle}
+                </p>
+              </Link>
             </motion.div>
           ))}
         </div>
