@@ -2,35 +2,15 @@ import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { Logo } from "@/components/Logo";
+import { destinationsData } from "@/data/destinationsData";
 
 const DestinationsLandingPage = () => {
-  const regions = [
-    {
-      name: "Océan Atlantique",
-      subtitle: "Guadeloupe Guyane Martinique\nSaint-Pierre-et-Miquelon",
-      image: "https://images.unsplash.com/photo-1505228395891-9a51e7e86bf6?auto=format&fit=crop&q=80&w=800",
-    },
-    {
-      name: "Océan Indien",
-      subtitle: "Mayotte\nLa Réunion",
-      image: "https://images.unsplash.com/photo-1516912481808-3406841bd33c?auto=format&fit=crop&q=80&w=800",
-    },
-    {
-      name: "Océan Pacifique",
-      subtitle: "Nouvelle-Calédonie Polynésie\nfrançaise Wallis-et-Futuna",
-      image: "https://images.unsplash.com/photo-1540202404-1b927e27fa8b?auto=format&fit=crop&q=80&w=800",
-    },
-    {
-      name: "Caraïbes",
-      subtitle: "Saint-Barthélemy\nSaint-Martin",
-      image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=800",
-    },
-    {
-      name: "Terres australes",
-      subtitle: "Archipel des Crozet, des\nKerguelen, Terres Adélie, etc.",
-      image: "https://images.unsplash.com/photo-1483347756197-71ef80e95f73?auto=format&fit=crop&q=80&w=800",
-    },
-  ];
+  const destinations = destinationsData.map(dest => ({
+    name: dest.title,
+    subtitle: dest.date,
+    image: dest.heroImage,
+    slug: dest.slug
+  }));
 
   return (
     <div className="min-h-screen bg-white font-sans text-[#1A1A1A]">
