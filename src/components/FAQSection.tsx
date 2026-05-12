@@ -77,7 +77,7 @@ export const FAQSection = () => {
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-16 lg:mb-20">
           <div className="max-w-2xl text-center lg:text-left">
             <h2 className="text-[#020617] text-4xl lg:text-6xl font-serif leading-tight">
-              Perguntas que você nos envia com mais frequência
+              Perguntas que recebemos frequentemente
             </h2>
           </div>
           <div className="flex flex-col items-center lg:items-end gap-6">
