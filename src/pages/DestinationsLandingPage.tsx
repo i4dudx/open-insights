@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { Logo } from "@/components/Logo";
+import destinosHero from "@/assets/destinos-hero.png";
 import { Footer } from "@/components/Footer";
 import { destinationsData } from "@/data/destinationsData";
 import { ChevronLeft, ChevronRight } from "lucide-react";
@@ -46,8 +47,8 @@ const DestinationsLandingPage = () => {
       {/* Hero Banner */}
       <section className="relative h-[85vh] w-full overflow-hidden">
         <img
-          src="https://images.unsplash.com/photo-1436491865332-7a61a109c0f2?auto=format&fit=crop&q=80&w=2000"
-          alt="Avião sobre litoral tropical"
+          src={destinosHero}
+          alt="Avião sobre ilha tropical"
           className="absolute inset-0 w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black/20" />
