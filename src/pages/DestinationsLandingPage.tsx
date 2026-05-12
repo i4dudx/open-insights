@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { Logo } from "@/components/Logo";
+import { Footer } from "@/components/Footer";
 import { destinationsData } from "@/data/destinationsData";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useRef } from "react";
