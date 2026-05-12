@@ -48,7 +48,7 @@ interface Itinerary {
 const itineraries: Itinerary[] = [
   {
     "id": 1,
-    "titulo": "São João na Paraíba Ano VII",
+    "titulo": "São João na Paraíba Ano VIII",
     "inicio": "2026-06-20",
     "fim": "2026-06-24",
     "duracao": 5,
