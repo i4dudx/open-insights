@@ -186,23 +186,30 @@ const About = () => {
             </div>
 
             <div className="space-y-6">
-              <h3 className="text-3xl font-serif font-bold text-foreground">Nossa Equipe e Diferenciais</h3>
-              <ul className="space-y-4">
-                {[
-                  "Agentes especialistas em montagem de pacotes consultivos.",
-                  "Guias qualificados e cadastrados nos órgãos competentes.",
-                  "Investimento em jovens talentos de instituições pernambucanas.",
-                  "Curadoria de roteiros exclusivos com atenção aos detalhes.",
-                  "Atendimento pós-venda estruturado para total satisfação."
-                ].map((item, index) => (
-                  <li key={index} className="flex items-start gap-4">
-                    <div className="bg-secondary/10 rounded-full p-1 mt-1">
-                      <CheckCircle2 size={18} className="text-secondary" />
-                    </div>
-                    <span className="text-slate-700 font-medium">{item}</span>
-                  </li>
-                ))}
-              </ul>
+              <h3 className="text-3xl font-serif font-bold text-foreground">Nossos Serviços e Diferenciais</h3>
+              <p className="text-slate-600 text-lg leading-relaxed">
+                A Paradise Turismo trabalha com excursões aéreas e rodoviárias, oferecendo total assistência ao passageiro.
+              </p>
+              <div className="bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                <h4 className="font-bold text-foreground mb-4">Nossos pacotes incluem:</h4>
+                <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-3">
+                  {[
+                    "Passeios, eventos e atividades exclusivas",
+                    "Hospedagem em hotéis de categoria turística",
+                    "Transportes aéreos ou Terrestres climatizados",
+                    "Acompanhamento com Guias especializados",
+                    "Serviço de bordo",
+                    "Seguro Viagem",
+                    "Brinde viagem",
+                    "Total assistência ao passageiro"
+                  ].map((item, index) => (
+                    <li key={index} className="flex items-center gap-3">
+                      <CheckCircle2 size={16} className="text-secondary shrink-0" />
+                      <span className="text-slate-700 text-sm font-medium">{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </div>
 
             <div className="pt-4">
