@@ -42,7 +42,7 @@ const DestinationsLandingPage = () => {
             animate={{ opacity: 1, y: 0 }}
             className="text-5xl md:text-7xl font-serif text-white mb-4"
           >
-            Outre-mer Tourisme
+            Paradise Turismo
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -50,10 +50,10 @@ const DestinationsLandingPage = () => {
             transition={{ delay: 0.2 }}
             className="text-base md:text-lg text-white font-light mb-8 tracking-wide"
           >
-            Le premier guide dédié aux territoires d'outre-mer
+            O melhor guia para os destinos mais exclusivos do Nordeste
           </motion.p>
           <Button className="bg-[#FF7F50] hover:bg-[#FF6347] text-white rounded-md px-8 py-6 text-xs font-bold tracking-[0.2em] uppercase shadow-xl">
-            EN SAVOIR PLUS
+            SAIBA MAIS
           </Button>
         </div>
       </section>
