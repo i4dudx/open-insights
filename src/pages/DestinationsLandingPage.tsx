@@ -18,7 +18,7 @@ const DestinationsLandingPage = () => {
       <nav className="flex items-center justify-center py-6 px-12 border-b border-gray-100">
         <div className="flex items-center gap-12 text-sm font-medium uppercase tracking-widest text-gray-600">
           <Link to="/" className="hover:text-[#FF7F50] transition-colors">Home</Link>
-          <Link to="/destinos" className="hover:text-[#FF7F50] transition-colors">Territories</Link>
+          <Link to="/destinos" className="hover:text-[#FF7F50] transition-colors">Destinos</Link>
           <div className="mx-4 scale-75">
             <Logo />
           </div>
