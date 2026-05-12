@@ -82,7 +82,7 @@ const itineraries: Itinerary[] = [
     "inicio": "2026-09-05",
     "fim": "2026-09-07",
     "duracao": 3,
-    "slug": "areia-campina",
+    "slug": "areia-campina-cabaceiras-boqueirao",
     "imagem": "https://images.unsplash.com/photo-1628155930542-3c7a64e2c833?auto=format&fit=crop&q=80&w=800",
     "local": "Paraíba"
   },
