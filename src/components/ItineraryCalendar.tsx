@@ -106,7 +106,7 @@ const itineraries: Itinerary[] = [
     "fim": "2026-10-18",
     "duracao": 3,
     "slug": "taquaritinga",
-    "imagem": "https://images.unsplash.com/photo-1516528387618-afa90b13e000?auto=format&fit=crop&q=80&w=800",
+    "imagem": galleryTaquaritinga,
     "local": "Taquaritinga, PE"
   },
   {
