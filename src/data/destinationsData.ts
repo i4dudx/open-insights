@@ -7,6 +7,7 @@ import gallerySaoJoao from "@/assets/gallery-sao-joao.jpg";
 import galleryGaranhuns from "@/assets/gallery-garanhuns.jpg";
 import galleryTriunfo from "@/assets/gallery-triunfo.jpg";
 import galleryBoqueirao from "@/assets/gallery-boqueirao.jpg";
+import gallerySaire from "@/assets/gallery-saire.jpg";
 
 export interface DestinationContent {
   slug: string;
