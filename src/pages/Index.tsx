@@ -8,7 +8,7 @@ import { PopularPackages } from "@/components/PopularPackages";
 import { ItineraryCalendar } from "@/components/ItineraryCalendar";
 import { TravelHero } from "@/components/TravelHero";
 import { TripSearch } from "@/components/TripSearch";
-import { TourCategories } from "@/components/TourCategories";
+
 import { GalleryCollection } from "@/components/GalleryCollection";
 import { TestimonialsSection } from "@/components/TestimonialsSection";
 import { Footer } from "@/components/Footer";
@@ -92,7 +92,7 @@ const Index = () => {
       {/* Itinerary Calendar Section */}
       <ItineraryCalendar limit={3} />
 
-      <TourCategories />
+      
       <GalleryCollection />
       <TestimonialsSection />
       <RecentBlogs />
