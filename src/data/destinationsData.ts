@@ -8,6 +8,7 @@ import galleryGaranhuns from "@/assets/gallery-garanhuns.jpg";
 import galleryTriunfo from "@/assets/gallery-triunfo.jpg";
 import galleryBoqueirao from "@/assets/gallery-boqueirao.jpg";
 import gallerySaire from "@/assets/gallery-saire.jpg";
+import galleryTaquaritinga from "@/assets/gallery-taquaritinga.jpg";
 
 export interface DestinationContent {
   slug: string;
@@ -93,10 +94,10 @@ export const destinationsData: DestinationContent[] = [
     date: "16 a 18/10/2026",
     description: "A capital do café e das flores. Sinta o clima das montanhas e a hospitalidade serrana.",
     history: "Taquaritinga do Norte é o destino para quem busca tranquilidade e ar puro. O café cultivado na sombra e a arquitetura charmosa da cidade compõem um cenário perfeito para desconectar e relaxar.",
-    heroImage: "https://images.unsplash.com/photo-1516528387618-afa90b13e000?auto=format&fit=crop&q=80&w=2000",
+    heroImage: galleryTaquaritinga,
     highlights: ["Rota do Café Sombreado", "Mirantes da Serra", "Clima de Montanha", "Hospitalidade em Pousadas de Charme"],
     gallery: [
-      "https://images.unsplash.com/photo-1516528387618-afa90b13e000?auto=format&fit=crop&q=80&w=800",
+      galleryTaquaritinga,
       "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
       "https://images.unsplash.com/photo-1628155930542-3c7a64e2c833?auto=format&fit=crop&q=80&w=800"
     ]
