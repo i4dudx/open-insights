@@ -153,6 +153,8 @@ export const VirtualAssistant = () => {
             </div>
           </motion.div>
         )}
+      </AnimatePresence>
+
       <AnimatePresence>
         {!isOpen && showTooltip && (
           <motion.div
