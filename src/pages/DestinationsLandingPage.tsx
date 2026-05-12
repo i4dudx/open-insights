@@ -209,7 +209,7 @@ const DestinationsLandingPage = () => {
 
           <p className="text-gray-600 leading-relaxed text-sm">
             Planeje suas próximas férias com a Paradise e explore o São João na Paraíba, 
-            o Festival de Inverno de Garanhuns, Triunfo, Areia, São Miguel do Gostoso e muito mais:{" "}
+            o Festival de Inverno de Garanhuns, Triunfo, Areia, Campina Grande, Cabaceiras, Boqueirão, São Miguel do Gostoso e muito mais:{" "}
             <strong>Sua agência especializada em experiências autênticas e roteiros exclusivos.</strong>
           </p>
 
