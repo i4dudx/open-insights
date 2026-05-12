@@ -28,6 +28,7 @@ import gallerySaoJoao from "@/assets/gallery-sao-joao.jpg";
 import galleryGaranhuns from "@/assets/gallery-garanhuns.jpg";
 import galleryTriunfo from "@/assets/gallery-triunfo.jpg";
 import galleryBoqueirao from "@/assets/gallery-boqueirao.jpg";
+import gallerySaire from "@/assets/gallery-saire.jpg";
 import {
   Tooltip,
   TooltipContent,
@@ -94,7 +95,7 @@ const itineraries: Itinerary[] = [
     "fim": "2026-09-19",
     "duracao": 1,
     "slug": "saire-camocim",
-    "imagem": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "imagem": gallerySaire,
     "local": "Sairé, PE"
   },
   {
