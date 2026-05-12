@@ -58,8 +58,8 @@ export const destinationsData: DestinationContent[] = [
     ]
   },
   {
-    slug: "areia-campina-cabaceiras",
-    title: "Areia, Campina Grande e Cabaceiras",
+    slug: "areia-campina-cabaceiras-boqueirao",
+    title: "Areia, Campina Grande, Cabaceiras e Boqueirão",
     date: "05 a 07/09/2026",
     description: "A Roliúde Nordestina. Dos engenhos históricos de Areia aos lajedos cinematográficos de Cabaceiras.",
     history: "Este roteiro celebra a identidade paraibana. Da umidade fértil da Serra da Borborema em Areia, terra de grandes escritores e engenhos, ao cenário árido e cinematográfico de Cabaceiras, onde o Lajedo do Pai Mateus guarda segredos milenares.",
