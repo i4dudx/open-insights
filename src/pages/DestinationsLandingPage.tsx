@@ -59,16 +59,16 @@ const DestinationsLandingPage = () => {
       </section>
 
       {/* Destinations Gallery */}
-      <section className="max-w-[1400px] mx-auto px-6 py-20">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+      <section className="max-w-[1400px] mx-auto px-6 py-20 overflow-hidden">
+        <div className="flex gap-6 overflow-x-auto pb-8 snap-x no-scrollbar">
           {destinations.map((dest, idx) => (
             <motion.div
               key={idx}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
+              initial={{ opacity: 0, x: 20 }}
+              whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ delay: idx * 0.1 }}
-              className="flex flex-col items-center text-center group"
+              className="flex-none w-[280px] sm:w-[320px] lg:w-[calc(20%-20px)] flex flex-col items-center text-center group snap-start"
             >
               <Link to={`/destinos/${dest.slug}`} className="w-full">
                 <div className="w-full aspect-[3/4] rounded-[2rem] overflow-hidden mb-4 shadow-lg">
