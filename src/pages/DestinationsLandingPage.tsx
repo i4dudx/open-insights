@@ -70,7 +70,7 @@ const DestinationsLandingPage = () => {
               transition={{ delay: idx * 0.1 }}
               className="flex flex-col items-center text-center group"
             >
-              <Link to={`/destino/${dest.slug}`} className="w-full">
+              <Link to={`/destinos/${dest.slug}`} className="w-full">
                 <div className="w-full aspect-[3/4] rounded-[2rem] overflow-hidden mb-4 shadow-lg">
                   <img
                     src={dest.image}
