@@ -12,6 +12,7 @@ interface Message {
 
 export const VirtualAssistant = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const [showTooltip, setShowTooltip] = useState(true);
   const [message, setMessage] = useState("");
   const [messages, setMessages] = useState<Message[]>([
     {
