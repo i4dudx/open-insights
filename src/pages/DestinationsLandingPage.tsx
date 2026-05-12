@@ -220,8 +220,8 @@ const DestinationsLandingPage = () => {
         </div>
       </section>
 
-      {/* Footer / CTA Section */}
-      <footer className="relative bg-gradient-to-r from-[#7DD3D8] to-[#5BC0BE] py-24 px-6 overflow-hidden">
+      {/* Pre-footer CTA Section */}
+      <section className="relative bg-gradient-to-r from-[#7DD3D8] to-[#5BC0BE] py-24 px-6 overflow-hidden">
         <div className="max-w-[1400px] mx-auto flex flex-col lg:flex-row items-center justify-between gap-12 relative z-10">
           <div className="max-w-2xl space-y-6 text-center lg:text-left">
             <h2 className="text-4xl md:text-6xl font-bold text-white uppercase tracking-tight leading-[0.95]">
@@ -249,7 +249,9 @@ const DestinationsLandingPage = () => {
             />
           </motion.div>
         </div>
-      </footer>
+      </section>
+
+      <Footer />
     </div>
   );
 };
