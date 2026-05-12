@@ -34,7 +34,7 @@ const DestinationsLandingPage = () => {
       <nav className="fixed top-0 left-0 right-0 z-[100] bg-white/95 backdrop-blur-md border-b border-gray-100 px-6 py-4 lg:px-12 lg:py-6">
         <div className="max-w-[1400px] mx-auto flex items-center justify-between">
           <div className="hidden lg:flex items-center gap-12 text-sm font-medium uppercase tracking-widest text-gray-600">
-            <Link to="/" className="hover:text-[#FF7F50] transition-colors">Home</Link>
+            <Link to="/" className="hover:text-[#FF7F50] transition-colors">Início</Link>
             <Link to="/destinos" className="hover:text-[#FF7F50] transition-colors">Destinos</Link>
           </div>
           
@@ -43,9 +43,9 @@ const DestinationsLandingPage = () => {
           </div>
 
           <div className="hidden lg:flex items-center gap-12 text-sm font-medium uppercase tracking-widest text-gray-600">
-            <Link to="/about" className="hover:text-[#FF7F50] transition-colors">About</Link>
+            <Link to="/about" className="hover:text-[#FF7F50] transition-colors">Sobre</Link>
             <Link to="/blog" className="hover:text-[#FF7F50] transition-colors">Blog</Link>
-            <Link to="/contato" className="hover:text-[#FF7F50] transition-colors">Contact</Link>
+            <Link to="/contato" className="hover:text-[#FF7F50] transition-colors">Contato</Link>
           </div>
 
           {/* Mobile Menu Button */}
@@ -65,11 +65,11 @@ const DestinationsLandingPage = () => {
             className="absolute top-full left-0 right-0 bg-white border-b border-gray-100 shadow-xl p-8 lg:hidden"
           >
             <div className="flex flex-col gap-6 text-center text-sm font-bold uppercase tracking-[0.2em]">
-              <Link to="/" className="text-gray-800 hover:text-[#FF7F50]" onClick={() => setIsMenuOpen(false)}>Home</Link>
+              <Link to="/" className="text-gray-800 hover:text-[#FF7F50]" onClick={() => setIsMenuOpen(false)}>Início</Link>
               <Link to="/destinos" className="text-[#FF7F50]" onClick={() => setIsMenuOpen(false)}>Destinos</Link>
-              <Link to="/about" className="text-gray-800 hover:text-[#FF7F50]" onClick={() => setIsMenuOpen(false)}>About</Link>
+              <Link to="/about" className="text-gray-800 hover:text-[#FF7F50]" onClick={() => setIsMenuOpen(false)}>Sobre</Link>
               <Link to="/blog" className="text-gray-800 hover:text-[#FF7F50]" onClick={() => setIsMenuOpen(false)}>Blog</Link>
-              <Link to="/contato" className="text-gray-800 hover:text-[#FF7F50]" onClick={() => setIsMenuOpen(false)}>Contact</Link>
+              <Link to="/contato" className="text-gray-800 hover:text-[#FF7F50]" onClick={() => setIsMenuOpen(false)}>Contato</Link>
             </div>
           </motion.div>
         )}
