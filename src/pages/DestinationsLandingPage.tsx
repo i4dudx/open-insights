@@ -220,36 +220,8 @@ const DestinationsLandingPage = () => {
         </div>
       </section>
 
-      {/* Pre-footer CTA Section */}
-      <section className="relative bg-gradient-to-r from-[#7DD3D8] to-[#5BC0BE] py-24 px-6 overflow-hidden">
-        <div className="max-w-[1400px] mx-auto flex flex-col lg:flex-row items-center justify-between gap-12 relative z-10">
-          <div className="max-w-2xl space-y-6 text-center lg:text-left">
-            <h2 className="text-4xl md:text-6xl font-bold text-white uppercase tracking-tight leading-[0.95]">
-              AUMENTE SUA VISIBILIDADE
-            </h2>
-            <p className="text-base text-white/90 max-w-lg mx-auto lg:mx-0 font-light">
-              Junte-se à nossa rede de parceiros e apresente seu estabelecimento para milhares 
-              de viajantes apaixonados pelas belezas do Brasil.
-            </p>
-            <Button className="bg-[#FF7F50] hover:bg-[#FF6347] text-white rounded-md px-10 py-6 text-xs font-bold tracking-[0.2em] uppercase shadow-2xl">
-              QUERO SER PARCEIRO
-            </Button>
-          </div>
+      {/* Pre-footer CTA Section removed */}
 
-          <motion.div
-            initial={{ rotate: -10, scale: 0.9 }}
-            whileInView={{ rotate: 0, scale: 1 }}
-            transition={{ duration: 1, type: "spring" }}
-            className="relative"
-          >
-            <img
-              src="https://images.unsplash.com/photo-1546548970-71785318a17b?auto=format&fit=crop&q=80&w=600"
-              alt="Coco e hibisco"
-              className="w-full max-w-sm drop-shadow-[0_35px_35px_rgba(0,0,0,0.3)] rounded-3xl"
-            />
-          </motion.div>
-        </div>
-      </section>
 
       <Footer />
     </div>
