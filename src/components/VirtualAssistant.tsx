@@ -153,12 +153,36 @@ export const VirtualAssistant = () => {
             </div>
           </motion.div>
         )}
+      <AnimatePresence>
+        {!isOpen && showTooltip && (
+          <motion.div
+            initial={{ opacity: 0, x: 20 }}
+            animate={{ opacity: 1, x: 0 }}
+            exit={{ opacity: 0, x: 20 }}
+            className="absolute right-20 bottom-2 bg-white text-gray-800 px-4 py-2 rounded-xl shadow-lg border border-gray-100 whitespace-nowrap hidden sm:block"
+          >
+            <div className="text-sm font-medium">Como posso ajudar você?</div>
+            <div className="absolute right-[-6px] top-1/2 -translate-y-1/2 w-3 h-3 bg-white rotate-45 border-r border-t border-gray-100" />
+            <button 
+              onClick={(e) => {
+                e.stopPropagation();
+                setShowTooltip(false);
+              }}
+              className="absolute -top-2 -left-2 bg-gray-200 text-gray-500 rounded-full p-0.5 hover:bg-gray-300 transition-colors"
+            >
+              <X size={10} />
+            </button>
+          </motion.div>
+        )}
       </AnimatePresence>
 
       <motion.button
         whileHover={{ scale: 1.05 }}
         whileTap={{ scale: 0.95 }}
-        onClick={() => setIsOpen(!isOpen)}
+        onClick={() => {
+          setIsOpen(!isOpen);
+          setShowTooltip(false);
+        }}
         className="w-14 h-14 rounded-full bg-paradise-green text-white shadow-lg flex items-center justify-center hover:bg-paradise-green/90 transition-colors"
       >
         {isOpen ? <X size={28} /> : <Palmtree size={28} />}
