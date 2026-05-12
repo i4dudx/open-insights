@@ -3,14 +3,28 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { Logo } from "@/components/Logo";
 import { destinationsData } from "@/data/destinationsData";
+import { ChevronLeft, ChevronRight } from "lucide-react";
+import { useRef } from "react";
 
 const DestinationsLandingPage = () => {
+  const scrollRef = useRef<HTMLDivElement>(null);
+  
   const destinations = destinationsData.map(dest => ({
     name: dest.title,
     subtitle: dest.date,
     image: dest.heroImage,
     slug: dest.slug
   }));
+
+  const scroll = (direction: "left" | "right") => {
+    if (scrollRef.current) {
+      const scrollAmount = 400;
+      scrollRef.current.scrollBy({
+        left: direction === "left" ? -scrollAmount : scrollAmount,
+        behavior: "smooth",
+      });
+    }
+  };
 
   return (
     <div className="min-h-screen bg-white font-sans text-[#1A1A1A]">
@@ -59,8 +73,8 @@ const DestinationsLandingPage = () => {
       </section>
 
       {/* Destinations Gallery */}
-      <section className="max-w-[1400px] mx-auto px-6 py-20 overflow-hidden">
-        <div className="flex gap-6 overflow-x-auto pb-8 snap-x no-scrollbar">
+      <section className="max-w-[1400px] mx-auto px-6 py-20 overflow-hidden relative group/section">
+        <div className="flex gap-6 overflow-x-auto pb-8 snap-x no-scrollbar" ref={scrollRef}>
           {destinations.map((dest, idx) => (
             <motion.div
               key={idx}
@@ -88,6 +102,22 @@ const DestinationsLandingPage = () => {
             </motion.div>
           ))}
         </div>
+        
+        {/* Scroll Buttons */}
+        <button
+          onClick={() => scroll("left")}
+          className="absolute left-2 top-[40%] -translate-y-1/2 z-20 bg-white/80 hover:bg-white p-3 rounded-full shadow-lg transition-all opacity-0 group-hover/section:opacity-100 hidden md:flex items-center justify-center border border-gray-100"
+          aria-label="Scroll left"
+        >
+          <ChevronLeft className="w-6 h-6 text-[#FF7F50]" />
+        </button>
+        <button
+          onClick={() => scroll("right")}
+          className="absolute right-2 top-[40%] -translate-y-1/2 z-20 bg-white/80 hover:bg-white p-3 rounded-full shadow-lg transition-all opacity-0 group-hover/section:opacity-100 hidden md:flex items-center justify-center border border-gray-100"
+          aria-label="Scroll right"
+        >
+          <ChevronRight className="w-6 h-6 text-[#FF7F50]" />
+        </button>
       </section>
 
       {/* Info Section */}
