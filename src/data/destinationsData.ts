@@ -22,7 +22,7 @@ export const destinationsData: DestinationContent[] = [
     date: "20 a 24/06/2026",
     description: "Viva a 7ª edição da expedição que é referência em conforto no Maior São João do Mundo. Sinta o pulsar do triângulo no Parque do Povo com exclusividade VIP.",
     history: "Em sua sétima edição, nossa expedição para o São João de Campina Grande consolidou-se como a escolha premium para quem busca vivenciar a maior festa junina do mundo sem abrir mão do conforto. Desde a nossa primeira edição, buscamos os melhores acessos e as experiências mais autênticas da cultura paraibana.",
-    heroImage: saoJoao2,
+    heroImage: "https://id-preview--16d78a25-d014-42e4-bf67-463a90dc14d6.lovable.app/src/assets/gallery-sao-joao.jpg",
     highlights: ["Camarote Exclusivo no Parque do Povo", "Tour pelos Engenhos da Região", "Hospedagem de Alto Padrão", "Guia Especialista em Cultura Nordestina"],
     gallery: [saoJoao1, saoJoao2, saoJoao3, saoJoao4, saoJoao5]
   },
@@ -32,7 +32,7 @@ export const destinationsData: DestinationContent[] = [
     date: "18 a 19/07/2026",
     description: "Um refúgio europeu sob o céu do Nordeste. Noites de vinho em Garanhuns e a arquitetura mística dos Castelos de pedra.",
     history: "Garanhuns, conhecida como a Suíça Pernambucana, transforma-se durante o Festival de Inverno. Nossa curadoria une a efervescência cultural do FIG com o mistério e a beleza dos Castelos de Pesqueira, uma obra arquitetônica singular no coração do agreste.",
-    heroImage: "https://images.unsplash.com/photo-1601581875309-fafbf2d3ed3a?auto=format&fit=crop&q=80&w=2000",
+    heroImage: "https://id-preview--16d78a25-d014-42e4-bf67-463a90dc14d6.lovable.app/src/assets/gallery-garanhuns.jpg",
     highlights: ["Noite de Vinhos e Queijos", "Tour Guiado pelo Castelo de Pesqueira", "Acesso aos Melhores Shows do FIG", "City Tour nos Pontos Turísticos de Garanhuns"],
     gallery: [
       "https://images.unsplash.com/photo-1601581875309-fafbf2d3ed3a?auto=format&fit=crop&q=80&w=800",
@@ -46,7 +46,7 @@ export const destinationsData: DestinationContent[] = [
     date: "28 a 30/08/2026",
     description: "Oásis no Sertão. Contemple a vista do teleférico e o charme das pousadas históricas nesta cidade serrana inesquecível.",
     history: "Localizada no ponto mais alto de Pernambuco, Triunfo é um milagre verde em meio ao semiárido. O Cine Teatro Guarany e o teleférico são apenas o começo de uma jornada que mergulha na história do cangaço e na beleza das serras.",
-    heroImage: "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&q=80&w=2000",
+    heroImage: "https://id-preview--16d78a25-d014-42e4-bf67-463a90dc14d6.lovable.app/src/assets/gallery-triunfo.jpg",
     highlights: ["Passeio de Teleférico", "Visita ao Cine Teatro Guarany", "Culinária Serrana Premium", "Visita ao Pico do Papagaio"],
     gallery: [
       "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&q=80&w=800",
