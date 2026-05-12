@@ -9,8 +9,8 @@ const faqData = [
     answer: "Aceitamos diversas formas de pagamento para sua comodidade: PIX, cartões de crédito (com possibilidade de parcelamento em até 10x dependendo do pacote) e boleto bancário (sujeito a análise e antecedência da viagem)."
   },
   {
-    question: "O que está incluso nos pacotes de viagem?",
-    answer: "Geralmente, nossos pacotes incluem transporte premium (ônibus de turismo ou aéreo), hospedagem em hotéis selecionados, guias especializados e alguns passeios específicos. Itens como alimentação e entradas em atrativos variam conforme cada roteiro."
+    question: "O que os pacotes da Paradise incluem?",
+    answer: "Nossos pacotes são completos para sua tranquilidade e incluem: passeios e atividades exclusivas, hospedagem em hotéis de categoria turística, transporte aéreo ou terrestre climatizado, acompanhamento de guias especializados, serviço de bordo, seguro viagem, brinde exclusivo e assistência total ao passageiro durante toda a jornada."
   },
   {
     question: "Como funciona a política de cancelamento?",
