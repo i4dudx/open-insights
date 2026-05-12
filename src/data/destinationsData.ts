@@ -7,6 +7,7 @@ import gallerySaoJoao from "@/assets/gallery-sao-joao.jpg";
 import galleryGaranhuns from "@/assets/gallery-garanhuns.jpg";
 import galleryTriunfo from "@/assets/gallery-triunfo.jpg";
 import galleryBoqueirao from "@/assets/gallery-boqueirao.jpg";
+import gallerySaire from "@/assets/gallery-saire.jpg";
 
 export interface DestinationContent {
   slug: string;
@@ -78,10 +79,10 @@ export const destinationsData: DestinationContent[] = [
     date: "19/09/2026",
     description: "Bate e volta premium. Uma imersão na cultura e nos sabores do Agreste.",
     history: "Sairé e Camocim de São Félix guardam a essência da produção rural do Agreste. Neste roteiro de um dia, conectamos nossos viajantes com a produção de flores e frutas, finalizando com a gastronomia típica da região.",
-    heroImage: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=2000",
+    heroImage: gallerySaire,
     highlights: ["Visita a Produtores de Flores", "Gastronomia Típica", "Tour Rural Guiado", "Experiência de Café da Manhã Regional"],
     gallery: [
-      "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+      gallerySaire,
       "https://images.unsplash.com/photo-1516528387618-afa90b13e000?auto=format&fit=crop&q=80&w=800",
       "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&q=80&w=800"
     ]
