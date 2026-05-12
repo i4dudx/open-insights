@@ -5,11 +5,12 @@ import { Logo } from "@/components/Logo";
 import destinosHero from "@/assets/destinos-hero.png";
 import { Footer } from "@/components/Footer";
 import { destinationsData } from "@/data/destinationsData";
-import { ChevronLeft, ChevronRight } from "lucide-react";
-import { useRef } from "react";
+import { ChevronLeft, ChevronRight, Menu, X } from "lucide-react";
+import { useRef, useState } from "react";
 
 const DestinationsLandingPage = () => {
   const scrollRef = useRef<HTMLDivElement>(null);
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
   
   const destinations = destinationsData.map(dest => ({
     name: dest.title,
@@ -30,22 +31,52 @@ const DestinationsLandingPage = () => {
 
   return (
     <div className="min-h-screen bg-white font-sans text-[#1A1A1A]">
-      {/* Navigation */}
-      <nav className="flex items-center justify-center py-6 px-12 border-b border-gray-100">
-        <div className="flex items-center gap-12 text-sm font-medium uppercase tracking-widest text-gray-600">
-          <Link to="/" className="hover:text-[#FF7F50] transition-colors">Home</Link>
-          <Link to="/destinos" className="hover:text-[#FF7F50] transition-colors">Destinos</Link>
-          <div className="mx-4 scale-75">
+      <nav className="fixed top-0 left-0 right-0 z-[100] bg-white/95 backdrop-blur-md border-b border-gray-100 px-6 py-4 lg:px-12 lg:py-6">
+        <div className="max-w-[1400px] mx-auto flex items-center justify-between">
+          <div className="hidden lg:flex items-center gap-12 text-sm font-medium uppercase tracking-widest text-gray-600">
+            <Link to="/" className="hover:text-[#FF7F50] transition-colors">Home</Link>
+            <Link to="/destinos" className="hover:text-[#FF7F50] transition-colors">Destinos</Link>
+          </div>
+          
+          <div className="scale-75 lg:scale-100">
             <Logo />
           </div>
-          <Link to="/about" className="hover:text-[#FF7F50] transition-colors">About</Link>
-          <Link to="/blog" className="hover:text-[#FF7F50] transition-colors">Blog</Link>
-          <Link to="/contato" className="hover:text-[#FF7F50] transition-colors">Contact</Link>
+
+          <div className="hidden lg:flex items-center gap-12 text-sm font-medium uppercase tracking-widest text-gray-600">
+            <Link to="/about" className="hover:text-[#FF7F50] transition-colors">About</Link>
+            <Link to="/blog" className="hover:text-[#FF7F50] transition-colors">Blog</Link>
+            <Link to="/contato" className="hover:text-[#FF7F50] transition-colors">Contact</Link>
+          </div>
+
+          {/* Mobile Menu Button */}
+          <button 
+            className="lg:hidden p-2 text-gray-600"
+            onClick={() => setIsMenuOpen(!isMenuOpen)}
+          >
+            {isMenuOpen ? <X size={28} /> : <Menu size={28} />}
+          </button>
         </div>
+
+        {/* Mobile Navigation Overlay */}
+        {isMenuOpen && (
+          <motion.div
+            initial={{ opacity: 0, y: -20 }}
+            animate={{ opacity: 1, y: 0 }}
+            className="absolute top-full left-0 right-0 bg-white border-b border-gray-100 shadow-xl p-8 lg:hidden"
+          >
+            <div className="flex flex-col gap-6 text-center text-sm font-bold uppercase tracking-[0.2em]">
+              <Link to="/" className="text-gray-800 hover:text-[#FF7F50]" onClick={() => setIsMenuOpen(false)}>Home</Link>
+              <Link to="/destinos" className="text-[#FF7F50]" onClick={() => setIsMenuOpen(false)}>Destinos</Link>
+              <Link to="/about" className="text-gray-800 hover:text-[#FF7F50]" onClick={() => setIsMenuOpen(false)}>About</Link>
+              <Link to="/blog" className="text-gray-800 hover:text-[#FF7F50]" onClick={() => setIsMenuOpen(false)}>Blog</Link>
+              <Link to="/contato" className="text-gray-800 hover:text-[#FF7F50]" onClick={() => setIsMenuOpen(false)}>Contact</Link>
+            </div>
+          </motion.div>
+        )}
       </nav>
 
       {/* Hero Banner */}
-      <section className="relative h-[85vh] w-full overflow-hidden">
+      <section className="relative h-[85vh] w-full overflow-hidden pt-20 lg:pt-0">
         <img
           src={destinosHero}
           alt="Avião sobre ilha tropical"
