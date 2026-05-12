@@ -6,6 +6,7 @@ import saoJoao5 from "@/assets/sao-joao-5.png";
 import gallerySaoJoao from "@/assets/gallery-sao-joao.jpg";
 import galleryGaranhuns from "@/assets/gallery-garanhuns.jpg";
 import galleryTriunfo from "@/assets/gallery-triunfo.jpg";
+import galleryBoqueirao from "@/assets/gallery-boqueirao.jpg";
 
 export interface DestinationContent {
   slug: string;
@@ -63,10 +64,10 @@ export const destinationsData: DestinationContent[] = [
     date: "05 a 07/09/2026",
     description: "A Roliúde Nordestina. Dos engenhos históricos de Areia aos lajedos cinematográficos de Cabaceiras.",
     history: "Este roteiro celebra a identidade paraibana. Da umidade fértil da Serra da Borborema em Areia, terra de grandes escritores e engenhos, ao cenário árido e cinematográfico de Cabaceiras, onde o Lajedo do Pai Mateus guarda segredos milenares.",
-    heroImage: "https://images.unsplash.com/photo-1628155930542-3c7a64e2c833?auto=format&fit=crop&q=80&w=2000",
+    heroImage: galleryBoqueirao,
     highlights: ["Lajedo do Pai Mateus em Cabaceiras", "Degustação em Engenhos de Areia", "Cenários de 'O Auto da Compadecida'", "City Tour Histórico"],
     gallery: [
-      "https://images.unsplash.com/photo-1628155930542-3c7a64e2c833?auto=format&fit=crop&q=80&w=800",
+      galleryBoqueirao,
       "https://images.unsplash.com/photo-1563823214126-6466f28242a8?auto=format&fit=crop&q=80&w=800",
       "https://images.unsplash.com/photo-1509315811347-67fd033d41cb?auto=format&fit=crop&q=80&w=800"
     ]
