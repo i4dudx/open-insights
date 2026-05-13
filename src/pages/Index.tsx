@@ -28,7 +28,7 @@ const Index = () => {
 
         {/* Desktop Menu - Pill */}
         <div className="hidden lg:flex items-center gap-8 bg-black/40 backdrop-blur-xl shadow-sm border border-white/10 rounded-full px-10 py-4">
-          <a href="#home" className="text-primary text-sm font-bold tracking-wider uppercase">Início</a>
+          <Link to="/" className="text-primary text-sm font-bold tracking-wider uppercase">Início</Link>
           <Link to="/about" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Sobre Nós</Link>
           <Link to="/destinos" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</Link>
           <a href="#calendar" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Calendário</a>
