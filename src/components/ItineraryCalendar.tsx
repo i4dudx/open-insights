@@ -18,6 +18,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { 
   Calendar as CalendarIcon, 
   Clock, 
+  MessageSquare,
   MapPin,
   Search,
   ArrowRight
@@ -317,12 +318,13 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
   };
 
   return (
-    <section id="calendar" className="py-24 bg-paradise-blue relative overflow-hidden text-white">
-      {/* Background patterns */}
-      <div className="absolute top-0 left-0 w-full h-full opacity-[0.03] pointer-events-none">
-        <div className="absolute top-0 right-0 w-1/3 h-1/3 bg-paradise-blue rounded-full blur-[120px]" />
-        <div className="absolute bottom-0 left-0 w-1/4 h-1/4 bg-paradise-orange rounded-full blur-[100px]" />
-      </div>
+    <section 
+      id="calendar" 
+      className="py-24 relative overflow-hidden text-white bg-cover bg-center bg-no-repeat"
+      style={{ backgroundImage: `url(${calendarBgParadise})` }}
+    >
+      {/* Dark overlay for legibility */}
+      <div className="absolute inset-0 bg-gradient-to-b from-slate-950/85 via-slate-900/75 to-slate-950/90 pointer-events-none" />
 
       <div className="container mx-auto px-4 relative z-10">
         <div className="text-center mb-16">
