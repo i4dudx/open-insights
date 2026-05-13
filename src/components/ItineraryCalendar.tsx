@@ -18,10 +18,11 @@ import { motion, AnimatePresence } from "framer-motion";
 import { 
   Calendar as CalendarIcon, 
   Clock, 
-  MessageSquare, 
   MapPin,
-  Search
+  Search,
+  ArrowRight
 } from "lucide-react";
+import calendarBgParadise from "@/assets/calendar-bg-paradise.jpg";
 import { Link } from "react-router-dom";
 import { cn } from "@/lib/utils";
 import gallerySaoJoao from "@/assets/gallery-sao-joao.jpg";
