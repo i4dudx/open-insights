@@ -328,13 +328,16 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
 
       <div className="container mx-auto px-4 relative z-10">
         <div className="text-center mb-16">
-          <Badge className="mb-4 px-4 py-1.5 bg-white/10 text-white border border-white/20 text-xs font-bold uppercase tracking-widest backdrop-blur-sm">
+          <Button 
+            variant="outline" 
+            className="mb-6 px-6 py-2 bg-transparent text-white border-white/30 text-xs font-bold uppercase tracking-[0.2em] hover:bg-white/10 hover:border-white/50 transition-all rounded-full h-auto pointer-events-none"
+          >
             Planeje sua Viagem
-          </Badge>
-          <h2 className="text-4xl lg:text-5xl font-serif font-bold text-white mb-6 tracking-tight leading-tight">
-            Calendário de <span className="text-paradise-orange-light">Roteiros 2026/27</span>
+          </Button>
+          <h2 className="text-4xl lg:text-6xl font-sans font-medium text-white mb-6 tracking-tight leading-tight">
+            Calendário de <span className="font-serif italic text-[#D4AF37] drop-shadow-sm">Roteiros</span> 2026/27
           </h2>
-          <p className="text-blue-50 max-w-2xl mx-auto text-lg">
+          <p className="text-white/80 max-w-2xl mx-auto text-lg font-light leading-relaxed">
             Descubra as melhores experiências em cada temporada. Selecione uma data e embarque no paraíso.
           </p>
         </div>
