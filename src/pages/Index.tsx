@@ -31,7 +31,7 @@ const Index = () => {
           <Link to="/" className="text-primary text-sm font-bold tracking-wider uppercase">Início</Link>
           <Link to="/about" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Sobre Nós</Link>
           <Link to="/destinos" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</Link>
-          <a href="#itineraries" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Calendário</a>
+          <a href="#calendar" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Calendário</a>
           <Link to="/blog" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Blog</Link>
           <Link to="/contato" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Contato</Link>
         </div>
