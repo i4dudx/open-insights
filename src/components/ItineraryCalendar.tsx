@@ -18,6 +18,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { 
   Calendar as CalendarIcon, 
   Clock, 
+  MessageSquare,
   MapPin,
   Search,
   ArrowRight
