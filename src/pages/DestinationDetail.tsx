@@ -173,14 +173,14 @@ const DestinationDetail = () => {
       </nav>
 
       {/* Hero Section */}
-      <section className="relative h-[90vh] min-h-[600px] flex items-center overflow-hidden">
+      <section className="relative h-screen flex items-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img 
             src={destination.heroImage} 
             alt={destination.title}
             className="w-full h-full object-cover scale-105"
           />
-          <div className="absolute inset-0 bg-black/50" />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/20 to-transparent" />
         </div>
         
         <div className="container relative z-10 mx-auto px-6">
@@ -203,13 +203,13 @@ const DestinationDetail = () => {
             <div className="flex flex-wrap gap-4">
               <Button 
                 onClick={handleWhatsApp}
-                className="bg-gradient-to-r from-blue-600 to-cyan-500 text-white rounded-full px-10 py-7 text-lg font-bold shadow-xl shadow-blue-500/20 hover:scale-105 transition-all border-none"
+                className="bg-gradient-to-r from-cyan-400 to-blue-600 text-white rounded-full px-10 py-7 text-lg font-bold shadow-xl shadow-blue-500/20 hover:scale-105 transition-all border-none"
               >
                 Quero meu roteiro
               </Button>
               <Button 
                 variant="outline"
-                className="bg-white/10 backdrop-blur-md border-white/30 text-white rounded-full px-10 py-7 text-lg font-bold hover:bg-white/20"
+                className="bg-white/10 backdrop-blur-md border border-white/40 text-white rounded-full px-10 py-7 text-lg font-bold hover:bg-white/20 transition-all"
                 onClick={() => document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })}
               >
                 Explorar Roteiro
