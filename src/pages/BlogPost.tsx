@@ -101,6 +101,53 @@ const BLOG_POSTS_DATA: Record<string, any> = {
         text: "Ao final da viagem, o grupo retornou com a certeza de que essa experiência foi muito mais do que uma simples excursão; foi uma verdadeira jornada de autodescoberta e conexão. As memórias criadas, as amizades formadas e as emoções vividas ficarão eternamente guardadas em seus corações. Sem dúvida, uma viagem que será lembrada e recontada por muitos anos!"
       }
     ]
+  },
+  "3": {
+    id: 3,
+    title: "Excursão Aérea a Lisboa e Norte de Portugal: Uma Aventura Inesquecível!",
+    category: "Internacional",
+    date: "13 a 20.04.2019",
+    author: "Paradise Turismo",
+    featuredImage: "https://images.unsplash.com/photo-1555881400-74d7acaacd8b?q=80&w=2000&auto=format&fit=crop",
+    gallery: [
+      "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1543349689-9a4d426bee8e?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1534351590666-13e3e96b5017?q=80&w=1000&auto=format&fit=crop"
+    ],
+    content: [
+      {
+        type: "p",
+        text: "No dia 13 de abril de 2019, o grupo da Paradise Turismo embarcou em uma emocionante excursão aérea rumo a Lisboa, dando início a uma jornada repleta de descobertas e encantos. A expectativa estava no ar, com sorrisos e conversas animadas enquanto a aeronave decolava. O destino? Um circuito por algumas das cidades mais icônicas de Portugal: Fátima, Coimbra, Porto, Braga, Guimarães, Aveiro e Óbidos."
+      },
+      {
+        type: "p",
+        text: "Durante a viagem, cada cidade revelou seu charme único. Em Lisboa, as ruas de paralelepípedo e os azulejos coloridos contaram histórias antigas, enquanto a visita ao Santuário de Fátima trouxe momentos de reflexão e espiritualidade. Coimbra encantou com sua rica tradição universitária, e o Porto, com seu famoso vinho e as vistas deslumbrantes do Rio Douro, fez o coração de todos pulsar mais forte. Braga e Guimarães proporcionaram um mergulho na história, enquanto Aveiro, conhecida como a \"Veneza de Portugal\", impressionou com seus canais pitorescos e a gastronomia deliciosa, como os ovos moles. Óbidos, com suas muralhas medievais, fez todos se sentirem parte de um conto de fadas."
+      },
+      {
+        type: "p",
+        text: "As emoções foram intensas. Cada novo destino trouxe risadas, surpresas e momentos de pura alegria. A conexão entre os membros do grupo se fortaleceram, criando laços que vão além da viagem. Os olhares admirados diante das belezas naturais e arquitetônicas foram acompanhados de conversas profundas, compartilhando sonhos e experiências de vida."
+      },
+      {
+        type: "quote",
+        text: "A noite de fado em Lisboa tocou fundo no coração de todos, fazendo-nos sentir a alma portuguesa."
+      },
+      {
+        type: "h2",
+        text: "Curiosidades e Momentos Especiais"
+      },
+      {
+        type: "p",
+        text: "Curiosidades não faltam! Descobrimos que as famosas sardinhas assadas de Lisboa são uma tradição nas festas de Santo Antônio e que a Universidade de Coimbra é uma das mais antigas da Europa. Cada cidade tinha suas peculiaridades, como os coloridos barcos moliceiros de Aveiro e o famoso pastel de nata, que todos se deliciaram."
+      },
+      {
+        type: "p",
+        text: "Os momentos especiais foram muitos: desde as fotos em grupo em pontos turísticos icônicos até os jantares repletos de risadas e histórias compartilhadas. Um dos destaques foi a noite de fado em Lisboa, onde a música tradicional tocou fundo no coração de todos, fazendo-nos sentir a alma portuguesa."
+      },
+      {
+        type: "p",
+        text: "Ao final da viagem, o grupo retornou com a certeza de que essa experiência foi muito mais do que uma simples excursão; foi uma verdadeira imersão na cultura, na história e na hospitalidade portuguesa. As memórias criadas, os laços formados e as emoções vividas ficarão para sempre guardados no coração de cada um. Uma viagem que, sem dúvida, será contada e recontada por muitos anos!"
+      }
+    ]
   }
 };
 
