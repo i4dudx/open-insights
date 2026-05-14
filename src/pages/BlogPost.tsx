@@ -7,61 +7,78 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Footer } from "@/components/Footer";
 
-const POST_DATA = {
-  id: 1,
-  title: "Explorando as Maravilhas de Bali",
-  category: "Viagem",
-  date: "15 de Maio de 2024",
-  author: "Alice Santos",
-  featuredImage: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=2000&auto=format&fit=crop",
-  gallery: [
-    "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?q=80&w=1000&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1559628233-eb1b1a45564b?q=80&w=1000&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1559628233-eb1b1a45564b?q=80&w=1000&auto=format&fit=crop"
-  ],
-  content: [
-    {
-      type: "h2",
-      text: "O Coração Cultural da Indonésia"
-    },
-    {
-      type: "p",
-      text: "Bali não é apenas um destino; é um estado de espírito, uma aspiração, um estado tropical de espírito. A rica cultura da ilha se manifesta em todos os níveis da vida, desde as oferendas de pétalas de flores encontradas em todos os lugares, até as procissões de moradores alegres em trajes tradicionais que fecham as estradas principais para cerimônias de templos."
-    },
-    {
-      type: "quote",
-      text: "Viajar para Bali é descobrir que o paraíso existe e está mais perto do que imaginamos. Cada templo conta uma história de séculos de devoção."
-    },
-    {
-      type: "h3",
-      text: "O que fazer em Ubud"
-    },
-    {
-      type: "p",
-      text: "Ubud é o centro cultural de Bali. Aqui você encontrará campos de arroz em tons de verde que desafiam a imaginação e templos antigos que parecem saídos de um filme de aventura."
-    },
-    {
-      type: "list",
-      title: "Dicas de Viagem:",
-      items: [
-        "Visite o Santuário da Floresta dos Macacos Sagrados logo cedo.",
-        "Explore os terraços de arroz de Tegalalang ao amanhecer.",
-        "Participe de uma aula de culinária local em uma vila tradicional.",
-        "Reserve um tempo para uma massagem balinesa autêntica."
-      ]
-    }
-  ]
+const BLOG_POSTS_DATA: Record<string, any> = {
+  "1": {
+    id: 1,
+    title: "São João da Paradise Turismo: Uma Festa Junina Inesquecível!",
+    category: "Evento",
+    date: "2026/2027",
+    author: "Paradise Turismo",
+    featuredImage: "https://images.unsplash.com/photo-1590480597474-9be467d93a0e?q=80&w=2000&auto=format&fit=crop",
+    gallery: [
+      "https://images.unsplash.com/photo-1506477331477-33d6d8b3dc85?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1582967788606-a171c1080cb0?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?q=80&w=1000&auto=format&fit=crop"
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Todo ano, a Paradise Turismo promove uma experiência única durante o São João, levando grupos de turistas a vivenciar o melhor das festas juninas nos estados da Paraíba e Pernambuco. Com uma programação cuidadosamente elaborada, alternamos os destinos, garantindo que cada ano seja uma nova aventura repleta de tradições e alegrias."
+      },
+      {
+        type: "p",
+        text: "Durante a viagem, mergulhamos na cultura local com forrós pé de serra animados por artistas regionais. As cidades do Brejo Paraibano, como Alagoa Grande, Areia, Bananeiras, Borborema e Campina Grande, recebem nossos turistas com suas festas vibrantes e acolhedoras. Em Pernambuco, Caruaru, Belo Jardim, Pesqueira e Arcoverde nos encantam com suas tradições e celebrações. Nossos passeios incluem visitas a fazendas, cachaçarias e deliciosas refeições em restaurantes típicos, sempre acompanhados de muito forró e animação."
+      },
+      {
+        type: "p",
+        text: "As sensações e emoções são intensas! A alegria contagiante das quadrilhas, os cheiros das comidas típicas e as conversas animadas criam um ambiente festivo e acolhedor. Cada risada compartilhada e cada dança no salão fortalecem os laços entre os participantes, fazendo com que todos se sintam parte de uma grande família."
+      },
+      {
+        type: "quote",
+        text: "O São João da nossa região não é apenas uma festa; é uma celebração da vida e da união."
+      },
+      {
+        type: "h2",
+        text: "Curiosidades e Tradições"
+      },
+      {
+        type: "p",
+        text: "Curiosidades não faltam! Muitos turistas ficam surpresos ao descobrir que o São João é uma das festas mais importantes da região, com tradições que remontam a antigas gerações. A gastronomia e as fogueiras acesas são apenas algumas das tradições que encantam a todos. Além disso, cada cidade tem suas peculiaridades, como as famosas comidas de milho e os enfeites coloridos que dão vida às ruas."
+      },
+      {
+        type: "p",
+        text: "Os momentos especiais são inesquecíveis: desde as danças em grupo nas festas até as fotos em frente aos atrativos, locais visitados e a animação de todos. Um dos destaques é o passeio na Jardineira do Forró e a grande festa no Forró de Zeza da Pá Virada, que leva os turistas a se divertirem com muita música e dança."
+      },
+      {
+        type: "p",
+        text: "Ao final da experiência, o grupo retorna com o coração cheio de alegria e as memórias de um São João autêntico e vibrante. A conexão com a cultura local e a sensação de pertencimento tornam essa viagem uma experiência única e transformadora. O São João da nossa região não é apenas uma festa; é uma celebração da vida e da união, e todos saem com a certeza de que querem repetir a dose no próximo ano!"
+      }
+    ]
+  }
+};
+
+const DEFAULT_POST = {
+  id: 0,
+  title: "Post não encontrado",
+  category: "Geral",
+  date: "",
+  author: "Paradise Turismo",
+  featuredImage: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=2000&auto=format&fit=crop",
+  gallery: [],
+  content: [{ type: "p", text: "O conteúdo solicitado não está disponível no momento." }]
 };
 
 const RECENT_POSTS = [
-  { id: 1, title: "Explorando as Maravilhas de Bali", date: "15 Mai, 2024", image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=200&auto=format&fit=crop" },
-  { id: 2, title: "Hiking nos Alpes Franceses", date: "12 Mai, 2024", image: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=200&auto=format&fit=crop" },
-  { id: 3, title: "As Melhores Praias de 2024", date: "10 Mai, 2024", image: "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?q=80&w=200&auto=format&fit=crop" },
+  { id: 1, title: "São João da Paradise Turismo", date: "2026/2027", image: "https://images.unsplash.com/photo-1590480597474-9be467d93a0e?q=80&w=200&auto=format&fit=crop" },
+  { id: 4, title: "Carnaval no Velho Chico", date: "Fev 2026", image: "https://images.unsplash.com/photo-1506477331477-33d6d8b3dc85?q=80&w=200&auto=format&fit=crop" },
+  { id: 9, title: "Natal Luz Gramado", date: "Nov 2025", image: "https://images.unsplash.com/photo-1517400508447-f8dd518b86db?q=80&w=200&auto=format&fit=crop" },
 ];
 
 const BlogPost = () => {
   const { id } = useParams();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+
+  const post = id ? (BLOG_POSTS_DATA[id] || DEFAULT_POST) : DEFAULT_POST;
 
   return (
     <div className="min-h-screen bg-background text-foreground font-sans selection:bg-primary selection:text-white">
@@ -72,11 +89,11 @@ const BlogPost = () => {
         <div className="hidden lg:flex items-center gap-8 bg-white/95 backdrop-blur-md border border-border/50 shadow-sm rounded-full px-10 py-4">
           <Link to="/" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Início</Link>
           <Link to="/about" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Sobre Nós</Link>
-          <Link to="/" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</Link>
+          <Link to="/destinos" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</Link>
           <Link to="/blog" className="text-primary text-sm font-bold tracking-wider uppercase flex items-center gap-1">
             Blog <ChevronDown size={14} />
           </Link>
-          <Link to="/" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Contato</Link>
+          <Link to="/contato" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Contato</Link>
         </div>
 
         <div className="hidden lg:flex items-center gap-3">
@@ -98,18 +115,18 @@ const BlogPost = () => {
           className="space-y-6"
         >
           <span className="bg-primary/10 text-primary text-xs font-bold uppercase tracking-[0.2em] px-5 py-2.5 rounded-full border border-primary/20">
-            {POST_DATA.category}
+            {post.category}
           </span>
           <h1 className="text-4xl lg:text-6xl font-extrabold tracking-tight leading-tight max-w-4xl mx-auto">
-            {POST_DATA.title}
+            {post.title}
           </h1>
           <div className="flex items-center justify-center gap-6 text-muted-foreground font-medium">
             <span className="flex items-center gap-2">
-              <User size={18} className="text-primary" /> {POST_DATA.author}
+              <User size={18} className="text-primary" /> {post.author}
             </span>
             <span className="w-1.5 h-1.5 rounded-full bg-border" />
             <span className="flex items-center gap-2">
-              <Calendar size={18} className="text-primary" /> {POST_DATA.date}
+              <Calendar size={18} className="text-primary" /> {post.date}
             </span>
           </div>
         </motion.div>
@@ -122,7 +139,7 @@ const BlogPost = () => {
           animate={{ opacity: 1, scale: 1 }}
           className="aspect-[21/9] rounded-[3rem] overflow-hidden shadow-2xl border border-border/50"
         >
-          <img src={POST_DATA.featuredImage} alt={POST_DATA.title} className="w-full h-full object-cover" />
+          <img src={post.featuredImage} alt={post.title} className="w-full h-full object-cover" />
         </motion.div>
       </section>
 
@@ -132,7 +149,7 @@ const BlogPost = () => {
           
           {/* Article Body (Left) */}
           <article className="w-full lg:w-2/3 space-y-10">
-            {POST_DATA.content.map((block, idx) => {
+            {post.content.map((block: any, idx: number) => {
               if (block.type === "h2") return <h2 key={idx} className="text-3xl font-bold mt-12 mb-6">{block.text}</h2>;
               if (block.type === "h3") return <h3 key={idx} className="text-2xl font-bold mt-8 mb-4">{block.text}</h3>;
               if (block.type === "p") return <p key={idx} className="text-lg text-foreground/70 leading-relaxed mb-6">{block.text}</p>;
@@ -148,7 +165,7 @@ const BlogPost = () => {
                 <div key={idx} className="bg-white p-8 rounded-3xl border border-border shadow-sm space-y-4">
                   <h4 className="text-xl font-bold text-primary">{block.title}</h4>
                   <ul className="space-y-4">
-                    {block.items?.map((item, i) => (
+                    {block.items?.map((item: string, i: number) => (
                       <li key={i} className="flex items-start gap-3 text-foreground/80">
                         <div className="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary flex-shrink-0" />
                         <span>{item}</span>
@@ -160,28 +177,16 @@ const BlogPost = () => {
               return null;
             })}
 
-            {/* CTA to Destination Page */}
-            <div className="bg-gradient-to-r from-primary to-primary/70 p-10 rounded-3xl flex flex-col md:flex-row items-center justify-between gap-8 my-12 shadow-2xl shadow-primary/20">
-              <div className="text-center md:text-left">
-                <h3 className="text-2xl font-bold text-white mb-2">Inspirado por Bali?</h3>
-                <p className="text-white/80">Confira nosso guia completo de destino e planeje sua viagem.</p>
-              </div>
-              <Link to="/destinos/bali">
-                <Button className="bg-white text-primary hover:bg-slate-100 font-bold px-8 py-6 rounded-xl flex items-center gap-2 border-none">
-                  VER DETALHES DO DESTINO
-                  <ChevronRight size={18} />
-                </Button>
-              </Link>
-            </div>
-
             {/* Gallery */}
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 my-12">
-              {POST_DATA.gallery.map((img, i) => (
-                <div key={i} className={`overflow-hidden rounded-3xl border border-border ${i === 0 ? 'md:col-span-2' : ''}`}>
-                  <img src={img} alt="Gallery item" className="w-full h-64 object-cover hover:scale-105 transition-transform duration-500" />
-                </div>
-              ))}
-            </div>
+            {post.gallery && post.gallery.length > 0 && (
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 my-12">
+                {post.gallery.map((img: string, i: number) => (
+                  <div key={i} className={`overflow-hidden rounded-3xl border border-border ${i === 0 ? 'md:col-span-2' : ''}`}>
+                    <img src={img} alt="Gallery item" className="w-full h-64 object-cover hover:scale-105 transition-transform duration-500" />
+                  </div>
+                ))}
+              </div>
+            )}
 
             {/* Article Footer / Share */}
             <div className="pt-12 border-t border-border flex flex-col md:flex-row items-center justify-between gap-8">
