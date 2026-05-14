@@ -321,43 +321,57 @@ const DestinationDetail = () => {
         </div>
       </section>
 
-      {/* Oferta / Preço */}
-      <section className="py-24 lg:py-32">
+      {/* Seção de Preços (Pricing) */}
+      <section className="py-24 bg-white">
         <div className="container mx-auto px-6">
-          <motion.div
-            initial={{ opacity: 0, scale: 0.95 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true }}
-            className="max-w-xl mx-auto bg-white rounded-[3rem] p-8 md:p-12 shadow-[0_40px_80px_rgba(0,0,0,0.1)] border border-slate-100 relative overflow-hidden text-center"
-          >
-            {/* Best Seller Badge */}
-            <div className="absolute top-6 right-6 bg-blue-600 text-white text-[10px] font-bold uppercase tracking-widest px-4 py-1.5 rounded-full">
-              Best Seller
-            </div>
-            
-            <h3 className="text-2xl font-bold mb-2">Oferta Exclusiva</h3>
-            <p className="text-slate-500 text-sm mb-10">Reserve agora e garanta sua vaga nesta expedição única.</p>
-            
-            <div className="mb-10">
-              <span className="text-slate-400 line-through text-lg block mb-1">De R$ {prices.original}</span>
-              <div className="flex items-center justify-center gap-2">
-                <span className="text-slate-900 text-2xl font-bold">R$</span>
-                <span className="text-slate-900 text-6xl md:text-7xl font-serif leading-none tracking-tighter">{prices.promo}</span>
-              </div>
-              <span className="text-slate-500 text-xs font-bold uppercase tracking-widest mt-4 block">por pessoa no pacote completo</span>
-            </div>
-            
-            <Button 
-              onClick={handleWhatsApp}
-              className="w-full bg-gradient-to-r from-blue-600 to-cyan-500 text-white rounded-2xl py-8 text-xl font-bold shadow-2xl shadow-blue-500/30 hover:scale-[1.02] transition-all border-none"
-            >
-              Checkout via WhatsApp
-            </Button>
-            
-            <p className="text-slate-400 text-[10px] uppercase font-bold tracking-[0.2em] mt-8 flex items-center justify-center gap-2">
-              <ShieldCheck size={14} className="text-blue-500" />
-              Garantia de 7 dias ou seu dinheiro de volta
+          <div className="text-center mb-16">
+            <span className="inline-block px-4 py-1.5 rounded-full bg-green-50 text-green-600 text-xs font-bold tracking-[0.2em] uppercase">
+              INVESTIMENTO
+            </span>
+            <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mt-6 mb-4">
+              Uma viagem completa por um valor incrível
+            </h2>
+            <p className="text-slate-500 max-w-2xl mx-auto">
+              Confira abaixo as opções disponíveis para você embarcar com a gente!
             </p>
+            <div className="max-w-4xl mx-auto mt-12 border-t border-slate-100"></div>
+          </div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="max-w-5xl mx-auto bg-emerald-500 rounded-[2.5rem] p-8 md:p-12 shadow-2xl shadow-emerald-500/20"
+          >
+            <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+              <div className="text-center md:text-left">
+                <span className="text-white/70 text-xs font-bold uppercase tracking-widest block mb-2">
+                  6 ANOS OU MAIS
+                </span>
+                <h3 className="text-white text-3xl md:text-5xl font-bold">
+                  Pacote completo
+                </h3>
+              </div>
+
+              <div className="flex flex-col md:flex-row items-center gap-8">
+                <div className="text-center md:text-right text-white">
+                  <span className="text-sm font-medium opacity-80 block mb-1">por pessoa</span>
+                  <div className="flex items-baseline justify-center md:justify-end gap-1">
+                    <span className="text-xl font-bold">R$</span>
+                    <span className="text-5xl md:text-6xl font-bold tracking-tight">
+                      {prices.promo},00
+                    </span>
+                  </div>
+                </div>
+
+                <Button 
+                  onClick={handleWhatsApp}
+                  className="bg-white text-slate-900 hover:bg-slate-50 rounded-full px-10 py-8 text-xl font-bold shadow-xl transition-all hover:scale-105 border-none"
+                >
+                  Reservar agora
+                </Button>
+              </div>
+            </div>
           </motion.div>
         </div>
       </section>
