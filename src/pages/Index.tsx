@@ -27,30 +27,24 @@ const Index = () => {
         <Logo />
 
         {/* Desktop Menu - Pill */}
-        <div className="hidden lg:flex items-center gap-10">
-          <Link to="/" className="text-white text-sm font-bold tracking-widest uppercase relative group">
+        <div className="hidden lg:flex items-center gap-10 bg-black/20 backdrop-blur-md px-6 py-2 rounded-full border border-white/10">
+          <Link to="/" className="text-white/90 hover:text-white transition-colors font-medium text-sm">
             Início
-            <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full" />
           </Link>
-          <Link to="/about" className="text-white/90 hover:text-white text-sm font-semibold tracking-widest uppercase transition-all relative group">
+          <Link to="/about" className="text-white/90 hover:text-white transition-colors font-medium text-sm">
             Sobre Nós
-            <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full" />
           </Link>
-          <Link to="/destinos" className="text-white/90 hover:text-white text-sm font-semibold tracking-widest uppercase transition-all relative group">
+          <Link to="/destinos" className="text-white/90 hover:text-white transition-colors font-medium text-sm">
             Destinos
-            <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full" />
           </Link>
-          <a href="#calendar" className="text-white/90 hover:text-white text-sm font-semibold tracking-widest uppercase transition-all relative group">
+          <a href="#calendar" className="text-white/90 hover:text-white transition-colors font-medium text-sm">
             Calendário
-            <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full" />
           </a>
-          <Link to="/blog" className="text-white/90 hover:text-white text-sm font-semibold tracking-widest uppercase transition-all relative group">
+          <Link to="/blog" className="text-white/90 hover:text-white transition-colors font-medium text-sm">
             Blog
-            <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full" />
           </Link>
-          <Link to="/contato" className="text-white/90 hover:text-white text-sm font-semibold tracking-widest uppercase transition-all relative group">
+          <Link to="/contato" className="text-white/90 hover:text-white transition-colors font-medium text-sm">
             Contato
-            <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full" />
           </Link>
         </div>
 
@@ -63,10 +57,10 @@ const Index = () => {
             <Search size={18} />
           </button>
           <Button 
-            onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20fazer%20uma%20reserva.", "_blank")}
-            className="bg-secondary hover:bg-secondary/90 text-white rounded-md px-7 py-6 text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 active:scale-95 border-none"
+            onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20falar%20com%20um%20especialista.", "_blank")}
+            className="bg-paradise-blue text-white px-6 py-2 rounded-full font-medium text-sm hover:bg-paradise-blue/90 transition-all shadow-lg hover:shadow-paradise-blue/20"
           >
-            Reserve Agora
+            Falar com Especialista
           </Button>
         </div>
 

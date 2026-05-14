@@ -13,9 +13,7 @@ export const TravelHero = () => {
           alt="Fernando de Noronha - Morro Dois Irmãos"
           className="w-full h-full object-cover"
         />
-        {/* Progressive Gradient Overlay: dark on bottom and left, transparent on right/center */}
-        <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent" />
-        <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/20 to-transparent" />
+        <div className="absolute inset-0 bg-black/40" />
       </div>
 
       {/* Top: Headline + CTAs + Social proof */}
@@ -33,29 +31,29 @@ export const TravelHero = () => {
             </span>
           </div>
 
-          <h1 className="text-5xl lg:text-7xl xl:text-8xl font-serif text-white leading-[1.15] mb-8">
+          <h1 className="text-4xl lg:text-6xl font-bold text-white mb-6 leading-tight">
             Experiências de Viagem
             <br />
-            Memoráveis desde <span className="font-bold border-b-2 border-secondary/50">1993</span>
+            Memoráveis desde 1993
           </h1>
 
-          <p className="text-white/70 text-base lg:text-lg max-w-xl mb-10 leading-relaxed">
+          <p className="text-xl text-white/90 mb-10 max-w-2xl">
             Fundada por especialistas dedicados à arte de viajar, a Paradise Turismo conecta você às melhores experiências do Nordeste e do mundo com segurança e tradição.
           </p>
 
           <div className="flex flex-wrap items-center gap-6">
             <Button 
               onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20as%20viagens.", "_blank")}
-              className="bg-gradient-to-r from-secondary to-orange-600 hover:from-orange-600 hover:to-secondary text-white rounded-full px-8 py-6 text-sm font-bold tracking-[0.15em] uppercase shadow-2xl shadow-secondary/30 transition-all hover:translate-y-[-2px] border-none"
+              className="bg-paradise-orange text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-opacity-90 transition-all flex items-center justify-center gap-2 group"
             >
-              Saiba Mais
+              Quero meu roteiro
             </Button>
             <Button
               variant="outline"
               onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20reservar%20uma%20viagem.", "_blank")}
-              className="border-white/50 text-white bg-white/10 hover:bg-white/20 rounded-full px-8 py-6 text-sm font-bold tracking-[0.15em] uppercase backdrop-blur-md transition-all hover:translate-y-[-2px]"
+              className="border-2 border-white text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white hover:text-black transition-all flex items-center justify-center gap-2"
             >
-              Reserve Sua Viagem
+              Explorar Roteiro
             </Button>
 
             {/* Social proof */}
@@ -65,17 +63,17 @@ export const TravelHero = () => {
                   <img
                     key={i}
                     src={`https://i.pravatar.cc/150?u=traveler${i}`}
-                    className="w-11 h-11 rounded-full border-2 border-white object-cover shadow-sm"
+                    className="w-12 h-12 rounded-full border-4 border-white/20 overflow-hidden -ml-4 first:ml-0"
                     alt="Cliente"
                   />
                 ))}
-                <div className="w-11 h-11 rounded-full border-2 border-white bg-secondary flex items-center justify-center text-white text-[10px] font-bold shadow-sm">
+                <div className="w-12 h-12 rounded-full border-4 border-white/20 bg-secondary flex items-center justify-center text-white text-[10px] font-bold shadow-sm -ml-4">
                   +2k
                 </div>
               </div>
               <div>
-                <p className="text-white font-bold text-xs lg:text-sm leading-tight">
-                  2.5K+ <span className="text-white/80 font-normal">Clientes Felizes</span>
+                <p className="text-white/80 font-medium">
+                  2.5K+ Clientes Felizes
                 </p>
                 <div className="flex items-center gap-2 mt-1">
                   <div className="flex text-yellow-400">
