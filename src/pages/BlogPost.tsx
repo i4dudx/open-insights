@@ -78,6 +78,8 @@ const BlogPost = () => {
   const { id } = useParams();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
+  const post = id ? (BLOG_POSTS_DATA[id] || DEFAULT_POST) : DEFAULT_POST;
+
   return (
     <div className="min-h-screen bg-background text-foreground font-sans selection:bg-primary selection:text-white">
       {/* Navbar - Reused */}
@@ -87,11 +89,11 @@ const BlogPost = () => {
         <div className="hidden lg:flex items-center gap-8 bg-white/95 backdrop-blur-md border border-border/50 shadow-sm rounded-full px-10 py-4">
           <Link to="/" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Início</Link>
           <Link to="/about" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Sobre Nós</Link>
-          <Link to="/" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</Link>
+          <Link to="/destinos" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</Link>
           <Link to="/blog" className="text-primary text-sm font-bold tracking-wider uppercase flex items-center gap-1">
             Blog <ChevronDown size={14} />
           </Link>
-          <Link to="/" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Contato</Link>
+          <Link to="/contato" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Contato</Link>
         </div>
 
         <div className="hidden lg:flex items-center gap-3">
@@ -113,18 +115,18 @@ const BlogPost = () => {
           className="space-y-6"
         >
           <span className="bg-primary/10 text-primary text-xs font-bold uppercase tracking-[0.2em] px-5 py-2.5 rounded-full border border-primary/20">
-            {POST_DATA.category}
+            {post.category}
           </span>
           <h1 className="text-4xl lg:text-6xl font-extrabold tracking-tight leading-tight max-w-4xl mx-auto">
-            {POST_DATA.title}
+            {post.title}
           </h1>
           <div className="flex items-center justify-center gap-6 text-muted-foreground font-medium">
             <span className="flex items-center gap-2">
-              <User size={18} className="text-primary" /> {POST_DATA.author}
+              <User size={18} className="text-primary" /> {post.author}
             </span>
             <span className="w-1.5 h-1.5 rounded-full bg-border" />
             <span className="flex items-center gap-2">
-              <Calendar size={18} className="text-primary" /> {POST_DATA.date}
+              <Calendar size={18} className="text-primary" /> {post.date}
             </span>
           </div>
         </motion.div>
