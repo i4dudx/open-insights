@@ -270,13 +270,13 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
     setDurationFilter("all");
   };
 
-  const CustomDay = (props: DayProps) => {
+  const CustomDay = (props: any) => {
     const { date, displayMonth } = props;
-    const dayRender = useDayRender(date, displayMonth, props);
+    const buttonRef = React.useRef<HTMLButtonElement>(null);
+    const dayRender = useDayRender(date, displayMonth, buttonRef);
     
     if (dayRender.isHidden) return null;
 
-    // Acessando modificadores ativos de forma segura
     const isSelected = dayRender.activeModifiers.selected;
     const isToday = dayRender.activeModifiers.today;
     const isOutside = dayRender.activeModifiers.outside;
@@ -297,6 +297,7 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
             <motion.button
               type="button"
               {...buttonProps}
+              ref={buttonRef}
               whileHover={{ scale: 1.1 }}
               whileTap={{ scale: 0.95 }}
               className={cn(
