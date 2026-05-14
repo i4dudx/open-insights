@@ -268,12 +268,16 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
     setDurationFilter("all");
   };
 
-  const CustomDay = (props: any) => {
+  const CustomDay = (props: DayProps) => {
     const { date, displayMonth } = props;
     const dayRender = useDayRender(date, displayMonth, props);
     
     if (dayRender.isHidden) return null;
 
+    const isSelected = dayRender.selected;
+    const isToday = dayRender.today;
+    const isOutside = dayRender.outside;
+    
     const itineraryOnDay = itineraries.find(item => {
       const start = parseISO(item.inicio);
       const end = parseISO(item.fim);
@@ -281,40 +285,52 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
              (isBefore(date, end) || isSameDay(date, end));
     });
 
-    const dayElement = (
-      <button
-        {...dayRender.buttonProps}
-        className={cn(
-          dayRender.buttonProps.className,
-          itineraryOnDay && "relative font-bold text-paradise-blue"
-        )}
-      >
-        {date.getDate()}
-      </button>
-    );
-
-    if (itineraryOnDay) {
-      return (
-        <TooltipProvider>
-          <Tooltip>
-            <TooltipTrigger asChild>
-              <div className="flex items-center justify-center w-full h-full relative">
-                {/* Visual indicator of itinerary */}
-                <div className="absolute inset-1 bg-paradise-orange/10 rounded-full" />
-                <div className="absolute bottom-1 left-1/2 -translate-x-1/2 w-1 h-1 bg-paradise-orange rounded-full" />
-                {dayElement}
-              </div>
-            </TooltipTrigger>
-            <TooltipContent className="bg-white border-slate-100 text-slate-900 font-medium z-[100]">
+    return (
+      <TooltipProvider>
+        <Tooltip>
+          <TooltipTrigger asChild>
+            <motion.button
+              {...dayRender.buttonProps}
+              whileHover={{ scale: 1.1 }}
+              whileTap={{ scale: 0.95 }}
+              className={cn(
+                "relative h-9 w-9 p-0 font-normal transition-colors flex items-center justify-center rounded-full text-sm",
+                isSelected ? "text-white" : "text-slate-700",
+                !isSelected && !isOutside && "hover:bg-slate-100",
+                isOutside && "text-slate-300 opacity-50",
+                isToday && !isSelected && "border border-paradise-blue/30 text-paradise-blue font-bold",
+                dayRender.buttonProps.className
+              )}
+            >
+              <span className="relative z-10">{date.getDate()}</span>
+              {isSelected && (
+                <motion.div
+                  layoutId="selectedDay"
+                  className="absolute inset-0 bg-gradient-to-br from-paradise-blue to-blue-600 rounded-full shadow-md"
+                  transition={{ type: "spring", bounce: 0.2, duration: 0.6 }}
+                />
+              )}
+              {(itineraryOnDay || isSelected) && (
+                <motion.div 
+                  initial={{ scale: 0 }}
+                  animate={{ scale: 1 }}
+                  className={cn(
+                    "absolute bottom-1 left-1/2 -translate-x-1/2 w-1.5 h-1.5 rounded-full z-20",
+                    isSelected ? "bg-paradise-orange shadow-[0_0_8px_rgba(251,146,60,0.8)]" : "bg-paradise-orange/60"
+                  )}
+                />
+              )}
+            </motion.button>
+          </TooltipTrigger>
+          {itineraryOnDay && (
+            <TooltipContent className="bg-white/95 backdrop-blur-md border-slate-100 text-slate-900 font-medium z-[100] shadow-xl rounded-xl">
               <p>{itineraryOnDay.titulo}</p>
-              <p className="text-[10px] text-slate-500 uppercase tracking-widest mt-1">Disponível para reserva</p>
+              <p className="text-[10px] text-paradise-blue uppercase tracking-widest mt-1 font-bold">Roteiro disponível</p>
             </TooltipContent>
-          </Tooltip>
-        </TooltipProvider>
-      );
-    }
-
-    return dayElement;
+          )}
+        </Tooltip>
+      </TooltipProvider>
+    );
   };
 
   return (
