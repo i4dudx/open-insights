@@ -264,19 +264,13 @@ const BlogArchive = () => {
 
         </div>
 
-        {/* Call to Action Section */}
-        <motion.div 
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          className="mt-24 text-center"
-        >
+        <div className="mt-20 text-center pb-10">
           <Link to="/destinos">
-            <Button size="lg" className="bg-primary hover:bg-primary/90 text-white px-10 py-8 text-xl font-bold rounded-full shadow-xl hover:scale-105 transition-all">
+            <Button size="lg" className="bg-primary hover:bg-primary/90 text-white px-10 py-8 text-xl font-bold rounded-full shadow-xl hover:scale-105 transition-all w-full md:w-auto">
               Venha fazer parte da nossa história
             </Button>
           </Link>
-        </motion.div>
+        </div>
       </main>
 
       <Footer />
