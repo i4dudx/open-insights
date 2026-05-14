@@ -21,7 +21,9 @@ import {
   MessageSquare,
   MapPin,
   Search,
-  ArrowRight
+  ArrowRight,
+  ChevronLeft,
+  ChevronRight
 } from "lucide-react";
 import calendarBgParadise from "@/assets/calendar-bg-paradise.jpg";
 import { Link } from "react-router-dom";
@@ -270,10 +272,15 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
 
   const CustomDay = (props: any) => {
     const { date, displayMonth } = props;
-    const dayRender = useDayRender(date, displayMonth, props);
+    const buttonRef = React.useRef<HTMLButtonElement>(null);
+    const dayRender = useDayRender(date, displayMonth, buttonRef);
     
     if (dayRender.isHidden) return null;
 
+    const isSelected = dayRender.activeModifiers.selected;
+    const isToday = dayRender.activeModifiers.today;
+    const isOutside = dayRender.activeModifiers.outside;
+    
     const itineraryOnDay = itineraries.find(item => {
       const start = parseISO(item.inicio);
       const end = parseISO(item.fim);
@@ -281,40 +288,56 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
              (isBefore(date, end) || isSameDay(date, end));
     });
 
-    const dayElement = (
-      <button
-        {...dayRender.buttonProps}
-        className={cn(
-          dayRender.buttonProps.className,
-          itineraryOnDay && "relative font-bold text-paradise-blue"
-        )}
-      >
-        {date.getDate()}
-      </button>
-    );
+    const { buttonProps } = dayRender;
 
-    if (itineraryOnDay) {
-      return (
-        <TooltipProvider>
-          <Tooltip>
-            <TooltipTrigger asChild>
-              <div className="flex items-center justify-center w-full h-full relative">
-                {/* Visual indicator of itinerary */}
-                <div className="absolute inset-1 bg-paradise-orange/10 rounded-full" />
-                <div className="absolute bottom-1 left-1/2 -translate-x-1/2 w-1 h-1 bg-paradise-orange rounded-full" />
-                {dayElement}
-              </div>
-            </TooltipTrigger>
-            <TooltipContent className="bg-white border-slate-100 text-slate-900 font-medium z-[100]">
+    return (
+      <TooltipProvider>
+        <Tooltip>
+          <TooltipTrigger asChild>
+            <motion.button
+              type="button"
+              {...buttonProps}
+              ref={buttonRef}
+              whileHover={{ scale: 1.1 }}
+              whileTap={{ scale: 0.95 }}
+              className={cn(
+                "relative h-9 w-9 p-0 font-normal transition-colors flex items-center justify-center rounded-full text-sm",
+                isSelected ? "text-white" : "text-slate-700",
+                !isSelected && !isOutside && "hover:bg-slate-100",
+                isOutside && "text-slate-300 opacity-50",
+                isToday && !isSelected && "border border-paradise-blue/30 text-paradise-blue font-bold",
+                buttonProps.className
+              )}
+            >
+              <span className="relative z-10">{date.getDate()}</span>
+              {isSelected && (
+                <motion.div
+                  layoutId="selectedDay"
+                  className="absolute inset-0 bg-gradient-to-br from-paradise-blue to-blue-600 rounded-full shadow-md"
+                  transition={{ type: "spring", bounce: 0.2, duration: 0.6 }}
+                />
+              )}
+              {(itineraryOnDay || isSelected) && (
+                <motion.div 
+                  initial={{ scale: 0 }}
+                  animate={{ scale: 1 }}
+                  className={cn(
+                    "absolute bottom-1 left-1/2 -translate-x-1/2 w-1.5 h-1.5 rounded-full z-20",
+                    isSelected ? "bg-paradise-orange shadow-[0_0_8px_rgba(251,146,60,0.8)]" : "bg-paradise-orange"
+                  )}
+                />
+              )}
+            </motion.button>
+          </TooltipTrigger>
+          {itineraryOnDay && (
+            <TooltipContent className="bg-white/95 backdrop-blur-md border-slate-100 text-slate-900 font-medium z-[100] shadow-xl rounded-xl">
               <p>{itineraryOnDay.titulo}</p>
-              <p className="text-[10px] text-slate-500 uppercase tracking-widest mt-1">Disponível para reserva</p>
+              <p className="text-[10px] text-paradise-blue uppercase tracking-widest mt-1 font-bold">Roteiro disponível</p>
             </TooltipContent>
-          </Tooltip>
-        </TooltipProvider>
-      );
-    }
-
-    return dayElement;
+          )}
+        </Tooltip>
+      </TooltipProvider>
+    );
   };
 
   return (
@@ -345,12 +368,12 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Left Side: Calendar & Filters */}
           <div className="lg:col-span-5 space-y-6">
-            <Card className="border-none shadow-2xl bg-white/95 backdrop-blur-sm overflow-hidden rounded-[2rem] text-slate-900">
-              <CardContent className="p-6">
-                <div className="flex flex-col space-y-4">
-                  <div className="flex items-center justify-between mb-4">
-                    <h3 className="font-bold text-lg text-slate-800 flex items-center gap-2">
-                      <CalendarIcon className="w-5 h-5 text-paradise-blue" />
+            <Card className="border-none shadow-2xl bg-white/80 backdrop-blur-md overflow-hidden rounded-[2.5rem] text-slate-900 border border-white/20">
+              <CardContent className="p-8">
+                <div className="flex flex-col space-y-6">
+                  <div className="flex items-center justify-between">
+                    <h3 className="font-bold text-xl text-slate-900 flex items-center gap-2">
+                      <CalendarIcon className="w-5 h-5 text-paradise-blue opacity-70" />
                       Selecione uma Data
                     </h3>
                     {(dateRange?.from || durationFilter !== "all") && (
@@ -358,14 +381,14 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
                         variant="ghost" 
                         size="sm" 
                         onClick={handleResetFilters}
-                        className="text-xs text-slate-400 hover:text-paradise-blue transition-colors"
+                        className="text-xs text-slate-400 hover:text-paradise-blue transition-colors rounded-full"
                       >
                         Limpar Filtros
                       </Button>
                     )}
                   </div>
 
-                  <div className="flex justify-center bg-slate-50/50 rounded-2xl p-2 border border-slate-100">
+                  <div className="flex justify-center bg-slate-50/30 rounded-[2rem] p-4 border border-slate-100/50">
                     <Calendar
                       mode="range"
                       selected={dateRange}
@@ -373,32 +396,32 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
                       month={month}
                       onMonthChange={setMonth}
                       locale={ptBR}
-                      className="rounded-xl"
+                      className="rounded-xl p-0"
                       disabled={{ before: new Date() }}
-                      modifiers={{
-                        event: eventDays,
-                      }}
-                      modifiersClassNames={{
-                        event: "relative before:absolute before:inset-1 before:bg-paradise-orange/10 before:rounded-full after:absolute after:bottom-1 after:left-1/2 after:-translate-x-1/2 after:w-1 after:h-1 after:bg-paradise-orange after:rounded-full font-bold text-paradise-blue"
-                      }}
                       classNames={{
-                        day_selected: "bg-paradise-blue text-white hover:bg-paradise-blue hover:text-white focus:bg-paradise-blue focus:text-white !rounded-full transition-all duration-300 transform scale-110 shadow-lg shadow-paradise-blue/30",
-                        day_range_middle: "bg-paradise-blue/10 text-paradise-blue !rounded-none",
-                        day_today: "border-2 border-paradise-blue/30 text-paradise-blue font-black",
-                        day_disabled: "text-slate-300 opacity-40 cursor-not-allowed",
+                        month: "space-y-4",
+                        caption: "flex justify-between items-center px-2 py-2 mb-2",
+                        caption_label: "text-base font-bold text-slate-900",
+                        nav: "flex items-center gap-1",
+                        nav_button: "h-7 w-7 bg-slate-100/50 hover:bg-slate-200/50 text-slate-600 rounded-full transition-colors flex items-center justify-center border-none",
+                        head_cell: "text-slate-400 font-light text-[0.75rem] uppercase tracking-wider w-9 h-9 flex items-center justify-center",
+                        cell: "h-9 w-9 text-center text-sm p-0 relative focus-within:relative focus-within:z-20",
+                        day_range_middle: "bg-paradise-blue/5 text-paradise-blue !rounded-none",
                         day_range_start: "rounded-l-full",
                         day_range_end: "rounded-r-full",
                       }}
                       components={{
-                        Day: CustomDay
+                        Day: CustomDay,
+                        IconLeft: () => <ChevronLeft className="h-4 w-4" />,
+                        IconRight: () => <ChevronRight className="h-4 w-4" />,
                       }}
                     />
                   </div>
 
-                  <div className="space-y-4 pt-4 border-t border-slate-100">
-                    <div className="space-y-2">
-                      <label className="text-xs font-bold uppercase tracking-wider text-slate-400 flex items-center gap-2">
-                        <Clock className="w-3.5 h-3.5" />
+                  <div className="space-y-4 pt-6 border-t border-slate-100/50">
+                    <div className="space-y-3">
+                      <label className="text-xs font-bold uppercase tracking-widest text-slate-400 flex items-center gap-2">
+                        <Clock className="w-3.5 h-3.5 text-paradise-blue opacity-60" />
                         Duração da Viagem
                       </label>
                       <div className="flex flex-wrap gap-2">
@@ -408,18 +431,20 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
                           { label: "2-3 dias", value: "3" },
                           { label: "4+ dias", value: "5" },
                         ].map((opt) => (
-                          <button
+                          <motion.button
                             key={opt.value}
                             onClick={() => setDurationFilter(opt.value)}
+                            whileHover={{ scale: 1.05 }}
+                            whileTap={{ scale: 0.95 }}
                             className={cn(
-                              "px-4 py-2 rounded-full text-sm font-medium transition-all duration-300 border",
+                              "px-6 py-2 rounded-full text-sm font-medium transition-all duration-300",
                               durationFilter === opt.value
-                                ? "bg-paradise-blue text-white border-paradise-blue shadow-md shadow-paradise-blue/20"
-                                : "bg-white text-slate-600 border-slate-200 hover:border-paradise-blue/30"
+                                ? "bg-paradise-blue text-white shadow-lg shadow-paradise-blue/25"
+                                : "bg-transparent text-slate-500 border border-slate-200 hover:border-paradise-blue hover:text-paradise-blue"
                             )}
                           >
                             {opt.label}
-                          </button>
+                          </motion.button>
                         ))}
                       </div>
                     </div>
