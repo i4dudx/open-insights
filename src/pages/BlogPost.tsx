@@ -121,7 +121,7 @@ const BLOG_POSTS_DATA: Record<string, any> = {
       },
       {
         type: "p",
-        text: "Durante a viagem, cada cidade revelou seu charme único. Em Lisboa, as ruas de paralelepípedo e os azulejos coloridos contaram histórias antigas, enquanto a visita ao Santuário de Fátima trouxe momentos de reflexão e espiritualidade. Coimbra encantou com sua rica tradição universitária, e o Porto, com seu famoso vinho e as vistas deslumbrantes do Rio Douro, fez o coração de todos pulsar mais forte. Braga e Guimarães proporcionaram um mergulho na história, enquanto Aveiro, conhecida como a \"Veneza de Portugal\", impressionou com seus canais pitorescos e a gastronomia deliciosa, como os ovos moles. Óbidos, com suas muralhas medievais, fez todos se sentirem parte de um conto de fadas."
+        text: "Durante a viagem, cada cidade revelou seu charme único. Em Lisboa, as ruas de paralelepípedo e os azulejos coloridos contaram histórias antigas, enquanto a visita ao Santuário de Fátima trouxe momentos de reflexão e espiritualidade. Coimbra encantou com sua rica tradição universitária, e o Porto, com seu famoso vinho e as vistas deslumbrantes do Rio Douro, fez o coração de todos pulsar mais forte. Braga e Guimarães proporcionaram um mergulho na história, enquanto Aveiro, conhecida como a \"Veneza de Portugal\", impressionou com seus canais pitorescos e a gastronomia deliciosa, como os ovos moles. Óbidos, com suas muralhas medievais, fez todos se apresentarem em um conto de fadas."
       },
       {
         type: "p",
@@ -146,6 +146,53 @@ const BLOG_POSTS_DATA: Record<string, any> = {
       {
         type: "p",
         text: "Ao final da viagem, o grupo retornou com a certeza de que essa experiência foi muito mais do que uma simples excursão; foi uma verdadeira imersão na cultura, na história e na hospitalidade portuguesa. As memórias criadas, os laços formados e as emoções vividas ficarão para sempre guardados no coração de cada um. Uma viagem que, sem dúvida, será contada e recontada por muitos anos!"
+      }
+    ]
+  },
+  "4": {
+    id: 4,
+    title: "Excursão Rodoviária: Carnaval no Velho Chico",
+    category: "Nacional",
+    date: "14 a 17.02.2026",
+    author: "Paradise Turismo",
+    featuredImage: "https://images.unsplash.com/photo-1506477331477-33d6d8b3dc85?q=80&w=2000&auto=format&fit=crop",
+    gallery: [
+      "https://images.unsplash.com/photo-1506477331477-33d6d8b3dc85?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1582967788606-a171c1080cb0?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?q=80&w=1000&auto=format&fit=crop"
+    ],
+    content: [
+      {
+        type: "p",
+        text: "A nossa aventura começou na manhã ensolarada de 14 de fevereiro, quando o grupo da Paradise Turismo se reuniu, animado e cheio de expectativa. A energia contagiante dos turistas prometia um Carnaval inesquecível. Com sorrisos no rosto e a música no coração, partimos rumo ao Velho Chico."
+      },
+      {
+        type: "p",
+        text: "A primeira parada foi em Piranhas, onde nos encantamos com o Tour Cultural pela cidade. As ruas históricas nos contaram histórias de um passado vibrante. À noite, fomos surpreendidos pelo irreverente Show do Forró do Cangaço, que fez todos dançarem e cantarem juntos no coração da cidade. Os dois passeios de Catamaran foram um destaque à parte: navegamos pelas águas tranquilas de Xingó, admirando a beleza das falésias, e em Petrolândia, cruzamos rumo à Ilha de Rarrá, onde a natureza se revelou em sua plenitude."
+      },
+      {
+        type: "p",
+        text: "Cada momento da viagem foi repleto de emoções. A alegria de compartilhar risadas, o encantamento com as paisagens e a conexão com a cultura local criaram um clima de união. O brilho nos olhos de cada um ao explorar novas experiências fez a viagem ainda mais especial."
+      },
+      {
+        type: "quote",
+        text: "Foi mais que uma excursão; foi uma celebração de amizade, cultura e as belezas do nosso Brasil."
+      },
+      {
+        type: "h2",
+        text: "Curiosidades e Descobertas"
+      },
+      {
+        type: "p",
+        text: "Descobrimos que Piranhas, além de seu charme, foi cenário de filmes famosos, e que as águas do São Francisco são uma verdadeira fonte de vida. O guia nos falou sobre a história da cidade, as lendas locais, e as histórias do povo ribeirinho que nos deixaram fascinados."
+      },
+      {
+        type: "p",
+        text: "Os momentos de descontração foram marcantes! As competições de dança durante o show, as brincadeiras a bordo do Catamaran e as paradas para fotos nas paisagens deslumbrantes uniram ainda mais o grupo. Cada risada compartilhada se transformou em uma memória que levaremos para sempre."
+      },
+      {
+        type: "p",
+        text: "Ao final da viagem, no retorno a Recife, passamos pela graciosa Garanhuns, onde nos deliciamos com um chocolate quente na Chocolataria Sete Colinas. O sentimento era de gratidão e alegria por tudo que vivemos juntos. Foi mais que uma excursão; foi uma celebração de amizade, cultura e as belezas do nosso Brasil. O grupo voltou para casa com o coração cheio de histórias e a certeza de que o Carnaval no Velho Chico foi uma experiência inesquecível!"
       }
     ]
   }
