@@ -7,56 +7,71 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Footer } from "@/components/Footer";
 
-const POST_DATA = {
-  id: 1,
-  title: "Explorando as Maravilhas de Bali",
-  category: "Viagem",
-  date: "15 de Maio de 2024",
-  author: "Alice Santos",
-  featuredImage: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=2000&auto=format&fit=crop",
-  gallery: [
-    "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?q=80&w=1000&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1559628233-eb1b1a45564b?q=80&w=1000&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1559628233-eb1b1a45564b?q=80&w=1000&auto=format&fit=crop"
-  ],
-  content: [
-    {
-      type: "h2",
-      text: "O Coração Cultural da Indonésia"
-    },
-    {
-      type: "p",
-      text: "Bali não é apenas um destino; é um estado de espírito, uma aspiração, um estado tropical de espírito. A rica cultura da ilha se manifesta em todos os níveis da vida, desde as oferendas de pétalas de flores encontradas em todos os lugares, até as procissões de moradores alegres em trajes tradicionais que fecham as estradas principais para cerimônias de templos."
-    },
-    {
-      type: "quote",
-      text: "Viajar para Bali é descobrir que o paraíso existe e está mais perto do que imaginamos. Cada templo conta uma história de séculos de devoção."
-    },
-    {
-      type: "h3",
-      text: "O que fazer em Ubud"
-    },
-    {
-      type: "p",
-      text: "Ubud é o centro cultural de Bali. Aqui você encontrará campos de arroz em tons de verde que desafiam a imaginação e templos antigos que parecem saídos de um filme de aventura."
-    },
-    {
-      type: "list",
-      title: "Dicas de Viagem:",
-      items: [
-        "Visite o Santuário da Floresta dos Macacos Sagrados logo cedo.",
-        "Explore os terraços de arroz de Tegalalang ao amanhecer.",
-        "Participe de uma aula de culinária local em uma vila tradicional.",
-        "Reserve um tempo para uma massagem balinesa autêntica."
-      ]
-    }
-  ]
+const BLOG_POSTS_DATA: Record<string, any> = {
+  "1": {
+    id: 1,
+    title: "São João da Paradise Turismo: Uma Festa Junina Inesquecível!",
+    category: "Evento",
+    date: "2026/2027",
+    author: "Paradise Turismo",
+    featuredImage: "https://images.unsplash.com/photo-1590480597474-9be467d93a0e?q=80&w=2000&auto=format&fit=crop",
+    gallery: [
+      "https://images.unsplash.com/photo-1506477331477-33d6d8b3dc85?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1582967788606-a171c1080cb0?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?q=80&w=1000&auto=format&fit=crop"
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Todo ano, a Paradise Turismo promove uma experiência única durante o São João, levando grupos de turistas a vivenciar o melhor das festas juninas nos estados da Paraíba e Pernambuco. Com uma programação cuidadosamente elaborada, alternamos os destinos, garantindo que cada ano seja uma nova aventura repleta de tradições e alegrias."
+      },
+      {
+        type: "p",
+        text: "Durante a viagem, mergulhamos na cultura local com forrós pé de serra animados por artistas regionais. As cidades do Brejo Paraibano, como Alagoa Grande, Areia, Bananeiras, Borborema e Campina Grande, recebem nossos turistas com suas festas vibrantes e acolhedoras. Em Pernambuco, Caruaru, Belo Jardim, Pesqueira e Arcoverde nos encantam com suas tradições e celebrações. Nossos passeios incluem visitas a fazendas, cachaçarias e deliciosas refeições em restaurantes típicos, sempre acompanhados de muito forró e animação."
+      },
+      {
+        type: "p",
+        text: "As sensações e emoções são intensas! A alegria contagiante das quadrilhas, os cheiros das comidas típicas e as conversas animadas criam um ambiente festivo e acolhedor. Cada risada compartilhada e cada dança no salão fortalecem os laços entre os participantes, fazendo com que todos se sintam parte de uma grande família."
+      },
+      {
+        type: "quote",
+        text: "O São João da nossa região não é apenas uma festa; é uma celebração da vida e da união."
+      },
+      {
+        type: "h2",
+        text: "Curiosidades e Tradições"
+      },
+      {
+        type: "p",
+        text: "Curiosidades não faltam! Muitos turistas ficam surpresos ao descobrir que o São João é uma das festas mais importantes da região, com tradições que remontam a antigas gerações. A gastronomia e as fogueiras acesas são apenas algumas das tradições que encantam a todos. Além disso, cada cidade tem suas peculiaridades, como as famosas comidas de milho e os enfeites coloridos que dão vida às ruas."
+      },
+      {
+        type: "p",
+        text: "Os momentos especiais são inesquecíveis: desde as danças em grupo nas festas até as fotos em frente aos atrativos, locais visitados e a animação de todos. Um dos destaques é o passeio na Jardineira do Forró e a grande festa no Forró de Zeza da Pá Virada, que leva os turistas a se divertirem com muita música e dança."
+      },
+      {
+        type: "p",
+        text: "Ao final da experiência, o grupo retorna com o coração cheio de alegria e as memórias de um São João autêntico e vibrante. A conexão com a cultura local e a sensação de pertencimento tornam essa viagem uma experiência única e transformadora. O São João da nossa região não é apenas uma festa; é uma celebração da vida e da união, e todos saem com a certeza de que querem repetir a dose no próximo ano!"
+      }
+    ]
+  }
+};
+
+const DEFAULT_POST = {
+  id: 0,
+  title: "Post não encontrado",
+  category: "Geral",
+  date: "",
+  author: "Paradise Turismo",
+  featuredImage: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=2000&auto=format&fit=crop",
+  gallery: [],
+  content: [{ type: "p", text: "O conteúdo solicitado não está disponível no momento." }]
 };
 
 const RECENT_POSTS = [
-  { id: 1, title: "Explorando as Maravilhas de Bali", date: "15 Mai, 2024", image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=200&auto=format&fit=crop" },
-  { id: 2, title: "Hiking nos Alpes Franceses", date: "12 Mai, 2024", image: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=200&auto=format&fit=crop" },
-  { id: 3, title: "As Melhores Praias de 2024", date: "10 Mai, 2024", image: "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?q=80&w=200&auto=format&fit=crop" },
+  { id: 1, title: "São João da Paradise Turismo", date: "2026/2027", image: "https://images.unsplash.com/photo-1590480597474-9be467d93a0e?q=80&w=200&auto=format&fit=crop" },
+  { id: 4, title: "Carnaval no Velho Chico", date: "Fev 2026", image: "https://images.unsplash.com/photo-1506477331477-33d6d8b3dc85?q=80&w=200&auto=format&fit=crop" },
+  { id: 9, title: "Natal Luz Gramado", date: "Nov 2025", image: "https://images.unsplash.com/photo-1517400508447-f8dd518b86db?q=80&w=200&auto=format&fit=crop" },
 ];
 
 const BlogPost = () => {
