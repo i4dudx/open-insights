@@ -211,31 +211,78 @@ const BLOG_POSTS_DATA: Record<string, any> = {
     content: [
       {
         type: "p",
-        text: "Nos dias 28 e 29 de setembro de 2024, um grupo animado de turistas da Paradise Turismo embarcou em uma jornada mágica rumo ao Vale do Catimbau, em Bu\u00edque-PE. A viagem come\u00e7ou com um clima de expectativa no ponto de encontro, onde risadas e trocas de hist\u00f3rias j\u00e1 sinalizavam que momentos especiais estavam por vir."
+        text: "Nos dias 28 e 29 de setembro de 2024, um grupo animado de turistas da Paradise Turismo embarcou em uma jornada mágica rumo ao Vale do Catimbau, em Buíque-PE. A viagem começou com um clima de expectativa no ponto de encontro, onde risadas e trocas de histórias já sinalizavam que momentos especiais estavam por vir."
       },
       {
         type: "p",
-        text: "Durante a travessia, a emo\u00e7\u00e3o tomou conta ao subirmos no ic\u00f4nico caminh\u00e3o Pau de Arara. O transporte, com seu charme r\u00fastico, fez a alegria de todos, proporcionando uma experi\u00eancia aut\u00eantica e divertida. As trilhas do Santu\u00e1rio e do Chapad\u00e3o revelaram paisagens deslumbrantes, com forma\u00e7\u00f5es rochosas impressionantes e uma biodiversidade que encantou os olhares curiosos do grupo. Cada passo na trilha era uma descoberta, e a sensa\u00e7\u00e3o de estar em meio \u00e0 natureza era revigorante."
+        text: "Durante a travessia, a emoção tomou conta ao subirmos no icônico caminhão Pau de Arara. O transporte, com seu charme rústico, fez a alegria de todos, proporcionando uma experiência autêntica e divertida. As trilhas do Santuário e do Chapadão revelaram paisagens deslumbrantes, com formações rochosas impressionantes e uma biodiversidade que encantou os olhares curiosos do grupo. Cada passo na trilha era uma descoberta, e a sensação de estar em meio à natureza era revigorante."
       },
       {
         type: "p",
-        text: "O centro de Bu\u00edque, \u00e0 noite, foi um cap\u00edtulo \u00e0 parte. O Museu da cidade nos transportou para o passado, revelando curiosidades sobre a hist\u00f3ria local que deixaram todos fascinados. Entre exposi\u00e7\u00f5es e relatos, o sentimento de pertencimento \u00e0quela terra t\u00e3o rica em cultura e tradi\u00e7\u00e3o cresceu em cada um de n\u00f3s."
+        text: "O centro de Buíque, à noite, foi um capítulo à parte. O Museu da cidade nos transportou para o passado, revelando curiosidades sobre a história local que deixaram todos fascinados. Entre exposições e relatos, o sentimento de pertencimento àquela terra tão rica em cultura e tradição cresceu em cada um de nós."
       },
       {
         type: "quote",
-        text: "O Vale do Catimbau n\u00e3o foi apenas um destino; foi um cap\u00edtulo inesquec\u00edvel nas hist\u00f3rias de cada um dos participantes."
+        text: "O Vale do Catimbau não foi apenas um destino; foi um capítulo inesquecível nas histórias de cada um dos participantes."
       },
       {
         type: "p",
-        text: "Momentos especiais foram registrados a cada atividade, criando la\u00e7os que foram al\u00e9m da viagem. O grupo se uniu em uma sintonia incr\u00edvel, compartilhando experi\u00eancias que ficar\u00e3o guardadas na mem\u00f3ria."
+        text: "Momentos especiais foram registrados a cada atividade, criando laços que foram além da viagem. O grupo se uniu em uma sintonia incrível, compartilhando experiências que ficarão guardadas na memória."
       },
       {
         type: "p",
-        text: "Ao final da excurs\u00e3o, os sorrisos eram evidentes. A sensa\u00e7\u00e3o de ter explorado um lugar t\u00e3o belo e aut\u00eantico, acompanhado de pessoas t\u00e3o especiais, fez dessa viagem uma experi\u00eancia transformadora. O Vale do Catimbau n\u00e3o foi apenas um destino; foi um cap\u00edtulo inesquec\u00edvel nas hist\u00f3rias de cada um dos participantes."
+        text: "Ao final da excursão, os sorrisos eram evidentes. A sensação de ter explorado um lugar tão belo e autêntico, acompanhado de pessoas tão especiais, fez dessa viagem uma experiência transformadora. O Vale do Catimbau não foi apenas um destino; foi um capítulo inesquecível nas histórias de cada um dos participantes."
       },
       {
         type: "p",
-        text: "Essa excurs\u00e3o com a Paradise Turismo reafirmou a beleza do viajar: descobrir novos lugares e criar mem\u00f3rias que aquecem o cora\u00e7\u00e3o. Que venha a pr\u00f3xima aventura!"
+        text: "Essa excursão com a Paradise Turismo reafirmou a beleza do viajar: descobrir novos lugares e criar memórias que aquecem o coração. Que venha a próxima aventura!"
+      }
+    ]
+  },
+  "6": {
+    id: 6,
+    title: "Excursão Aérea ao Chile: Uma Viagem que Encantou!",
+    category: "Internacional",
+    date: "Janeiro de 2017",
+    author: "Paradise Turismo",
+    featuredImage: "https://images.unsplash.com/photo-1512100356956-c12872638f59?q=80&w=2000&auto=format&fit=crop",
+    gallery: [
+      "https://images.unsplash.com/photo-1506477331477-33d6d8b3dc85?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1582967788606-a171c1080cb0?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?q=80&w=1000&auto=format&fit=crop"
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Nas f\u00e9rias de janeiro de 2017, a Paradise Turismo proporcionou a um grupo de turistas uma inesquec\u00edvel excurs\u00e3o a\u00e9rea ao Chile. A aventura come\u00e7ou com uma anima\u00e7\u00e3o contagiante no aeroporto, onde todos se reuniram, cheios de expectativa e sorrisos, prontos para explorar as belezas de Santiago e seus arredores."
+      },
+      {
+        type: "p",
+        text: "Durante a viagem, o grupo se encantou com o Centro Hist\u00f3rico de Santiago, onde a rica arquitetura e a hist\u00f3ria da cidade se revelaram em cada esquina. O Mercado Central foi uma experi\u00eancia sensorial \u00fanica, com seus aromas e sabores t\u00edpicos, onde todos puderam degustar deliciosos pratos chilenos. A visita \u00e0 Casa do Poeta Pablo Neruda trouxe \u00e0 tona a magia da literatura, permitindo que os turistas conhecessem um pouco mais sobre a vida e a obra desse \u00edcone."
+      },
+      {
+        type: "p",
+        text: "Valpara\u00edso e Vi\u00f1a del Mar foram paradas imperd\u00edveis, com suas cores vibrantes e paisagens deslumbrantes. Os turistas se divertiram explorando as ladeiras de Valpara\u00edso e relaxando nas praias de Vi\u00f1a del Mar, enquanto a brisa do mar trazia uma sensa\u00e7\u00e3o de liberdade e alegria."
+      },
+      {
+        type: "quote",
+        text: "A experi\u00eancia no Chile foi mais do que uma simples viagem; foi uma verdadeira imers\u00e3o em cultura, gastronomia e momentos inesquec\u00edveis."
+      },
+      {
+        type: "h2",
+        text: "Curiosidades e Sabores"
+      },
+      {
+        type: "p",
+        text: "As emo\u00e7\u00f5es foram palp\u00e1veis! Cada descoberta, cada risada e cada conversa entre os participantes criaram la\u00e7os especiais. O grupo se uniu ainda mais durante uma visita \u00e0 Vin\u00edcola Concha y Toro, onde a degusta\u00e7\u00e3o de vinhos e a hist\u00f3ria da vin\u00edcola encantaram a todos, despertando a curiosidade sobre a cultura vitivin\u00edcola chilena."
+      },
+      {
+        type: "p",
+        text: "Um dos momentos mais memor\u00e1veis foi o show cultural com jantar no Restaurante Bali Hai. A combina\u00e7\u00e3o de boa comida, dan\u00e7as t\u00edpicas e m\u00fasica ao vivo fez todos se sentirem parte da rica cultura chilena, criando uma noite m\u00e1gica e cheia de alegria."
+      },
+      {
+        type: "p",
+        text: "Ao final dessa jornada, o grupo retornou para casa com cora\u00e7\u00f5es cheios de gratid\u00e3o e novas amizades. A experi\u00eancia no Chile foi mais do que uma simples viagem; foi uma verdadeira imers\u00e3o em cultura, gastronomia e momentos inesquec\u00edveis. Todos sa\u00edram com a certeza de que essa aventura ficar\u00e1 marcada para sempre em suas mem\u00f3rias, e muitos j\u00e1 sonham com a pr\u00f3xima viagem juntos!"
       }
     ]
   }
