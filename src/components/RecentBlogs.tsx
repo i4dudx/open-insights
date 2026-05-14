@@ -5,24 +5,24 @@ import { Link } from "react-router-dom";
 const blogs = [
   {
     id: 1,
-    title: "Passeios pelas Ilhas e Dicas de Clima para Viagens",
-    date: "27 de Agosto de 2024",
-    author: "XPERTEAM",
-    image: "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=800&auto=format&fit=crop",
+    title: "São João da Paradise Turismo: Uma Festa Junina Inesquecível!",
+    date: "2026/2027",
+    author: "Paradise Turismo",
+    image: "https://images.unsplash.com/photo-1590480597474-9be467d93a0e?q=80&w=800&auto=format&fit=crop",
   },
   {
-    id: 2,
-    title: "O Guia Definitivo para o Paraíso Tropical",
-    date: "28 de Agosto de 2024",
-    author: "XPERTEAM",
-    image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800&auto=format&fit=crop",
+    id: 4,
+    title: "Excursão Rodoviária: Carnaval no Velho Chico",
+    date: "14 a 17.02.2026",
+    author: "Paradise Turismo",
+    image: "https://images.unsplash.com/photo-1506477331477-33d6d8b3dc85?q=80&w=800&auto=format&fit=crop",
   },
   {
-    id: 3,
-    title: "Explorando Joias Escondidas em Ilhas Remotas",
-    date: "29 de Agosto de 2024",
-    author: "XPERTEAM",
-    image: "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=800&auto=format&fit=crop",
+    id: 9,
+    title: "Excursão Aérea a Gramado: Um Natal Luz Mágico",
+    date: "11 a 15 de novembro de 2025",
+    author: "Paradise Turismo",
+    image: "https://images.unsplash.com/photo-1517400508447-f8dd518b86db?q=80&w=800&auto=format&fit=crop",
   },
 ];
 
