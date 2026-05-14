@@ -302,8 +302,8 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
               whileTap={{ scale: 0.95 }}
               className={cn(
                 "relative h-9 w-9 p-0 font-normal transition-colors flex items-center justify-center rounded-full text-sm",
-                isSelected ? "text-white" : "text-slate-700",
-                !isSelected && !isOutside && "hover:bg-slate-100",
+                isSelected ? "text-white font-bold scale-110" : "text-slate-800",
+                !isSelected && !isOutside && "hover:bg-slate-100 hover:text-slate-900",
                 isOutside && "text-slate-300 opacity-50",
                 isToday && !isSelected && "border border-paradise-blue/30 text-paradise-blue font-bold",
                 buttonProps.className
@@ -322,8 +322,8 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
                   initial={{ scale: 0 }}
                   animate={{ scale: 1 }}
                   className={cn(
-                    "absolute bottom-1 left-1/2 -translate-x-1/2 w-1.5 h-1.5 rounded-full z-20",
-                    isSelected ? "bg-paradise-orange shadow-[0_0_8px_rgba(251,146,60,0.8)]" : "bg-paradise-orange"
+                    "absolute bottom-1 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full z-20 transition-all",
+                    isSelected ? "bg-paradise-orange shadow-[0_0_12px_rgba(251,146,60,1)] scale-125" : "bg-paradise-orange shadow-[0_0_6px_rgba(251,146,60,0.5)]"
                   )}
                 />
               )}
@@ -388,7 +388,7 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
                     )}
                   </div>
 
-                  <div className="flex justify-center bg-slate-50/30 rounded-[2rem] p-4 border border-slate-100/50">
+                  <div className="flex justify-center bg-white rounded-[2rem] p-4 border border-slate-200/60 shadow-[inset_0_2px_4px_rgba(0,0,0,0.02)]">
                     <Calendar
                       mode="range"
                       selected={dateRange}
@@ -400,11 +400,11 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
                       disabled={{ before: new Date() }}
                       classNames={{
                         month: "space-y-4",
-                        caption: "flex justify-between items-center px-2 py-2 mb-2",
-                        caption_label: "text-base font-bold text-slate-900",
-                        nav: "flex items-center gap-1",
-                        nav_button: "h-7 w-7 bg-slate-100/50 hover:bg-slate-200/50 text-slate-600 rounded-full transition-colors flex items-center justify-center border-none",
-                        head_cell: "text-slate-400 font-light text-[0.75rem] uppercase tracking-wider w-9 h-9 flex items-center justify-center",
+                        caption: "flex justify-center items-center px-2 py-2 mb-2 relative",
+                        caption_label: "text-base font-semibold text-slate-900",
+                        nav: "flex items-center gap-1 absolute inset-x-0 justify-between px-2",
+                        nav_button: "h-7 w-7 bg-slate-50 hover:bg-slate-100 text-slate-500 rounded-full transition-colors flex items-center justify-center border border-slate-200/50",
+                        head_cell: "text-slate-600 font-bold text-[0.7rem] uppercase tracking-wider w-9 h-9 flex items-center justify-center",
                         cell: "h-9 w-9 text-center text-sm p-0 relative focus-within:relative focus-within:z-20",
                         day_range_middle: "bg-paradise-blue/5 text-paradise-blue !rounded-none",
                         day_range_start: "rounded-l-full",
@@ -437,10 +437,10 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
                             whileHover={{ scale: 1.05 }}
                             whileTap={{ scale: 0.95 }}
                             className={cn(
-                              "px-6 py-2 rounded-full text-sm font-medium transition-all duration-300",
-                              durationFilter === opt.value
-                                ? "bg-paradise-blue text-white shadow-lg shadow-paradise-blue/25"
-                                : "bg-transparent text-slate-500 border border-slate-200 hover:border-paradise-blue hover:text-paradise-blue"
+                               "h-11 px-6 rounded-full text-sm font-medium transition-all duration-300 border",
+                               durationFilter === opt.value
+                                 ? "bg-gradient-to-r from-paradise-blue to-blue-600 text-white shadow-lg shadow-paradise-blue/30 border-transparent -translate-y-0.5"
+                                 : "bg-white text-slate-500 border-slate-200 hover:border-paradise-blue hover:text-paradise-blue"
                             )}
                           >
                             {opt.label}
