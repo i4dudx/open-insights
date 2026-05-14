@@ -254,19 +254,19 @@ const BLOG_POSTS_DATA: Record<string, any> = {
     content: [
       {
         type: "p",
-        text: "Nas f\u00e9rias de janeiro de 2017, a Paradise Turismo proporcionou a um grupo de turistas uma inesquec\u00edvel excurs\u00e3o a\u00e9rea ao Chile. A aventura come\u00e7ou com uma anima\u00e7\u00e3o contagiante no aeroporto, onde todos se reuniram, cheios de expectativa e sorrisos, prontos para explorar as belezas de Santiago e seus arredores."
+        text: "Nas férias de janeiro de 2017, a Paradise Turismo proporcionou a um grupo de turistas uma inesquecível excursão aérea ao Chile. A aventura começou com uma animação contagiante no aeroporto, onde todos se reuniram, cheios de expectativa e sorrisos, prontos para explorar as belezas de Santiago e seus arredores."
       },
       {
         type: "p",
-        text: "Durante a viagem, o grupo se encantou com o Centro Hist\u00f3rico de Santiago, onde a rica arquitetura e a hist\u00f3ria da cidade se revelaram em cada esquina. O Mercado Central foi uma experi\u00eancia sensorial \u00fanica, com seus aromas e sabores t\u00edpicos, onde todos puderam degustar deliciosos pratos chilenos. A visita \u00e0 Casa do Poeta Pablo Neruda trouxe \u00e0 tona a magia da literatura, permitindo que os turistas conhecessem um pouco mais sobre a vida e a obra desse \u00edcone."
+        text: "Durante a viagem, o grupo se encantou com o Centro Histórico de Santiago, onde a rica arquitetura e a história da cidade se revelaram em cada esquina. O Mercado Central foi uma experiência sensorial única, com seus aromas e sabores típicos, onde todos puderam degustar deliciosos pratos chilenos. A visita à Casa do Poeta Pablo Neruda trouxe à tona a magia da literatura, permitindo que os turistas conhecessem um pouco mais sobre a vida e a obra desse ícone."
       },
       {
         type: "p",
-        text: "Valpara\u00edso e Vi\u00f1a del Mar foram paradas imperd\u00edveis, com suas cores vibrantes e paisagens deslumbrantes. Os turistas se divertiram explorando as ladeiras de Valpara\u00edso e relaxando nas praias de Vi\u00f1a del Mar, enquanto a brisa do mar trazia uma sensa\u00e7\u00e3o de liberdade e alegria."
+        text: "Valparaíso e Viña del Mar foram paradas imperdíveis, com suas cores vibrantes e paisagens deslumbrantes. Os turistas se divertiram explorando as ladeiras de Valparaíso e relaxando nas praias de Viña del Mar, enquanto a brisa do mar trazia uma sensação de liberdade e alegria."
       },
       {
         type: "quote",
-        text: "A experi\u00eancia no Chile foi mais do que uma simples viagem; foi uma verdadeira imers\u00e3o em cultura, gastronomia e momentos inesquec\u00edveis."
+        text: "A experiência no Chile foi mais do que uma simples viagem; foi uma verdadeira imersão em cultura, gastronomia e momentos inesquecíveis."
       },
       {
         type: "h2",
@@ -274,15 +274,62 @@ const BLOG_POSTS_DATA: Record<string, any> = {
       },
       {
         type: "p",
-        text: "As emo\u00e7\u00f5es foram palp\u00e1veis! Cada descoberta, cada risada e cada conversa entre os participantes criaram la\u00e7os especiais. O grupo se uniu ainda mais durante uma visita \u00e0 Vin\u00edcola Concha y Toro, onde a degusta\u00e7\u00e3o de vinhos e a hist\u00f3ria da vin\u00edcola encantaram a todos, despertando a curiosidade sobre a cultura vitivin\u00edcola chilena."
+        text: "As emoções foram palpáveis! Cada descoberta, cada risada e cada conversa entre os participantes criaram laços especiais. O grupo se uniu ainda mais durante uma visita à Vinícola Concha y Toro, onde a degustação de vinhos e a história da vinícola encantaram a todos, despertando a curiosidade sobre a cultura vitivinícola chilena."
       },
       {
         type: "p",
-        text: "Um dos momentos mais memor\u00e1veis foi o show cultural com jantar no Restaurante Bali Hai. A combina\u00e7\u00e3o de boa comida, dan\u00e7as t\u00edpicas e m\u00fasica ao vivo fez todos se sentirem parte da rica cultura chilena, criando uma noite m\u00e1gica e cheia de alegria."
+        text: "Um dos momentos mais memoráveis foi o show cultural com jantar no Restaurante Bali Hai. A combinação de boa comida, danças típicas e música ao vivo fez todos se sentirem parte da rica cultura chilena, criando uma noite mágica e cheia de alegria."
       },
       {
         type: "p",
-        text: "Ao final dessa jornada, o grupo retornou para casa com cora\u00e7\u00f5es cheios de gratid\u00e3o e novas amizades. A experi\u00eancia no Chile foi mais do que uma simples viagem; foi uma verdadeira imers\u00e3o em cultura, gastronomia e momentos inesquec\u00edveis. Todos sa\u00edram com a certeza de que essa aventura ficar\u00e1 marcada para sempre em suas mem\u00f3rias, e muitos j\u00e1 sonham com a pr\u00f3xima viagem juntos!"
+        text: "Ao final dessa jornada, o grupo retornou para casa com corações cheios de gratidão e novas amizades. A experiência no Chile foi mais do que uma simples viagem; foi uma verdadeira imersão em cultura, gastronomia e momentos inesquecíveis. Todos saíram com a certeza de que essa aventura ficará marcada para sempre em suas memórias, e muitos já sonham com a próxima viagem juntos!"
+      }
+    ]
+  },
+  "7": {
+    id: 7,
+    title: "Excurs\u00e3o Rodovi\u00e1ria em Aracaju: Uma Aventura Inesquec\u00edvel!",
+    category: "Nacional",
+    date: "18 a 21.04.2025",
+    author: "Paradise Turismo",
+    featuredImage: "https://images.unsplash.com/photo-1582967788606-a171c1080cb0?q=80&w=2000&auto=format&fit=crop",
+    gallery: [
+      "https://images.unsplash.com/photo-1506477331477-33d6d8b3dc85?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1582967788606-a171c1080cb0?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?q=80&w=1000&auto=format&fit=crop"
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Entre os dias 18 e 21 de abril de 2025, a Paradise Turismo proporcionou uma experi\u00eancia incr\u00edvel a um grupo de turistas durante a Semana Santa em Aracaju. A viagem come\u00e7ou com entusiasmo e expectativas, com todos se reunindo para embarcar em um confort\u00e1vel \u00f4nibus, repleto de alegria e ansiedade para explorar as belezas sergipanas."
+      },
+      {
+        type: "p",
+        text: "Durante a viagem, o grupo explorou os encantos de Aracaju. O passeio de trenzinho pela Orla de Atalaia foi um dos destaques, com a brisa do mar e as paisagens deslumbrantes. O Ocean\u00e1rio encantou a todos, com a diversidade da vida marinha, enquanto o Largo da Gente Sergipana trouxe \u00e0 tona a rica cultura local. A Feira do Turista foi um verdadeiro desfile de sabores e artesanato, onde todos puderam levar um pedacinho da cidade para casa."
+      },
+      {
+        type: "p",
+        text: "As emo\u00e7\u00f5es foram intensas! Risos, hist\u00f3rias compartilhadas e a alegria de descobrir novos lugares criaram la\u00e7os entre os participantes. Momentos de contempla\u00e7\u00e3o na Lagoa dos Tambaquis e nas areias da Praia do Saco foram verdadeiramente especiais, permitindo que todos se conectassem com a natureza e entre si."
+      },
+      {
+        type: "quote",
+        text: "A experi\u00eancia em Aracaju foi muito mais do que uma simples excurs\u00e3o; foi uma celebra\u00e7\u00e3o da vida, da cultura e da amizade."
+      },
+      {
+        type: "h2",
+        text: "Curiosidades e Pontos Tur\u00edsticos"
+      },
+      {
+        type: "p",
+        text: "Curiosidades n\u00e3o faltam: a Passarela do Caranguejo, famosa por seus bares e restaurantes, se tornou o ponto de encontro para muitas selfies e risadas. E a Croa do Gor\u00e9, no Povoado de Mosqueiro, encantou a todos com suas \u00e1guas calmas e tranquilas, sendo um local perfeito para relaxar e apreciar a beleza do entorno."
+      },
+      {
+        type: "p",
+        text: "Os momentos especiais do grupo foram marcados por din\u00e2micas e brincadeiras, que fortaleceram a amizade entre os participantes. A troca de experi\u00eancias e a anima\u00e7\u00e3o em cada passeio tornaram a viagem ainda mais memor\u00e1vel."
+      },
+      {
+        type: "p",
+        text: "Ao final dessa jornada, o grupo retornou para casa com os cora\u00e7\u00f5es cheios de gratid\u00e3o e alegria. A experi\u00eancia em Aracaju foi muito mais do que uma simples excurs\u00e3o; foi uma celebra\u00e7\u00e3o da vida, da cultura e da amizade. Todos sa\u00edram com a promessa de que essa viagem ficar\u00e1 para sempre na mem\u00f3ria, e, sem d\u00favida, ser\u00e1 apenas a primeira de muitas aventuras juntos!"
       }
     ]
   }
