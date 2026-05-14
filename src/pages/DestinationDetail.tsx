@@ -160,12 +160,12 @@ const DestinationDetail = () => {
   return (
     <div className="min-h-screen bg-white text-slate-900 font-sans selection:bg-blue-600 selection:text-white">
       {/* Navbar Minimalista */}
-      <nav className="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-100 px-6 py-4">
+      <nav className="fixed top-0 left-0 right-0 z-50 bg-transparent px-6 py-6">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <Logo />
           <Button 
             onClick={handleWhatsApp}
-            className="bg-gradient-to-r from-blue-600 to-cyan-500 text-white rounded-full px-6 text-sm font-bold border-none hidden sm:flex"
+            className="bg-gradient-to-r from-cyan-400 to-blue-600 text-white rounded-full px-8 py-6 text-sm font-bold border-none hidden sm:flex hover:scale-105 transition-all shadow-lg shadow-blue-500/20"
           >
             Falar com Especialista
           </Button>
