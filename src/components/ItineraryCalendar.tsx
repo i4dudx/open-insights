@@ -321,7 +321,7 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
                   transition={{ type: "spring", bounce: 0.2, duration: 0.6 }}
                 />
               )}
-              {(itineraryOnDay || isSelected) && (
+              {itineraryOnDay && (
                 <motion.div 
                   initial={{ scale: 0 }}
                   animate={{ scale: 1 }}
