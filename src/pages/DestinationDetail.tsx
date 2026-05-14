@@ -58,6 +58,49 @@ const FAQItem = ({ question, answer }: { question: string; answer: string }) => 
   );
 };
 
+const ItineraryDay = ({ item }: { item: { day: number; title: string; desc: string } }) => {
+  const [isOpen, setIsOpen] = useState(false);
+  return (
+    <div className="bg-white rounded-[2rem] border border-slate-100 shadow-sm overflow-hidden transition-all duration-300 hover:shadow-md">
+      <button 
+        onClick={() => setIsOpen(!isOpen)}
+        className="w-full flex items-center justify-between p-6 md:p-8 text-left"
+      >
+        <div className="flex items-center gap-6">
+          <div className="flex-shrink-0 w-12 h-12 rounded-full border-2 border-green-500 flex items-center justify-center text-green-600 font-bold">
+            {item.day}
+          </div>
+          <div>
+            <div className="text-green-500 text-xs font-bold uppercase tracking-wider mb-1">
+              DIA {item.day}
+            </div>
+            <h3 className="text-xl font-bold text-slate-900">{item.title}</h3>
+            <p className="text-slate-400 text-sm mt-1">Clique para ver detalhes</p>
+          </div>
+        </div>
+        <ChevronDown 
+          className={`text-green-500 transition-transform duration-300 ${isOpen ? 'rotate-180' : ''}`} 
+          size={24} 
+        />
+      </button>
+      <AnimatePresence>
+        {isOpen && (
+          <motion.div
+            initial={{ height: 0, opacity: 0 }}
+            animate={{ height: "auto", opacity: 1 }}
+            exit={{ height: 0, opacity: 0 }}
+            className="px-6 md:px-8 pb-8"
+          >
+            <div className="pt-4 border-t border-slate-50 text-slate-600 leading-relaxed">
+              {item.desc}
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </div>
+  );
+};
+
 const faqData = [
   {
     question: "Como faço para reservar?",
@@ -360,51 +403,9 @@ const DestinationDetail = () => {
               { day: 2, title: "CHEGADA E CITY TOUR", desc: "Chegada ao destino, check-in no hotel e início do nosso tour guiado pelos principais pontos históricos e culturais da região." },
               { day: 3, title: "EXPERIÊNCIA EXCLUSIVA", desc: "Dia dedicado às atividades principais do pacote, com acessos VIP e momentos únicos preparados pela equipe Paradise." },
               { day: 4, title: "RETORNO", desc: "Café da manhã no hotel, tempo livre para compras de lembranças e início da nossa viagem de volta com o coração cheio de memórias." }
-            ].map((item, idx) => {
-              const [isOpen, setIsOpen] = useState(false);
-              return (
-                <div 
-                  key={idx}
-                  className="bg-white rounded-[2rem] border border-slate-100 shadow-sm overflow-hidden transition-all duration-300 hover:shadow-md"
-                >
-                  <button 
-                    onClick={() => setIsOpen(!isOpen)}
-                    className="w-full flex items-center justify-between p-6 md:p-8 text-left"
-                  >
-                    <div className="flex items-center gap-6">
-                      <div className="flex-shrink-0 w-12 h-12 rounded-full border-2 border-green-500 flex items-center justify-center text-green-600 font-bold">
-                        {item.day}
-                      </div>
-                      <div>
-                        <div className="text-green-500 text-xs font-bold uppercase tracking-wider mb-1">
-                          DIA {item.day}
-                        </div>
-                        <h3 className="text-xl font-bold text-slate-900">{item.title}</h3>
-                        <p className="text-slate-400 text-sm mt-1">Clique para ver detalhes</p>
-                      </div>
-                    </div>
-                    <ChevronDown 
-                      className={`text-green-500 transition-transform duration-300 ${isOpen ? 'rotate-180' : ''}`} 
-                      size={24} 
-                    />
-                  </button>
-                  <AnimatePresence>
-                    {isOpen && (
-                      <motion.div
-                        initial={{ height: 0, opacity: 0 }}
-                        animate={{ height: "auto", opacity: 1 }}
-                        exit={{ height: 0, opacity: 0 }}
-                        className="px-6 md:px-8 pb-8"
-                      >
-                        <div className="pt-4 border-t border-slate-50 text-slate-600 leading-relaxed">
-                          {item.desc}
-                        </div>
-                      </motion.div>
-                    )}
-                  </AnimatePresence>
-                </div>
-              );
-            })}
+            ].map((item, idx) => (
+              <ItineraryDay key={idx} item={item} />
+            ))}
           </div>
         </div>
       </section>
