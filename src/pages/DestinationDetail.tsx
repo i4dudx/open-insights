@@ -14,114 +14,14 @@ import {
   Send,
   Camera,
   Info,
-  Calendar
+  Calendar,
+  Zap
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { useState } from "react";
+import { useState, useMemo } from "react";
 import { AnimatePresence } from "framer-motion";
 import { Logo } from "@/components/Logo";
-
-const destinations = [
-  {
-    slug: "sao-joao-paraiba",
-    title: "São João na Paraíba Ano VII",
-    heroImage: "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&q=80&w=2000",
-    description: "O Maior São João do Mundo em Campina Grande é uma experiência inigualável de cultura, música e gastronomia nordestina. Durante o mês de junho, a cidade se transforma no epicentro da cultura popular brasileira.",
-    fullContent: "O Maior São João do Mundo em Campina Grande é uma experiência inigualável de cultura, música e gastronomia nordestina. Durante o mês de junho, a cidade se transforma no epicentro da cultura popular brasileira. O coração da festa, onde as quadrilhas se apresentam e os grandes shows acontecem. Uma infraestrutura completa para receber turistas de todo o Brasil.",
-    priceOriginal: "2.200",
-    pricePromo: "1.850",
-    features: [
-      { icon: <Map className="w-6 h-6" />, title: "Roteiro Completo", desc: "Acesso ao guia detalhado em PDF." },
-      { icon: <ShieldCheck className="w-6 h-6" />, title: "Seguro Viagem", desc: "Cobertura total durante a expedição." },
-      { icon: <Headphones className="w-6 h-6" />, title: "Suporte VIP", desc: "Atendimento 24h via WhatsApp." },
-      { icon: <CheckCircle2 className="w-6 h-6" />, title: "Guia Bilíngue", desc: "Especialista em cultura local." }
-    ],
-    gallery: [
-      "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1514525253344-f814d074e01b?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&q=80&w=800"
-    ]
-  },
-  {
-    slug: "festival-inverno-garanhuns",
-    title: "Festival de Inverno de Garanhuns",
-    heroImage: "https://images.unsplash.com/photo-1514525253344-f814d074e01b?auto=format&fit=crop&q=80&w=2000",
-    description: "O Festival de Inverno de Garanhuns (FIG) é um dos maiores eventos multiculturais do Brasil, unindo música, artes cênicas, literatura e gastronomia.",
-    fullContent: "O Festival de Inverno de Garanhuns (FIG) é um dos maiores eventos multiculturais do Brasil, unindo música, artes cênicas, literatura e gastronomia no clima serrano de Pernambuco. Garanhuns, a Cidade das Flores, oferece um clima ameno e charmoso, ideal para apreciar as diversas manifestações artísticas do festival.",
-    priceOriginal: "650",
-    pricePromo: "480",
-    features: [
-      { icon: <Map className="w-6 h-6" />, title: "Passeios Inclusos", desc: "Visita aos Castelos de Pesqueira." },
-      { icon: <ShieldCheck className="w-6 h-6" />, title: "Seguro Viagem", desc: "Segurança total em todo o trajeto." },
-      { icon: <Headphones className="w-6 h-6" />, title: "Suporte Local", desc: "Equipe presente em Garanhuns." },
-      { icon: <CheckCircle2 className="w-6 h-6" />, title: "Transporte VIP", desc: "Ônibus executivo climatizado." }
-    ],
-    gallery: [
-      "https://images.unsplash.com/photo-1514525253344-f814d074e01b?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1459749411177-042180ce6733?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&q=80&w=800"
-    ]
-  },
-  {
-    slug: "triunfo",
-    title: "Triunfo: O Oásis do Sertão",
-    heroImage: "https://images.unsplash.com/photo-1508739773434-c26b3d09e071?auto=format&fit=crop&q=80&w=2000",
-    description: "Localizada no ponto mais alto de Pernambuco, Triunfo encanta com seu clima serrano e arquitetura histórica.",
-    fullContent: "Localizada no ponto mais alto de Pernambuco, Triunfo encanta com seu clima serrano, arquitetura histórica e o famoso Lago João Barbosa Sitônio. Desfrute de vistas panorâmicas da cidade através do teleférico que cruza o centro histórico.",
-    priceOriginal: "1.100",
-    pricePromo: "890",
-    features: [
-      { icon: <Map className="w-6 h-6" />, title: "Teleférico", desc: "Ingresso incluso para o passeio." },
-      { icon: <ShieldCheck className="w-6 h-6" />, title: "Seguro Viagem", desc: "Tranquilidade garantida no sertão." },
-      { icon: <Headphones className="w-6 h-6" />, title: "Guia Paradise", desc: "Acompanhamento especializado." },
-      { icon: <CheckCircle2 className="w-6 h-6" />, title: "Hospedagem", desc: "Hotéis de categoria turística." }
-    ],
-    gallery: [
-      "https://images.unsplash.com/photo-1508739773434-c26b3d09e071?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&q=80&w=800"
-    ]
-  },
-  {
-    slug: "fernando-de-noronha",
-    title: "Descubra Fernando de Noronha",
-    heroImage: "https://images.unsplash.com/photo-1589903308904-1010c2294adc?auto=format&fit=crop&q=80&w=2000",
-    description: "Fernando de Noronha é um arquipélago brasileiro no Oceano Atlântico, considerado um dos destinos mais deslumbrantes do planeta.",
-    fullContent: "Fernando de Noronha é um arquipélago brasileiro no Oceano Atlântico, considerado um dos destinos mais deslumbrantes do planeta. Com praias de areia branca, águas cristalinas em tons de azul e verde, e uma fauna marinha exuberante, o arquipélago oferece uma experiênica única de ecoturismo e preservação ambiental.",
-    priceOriginal: "4.500",
-    pricePromo: "3.800",
-    features: [
-      { icon: <Map className="w-6 h-6" />, title: "Mergulho", desc: "Snorkeling nas águas cristalinas." },
-      { icon: <ShieldCheck className="w-6 h-6" />, title: "Taxas Inclusas", desc: "Gestão das taxas de preservação." },
-      { icon: <Headphones className="w-6 h-6" />, title: "Transfer VIP", desc: "Transporte exclusivo na ilha." },
-      { icon: <CheckCircle2 className="w-6 h-6" />, title: "Passeio de Barco", desc: "Observação de golfinhos inclusa." }
-    ],
-    gallery: [
-      "https://images.unsplash.com/photo-1589903308904-1010c2294adc?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1516912481808-3406841bd33c?auto=format&fit=crop&q=80&w=800"
-    ]
-  }
-];
-
-const faqData = [
-  {
-    question: "Como faço para reservar?",
-    answer: "Você pode clicar no botão 'Quero meu roteiro' ou entrar em contato diretamente pelo nosso WhatsApp. Nossa equipe guiará você em todo o processo de reserva."
-  },
-  {
-    question: "Quais são as formas de pagamento?",
-    answer: "Aceitamos PIX, boleto bancário e cartões de crédito em até 10x sem juros (dependendo do pacote)."
-  },
-  {
-    question: "O seguro viagem está incluso?",
-    answer: "Sim, todos os nossos pacotes incluem seguro viagem completo para sua total tranquilidade durante toda a expedição."
-  },
-  {
-    question: "Posso cancelar minha reserva?",
-    answer: "Sim, seguimos as normas da EMBRATUR para cancelamentos. Entre em contato conosco o quanto antes caso precise reagendar ou cancelar."
-  }
-];
+import { destinationsData } from "@/data/destinationsData";
 
 const FAQItem = ({ question, answer }: { question: string; answer: string }) => {
   const [isOpen, setIsOpen] = useState(false);
@@ -157,9 +57,28 @@ const FAQItem = ({ question, answer }: { question: string; answer: string }) => 
   );
 };
 
+const faqData = [
+  {
+    question: "Como faço para reservar?",
+    answer: "Você pode clicar no botão 'Quero meu roteiro' ou entrar em contato diretamente pelo nosso WhatsApp. Nossa equipe guiará você em todo o processo de reserva."
+  },
+  {
+    question: "Quais são as formas de pagamento?",
+    answer: "Aceitamos PIX, boleto bancário e cartões de crédito em até 10x sem juros (dependendo do pacote)."
+  },
+  {
+    question: "O seguro viagem está incluso?",
+    answer: "Sim, todos os nossos pacotes incluem seguro viagem completo para sua total tranquilidade durante toda a expedição."
+  },
+  {
+    question: "Posso cancelar minha reserva?",
+    answer: "Sim, seguimos as normas da EMBRATUR para cancelamentos. Entre em contato conosco o quanto antes caso precise reagendar ou cancelar."
+  }
+];
+
 const DestinationDetail = () => {
   const { slug } = useParams();
-  const destination = destinations.find(d => d.slug === slug);
+  const destination = useMemo(() => destinationsData.find(d => d.slug === slug), [slug]);
 
   if (!destination) {
     return (
@@ -172,9 +91,27 @@ const DestinationDetail = () => {
     );
   }
 
+  // Preços simulados baseados no tipo de destino (alguns exemplos)
+  const getPrices = () => {
+    if (slug?.includes('sao-joao')) return { original: "2.200", promo: "1.850" };
+    if (slug?.includes('garanhuns')) return { original: "650", promo: "480" };
+    if (slug?.includes('noronha')) return { original: "4.500", promo: "3.800" };
+    if (slug?.includes('foz')) return { original: "3.200", promo: "2.750" };
+    return { original: "1.200", promo: "890" };
+  };
+
+  const prices = getPrices();
+
   const handleWhatsApp = () => {
     window.open(`https://wa.me/5581982296400?text=Olá! Gostaria de saber mais sobre o roteiro: ${destination.title}`, "_blank");
   };
+
+  const features = [
+    { icon: <Map className="w-6 h-6" />, title: "Roteiro Completo", desc: "Acesso ao guia detalhado em PDF." },
+    { icon: <ShieldCheck className="w-6 h-6" />, title: "Seguro Viagem", desc: "Cobertura total durante a expedição." },
+    { icon: <Headphones className="w-6 h-6" />, title: "Suporte VIP", desc: "Atendimento 24h via WhatsApp." },
+    { icon: <CheckCircle2 className="w-6 h-6" />, title: "Guia Bilíngue", desc: "Especialista em cultura local." }
+  ];
 
   return (
     <div className="min-h-screen bg-white text-slate-900 font-sans selection:bg-blue-600 selection:text-white">
@@ -210,8 +147,8 @@ const DestinationDetail = () => {
             className="max-w-3xl"
           >
             <div className="flex items-center gap-2 mb-6 text-blue-400 font-bold uppercase tracking-widest text-xs">
-              <MapPin size={16} />
-              Expedição Exclusiva
+              <Zap size={16} fill="currentColor" />
+              Expedição Paradise 2026/27
             </div>
             <h1 className="text-5xl md:text-8xl font-serif text-white leading-tight mb-8">
               {destination.title}
@@ -281,21 +218,15 @@ const DestinationDetail = () => {
               <span className="text-blue-600 font-bold uppercase tracking-widest text-sm mb-4 block">Sobre o Destino</span>
               <h2 className="text-4xl md:text-5xl font-serif mb-8 leading-tight">Uma experiência autêntica que aquece o coração</h2>
               <p className="text-slate-600 text-lg leading-relaxed mb-8">
-                {destination.fullContent}
+                {destination.history}
               </p>
               <div className="space-y-4">
-                <div className="flex items-center gap-3 text-slate-800 font-bold">
-                  <CheckCircle2 className="text-blue-500" />
-                  Experiências culturais exclusivas
-                </div>
-                <div className="flex items-center gap-3 text-slate-800 font-bold">
-                  <CheckCircle2 className="text-blue-500" />
-                  Acompanhamento de guias experientes
-                </div>
-                <div className="flex items-center gap-3 text-slate-800 font-bold">
-                  <CheckCircle2 className="text-blue-500" />
-                  Conforto e segurança em cada detalhe
-                </div>
+                {destination.highlights.map((h, i) => (
+                  <div key={i} className="flex items-center gap-3 text-slate-800 font-bold">
+                    <CheckCircle2 className="text-blue-500" />
+                    {h}
+                  </div>
+                ))}
               </div>
             </motion.div>
             
@@ -306,7 +237,7 @@ const DestinationDetail = () => {
               className="relative"
             >
               <div className="aspect-[4/5] rounded-[2.5rem] overflow-hidden shadow-2xl">
-                <img src={destination.gallery[1] || destination.heroImage} alt="Travel" className="w-full h-full object-cover" />
+                <img src={destination.gallery[0] || destination.heroImage} alt={destination.title} className="w-full h-full object-cover" />
               </div>
               {/* Floating Badge */}
               <div className="absolute -bottom-8 -left-8 bg-white p-6 rounded-3xl shadow-xl border border-slate-100 max-w-[200px] hidden sm:block">
@@ -326,7 +257,7 @@ const DestinationDetail = () => {
             <p className="text-slate-500 max-w-xl mx-auto">Tudo o que você precisa para uma viagem sem preocupações e cheia de descobertas.</p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            {destination.features.map((item, idx) => (
+            {features.map((item, idx) => (
               <motion.div
                 key={idx}
                 initial={{ opacity: 0, y: 20 }}
@@ -364,10 +295,10 @@ const DestinationDetail = () => {
             <p className="text-slate-500 text-sm mb-10">Reserve agora e garanta sua vaga nesta expedição única.</p>
             
             <div className="mb-10">
-              <span className="text-slate-400 line-through text-lg block mb-1">De R$ {destination.priceOriginal}</span>
+              <span className="text-slate-400 line-through text-lg block mb-1">De R$ {prices.original}</span>
               <div className="flex items-center justify-center gap-2">
                 <span className="text-slate-900 text-2xl font-bold">R$</span>
-                <span className="text-slate-900 text-6xl md:text-7xl font-serif leading-none tracking-tighter">{destination.pricePromo}</span>
+                <span className="text-slate-900 text-6xl md:text-7xl font-serif leading-none tracking-tighter">{prices.promo}</span>
               </div>
               <span className="text-slate-500 text-xs font-bold uppercase tracking-widest mt-4 block">por pessoa no pacote completo</span>
             </div>
@@ -395,7 +326,7 @@ const DestinationDetail = () => {
             <p className="text-slate-500 max-w-xl mx-auto">Vislumbres do que espera por você nesta jornada inesquecível.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {destination.gallery.map((img, idx) => (
+            {destination.gallery.slice(0, 3).map((img, idx) => (
               <motion.div
                 key={idx}
                 initial={{ opacity: 0, scale: 0.95 }}
@@ -469,7 +400,7 @@ const DestinationDetail = () => {
             </Link>
           </div>
           <div className="text-slate-300 text-[10px] font-bold uppercase tracking-[0.3em]">
-            © 2024 Paradise Turismo. Todos os direitos reservados.
+            © 2026 Paradise Turismo. Todos os direitos reservados.
           </div>
         </div>
       </footer>
