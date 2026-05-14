@@ -288,7 +288,7 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
     const itineraryOnDay = itineraries.find(item => {
       const start = startOfDay(parseISO(item.inicio));
       const end = startOfDay(parseISO(item.fim));
-      return (isSelected || isAfter(dateAtStartOfDay, start) || isSameDay(dateAtStartOfDay, start)) && 
+      return (isAfter(dateAtStartOfDay, start) || isSameDay(dateAtStartOfDay, start)) && 
              (isBefore(dateAtStartOfDay, end) || isSameDay(dateAtStartOfDay, end));
     });
 
