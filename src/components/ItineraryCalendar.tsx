@@ -274,9 +274,10 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
     
     if (dayRender.isHidden) return null;
 
-    const isSelected = dayRender.selected;
-    const isToday = dayRender.today;
-    const isOutside = dayRender.outside;
+    // Acessando modificadores ativos de forma segura
+    const isSelected = dayRender.activeModifiers.selected;
+    const isToday = dayRender.activeModifiers.today;
+    const isOutside = dayRender.activeModifiers.outside;
     
     const itineraryOnDay = itineraries.find(item => {
       const start = parseISO(item.inicio);
@@ -293,12 +294,7 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
           <TooltipTrigger asChild>
             <motion.button
               type="button"
-              onClick={buttonProps.onClick}
-              onMouseEnter={buttonProps.onMouseEnter}
-              onMouseLeave={buttonProps.onMouseLeave}
-              onFocus={buttonProps.onFocus}
-              onBlur={buttonProps.onBlur}
-              disabled={buttonProps.disabled}
+              {...buttonProps}
               whileHover={{ scale: 1.1 }}
               whileTap={{ scale: 0.95 }}
               className={cn(
@@ -324,7 +320,7 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
                   animate={{ scale: 1 }}
                   className={cn(
                     "absolute bottom-1 left-1/2 -translate-x-1/2 w-1.5 h-1.5 rounded-full z-20",
-                    isSelected ? "bg-paradise-orange shadow-[0_0_8px_rgba(251,146,60,0.8)]" : "bg-paradise-orange/60"
+                    isSelected ? "bg-paradise-orange shadow-[0_0_8px_rgba(251,146,60,0.8)]" : "bg-paradise-orange"
                   )}
                 />
               )}
