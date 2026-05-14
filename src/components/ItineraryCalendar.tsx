@@ -205,31 +205,34 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
   const [durationFilter, setDurationFilter] = useState<string>("all");
   const [month, setMonth] = useState<Date>(new Date(2026, 5)); // Inicia em Junho de 2026
 
-  // Datas que possuem eventos para destaque no calendário
-  const eventDays = useMemo(() => {
-    const days: Date[] = [];
-    itineraries.forEach(item => {
-      const start = parseISO(item.inicio);
-      const end = parseISO(item.fim);
-      let current = start;
-      while (isBefore(current, end) || isSameDay(current, end)) {
-        days.push(new Date(current));
-        current = addDays(current, 1);
+  // Itinerários filtrados apenas por duração (para mostrar os pontos no calendário)
+  const filteredByType = useMemo(() => {
+    return itineraries.filter(item => {
+      if (durationFilter !== "all") {
+        const days = parseInt(durationFilter);
+        if (days === 5) {
+          if (item.duracao < 4) return false;
+        } else if (days === 3) {
+          if (item.duracao < 2 || item.duracao > 3) return false;
+        } else if (item.duracao !== days) {
+          return false;
+        }
       }
+      return true;
     });
-    return days;
-  }, []);
+  }, [durationFilter]);
 
   const filteredItineraries = useMemo(() => {
     return itineraries.filter(item => {
-      const start = parseISO(item.inicio);
-      const end = parseISO(item.fim);
+      const start = startOfDay(parseISO(item.inicio));
+      const end = startOfDay(parseISO(item.fim));
       
       // Filtro por data/período
       if (dateRange?.from) {
         const rangeFrom = startOfDay(dateRange.from);
         const rangeTo = dateRange.to ? startOfDay(dateRange.to) : rangeFrom;
         
+        // Verifica se o roteiro está ativo em QUALQUER dia do período selecionado
         const overlaps = (
           (isAfter(start, rangeFrom) || isSameDay(start, rangeFrom)) && 
           (isBefore(start, rangeTo) || isSameDay(start, rangeTo))
@@ -281,11 +284,12 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
     const isToday = dayRender.activeModifiers.today;
     const isOutside = dayRender.activeModifiers.outside;
     
-    const itineraryOnDay = itineraries.find(item => {
-      const start = parseISO(item.inicio);
-      const end = parseISO(item.fim);
-      return (isAfter(date, start) || isSameDay(date, start)) && 
-             (isBefore(date, end) || isSameDay(date, end));
+    const dateAtStartOfDay = startOfDay(date);
+    const itineraryOnDay = filteredByType.find(item => {
+      const start = startOfDay(parseISO(item.inicio));
+      const end = startOfDay(parseISO(item.fim));
+      return (isAfter(dateAtStartOfDay, start) || isSameDay(dateAtStartOfDay, start)) && 
+             (isBefore(dateAtStartOfDay, end) || isSameDay(dateAtStartOfDay, end));
     });
 
     const { buttonProps } = dayRender;
@@ -317,7 +321,7 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
                   transition={{ type: "spring", bounce: 0.2, duration: 0.6 }}
                 />
               )}
-              {(itineraryOnDay || isSelected) && (
+              {itineraryOnDay && (
                 <motion.div 
                   initial={{ scale: 0 }}
                   animate={{ scale: 1 }}
