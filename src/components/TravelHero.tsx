@@ -5,7 +5,7 @@ import heroNoronha from "@/assets/hero-noronha.jpg";
 
 export const TravelHero = () => {
   return (
-    <section className="relative bg-background pt-32 pb-32 lg:pt-48 lg:pb-48 overflow-hidden">
+    <section className="relative bg-background pt-32 pb-32 lg:pt-48 lg:pb-48 overflow-hidden h-screen">
       {/* Background Image (Fernando de Noronha) + Overlays */}
       <div className="absolute inset-0 z-0">
         <img
@@ -13,9 +13,9 @@ export const TravelHero = () => {
           alt="Fernando de Noronha - Morro Dois Irmãos"
           className="w-full h-full object-cover"
         />
-        {/* Deep blue gradient overlay */}
-        <div className="absolute inset-0 bg-gradient-to-b from-primary/85 via-primary/55 to-primary" />
-        <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/40 to-transparent" />
+        {/* Progressive Gradient Overlay: dark on bottom and left, transparent on right/center */}
+        <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/20 to-transparent" />
       </div>
 
       {/* Top: Headline + CTAs + Social proof */}
@@ -33,10 +33,10 @@ export const TravelHero = () => {
             </span>
           </div>
 
-          <h1 className="text-5xl lg:text-7xl xl:text-8xl font-serif text-white leading-[1.05] mb-8">
+          <h1 className="text-5xl lg:text-7xl xl:text-8xl font-serif text-white leading-[1.15] mb-8">
             Experiências de Viagem
             <br />
-            Memoráveis desde 1993
+            Memoráveis desde <span className="font-bold border-b-2 border-secondary/50">1993</span>
           </h1>
 
           <p className="text-white/70 text-base lg:text-lg max-w-xl mb-10 leading-relaxed">
@@ -46,14 +46,14 @@ export const TravelHero = () => {
           <div className="flex flex-wrap items-center gap-6">
             <Button 
               onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20as%20viagens.", "_blank")}
-              className="bg-secondary hover:bg-secondary/90 text-white rounded-full px-8 py-6 text-sm font-bold tracking-[0.15em] uppercase shadow-2xl shadow-secondary/40 transition-all hover:translate-y-[-2px]"
+              className="bg-gradient-to-r from-secondary to-orange-600 hover:from-orange-600 hover:to-secondary text-white rounded-full px-8 py-6 text-sm font-bold tracking-[0.15em] uppercase shadow-2xl shadow-secondary/30 transition-all hover:translate-y-[-2px] border-none"
             >
               Saiba Mais
             </Button>
             <Button
               variant="outline"
               onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20reservar%20uma%20viagem.", "_blank")}
-              className="border-white/30 text-white bg-white/5 hover:bg-white/10 rounded-full px-8 py-6 text-sm font-bold tracking-[0.15em] uppercase backdrop-blur-md transition-all hover:translate-y-[-2px]"
+              className="border-white/50 text-white bg-white/10 hover:bg-white/20 rounded-full px-8 py-6 text-sm font-bold tracking-[0.15em] uppercase backdrop-blur-md transition-all hover:translate-y-[-2px]"
             >
               Reserve Sua Viagem
             </Button>
@@ -65,17 +65,17 @@ export const TravelHero = () => {
                   <img
                     key={i}
                     src={`https://i.pravatar.cc/150?u=traveler${i}`}
-                    className="w-11 h-11 rounded-full border-2 border-[#020617] object-cover"
+                    className="w-11 h-11 rounded-full border-2 border-white object-cover shadow-sm"
                     alt="Cliente"
                   />
                 ))}
-                <div className="w-11 h-11 rounded-full border-2 border-primary bg-secondary flex items-center justify-center text-white text-[10px] font-bold">
+                <div className="w-11 h-11 rounded-full border-2 border-white bg-secondary flex items-center justify-center text-white text-[10px] font-bold shadow-sm">
                   +2k
                 </div>
               </div>
               <div>
-                <p className="text-white font-bold text-sm leading-tight">
-                  2.5K+ <span className="text-white/70 font-medium">Clientes Felizes</span>
+                <p className="text-white font-bold text-xs lg:text-sm leading-tight">
+                  2.5K+ <span className="text-white/80 font-normal">Clientes Felizes</span>
                 </p>
                 <div className="flex items-center gap-2 mt-1">
                   <div className="flex text-yellow-400">

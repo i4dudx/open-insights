@@ -27,13 +27,31 @@ const Index = () => {
         <Logo />
 
         {/* Desktop Menu - Pill */}
-        <div className="hidden lg:flex items-center gap-8 bg-black/40 backdrop-blur-xl shadow-sm border border-white/10 rounded-full px-10 py-4">
-          <Link to="/" className="text-primary text-sm font-bold tracking-wider uppercase">Início</Link>
-          <Link to="/about" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Sobre Nós</Link>
-          <Link to="/destinos" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</Link>
-          <a href="#calendar" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Calendário</a>
-          <Link to="/blog" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Blog</Link>
-          <Link to="/contato" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Contato</Link>
+        <div className="hidden lg:flex items-center gap-10">
+          <Link to="/" className="text-white text-sm font-bold tracking-widest uppercase relative group">
+            Início
+            <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full" />
+          </Link>
+          <Link to="/about" className="text-white/90 hover:text-white text-sm font-semibold tracking-widest uppercase transition-all relative group">
+            Sobre Nós
+            <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full" />
+          </Link>
+          <Link to="/destinos" className="text-white/90 hover:text-white text-sm font-semibold tracking-widest uppercase transition-all relative group">
+            Destinos
+            <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full" />
+          </Link>
+          <a href="#calendar" className="text-white/90 hover:text-white text-sm font-semibold tracking-widest uppercase transition-all relative group">
+            Calendário
+            <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full" />
+          </a>
+          <Link to="/blog" className="text-white/90 hover:text-white text-sm font-semibold tracking-widest uppercase transition-all relative group">
+            Blog
+            <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full" />
+          </Link>
+          <Link to="/contato" className="text-white/90 hover:text-white text-sm font-semibold tracking-widest uppercase transition-all relative group">
+            Contato
+            <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full" />
+          </Link>
         </div>
 
         {/* Right Actions */}
