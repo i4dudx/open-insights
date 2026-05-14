@@ -94,7 +94,7 @@ const BLOG_POSTS_DATA: Record<string, any> = {
       },
       {
         type: "p",
-        text: "Os momentos especiais foram muitos: desde as fotos em grupo em frente a monumentos icônicos até as noites animadas onde todos compartilharam histórias e risadas. Um dos pontos altos foi o cruzeiro pelo Sena em Paris, onde the group se maravilhou com as luzes da cidade refletidas nas águas, criando uma atmosfera mágica."
+        text: "Os momentos especiais foram muitos: desde as fotos em grupo em frente a monumentos icônicos até as noites animadas onde todos compartilharam histórias e risadas. Um dos pontos altos foi o cruzeiro pelo Sena em Paris, onde o grupo se maravilhou com as luzes da cidade refletidas nas águas, criando uma atmosfera mágica."
       },
       {
         type: "p",
@@ -219,7 +219,7 @@ const BLOG_POSTS_DATA: Record<string, any> = {
       },
       {
         type: "p",
-        text: "O centro de Buíque, à noite, foi um capítulo à parte. O Museu da cidade nos transportou para o passado, revelando curiosidades sobre a história local que deixaram todos fascinados. Entre exposições e relatos, the feeling de pertencimento àquela terra tão rica em cultura e tradição cresceu em cada um de nós."
+        text: "O centro de Buíque, à noite, foi um capítulo à parte. O Museu da cidade nos transportou para o passado, revelando curiosidades sobre a história local que deixaram todos fascinados. Entre exposições e relatos, o sentimento de pertencimento àquela terra tão rica em cultura e tradição cresceu em cada um de nós."
       },
       {
         type: "quote",
@@ -335,7 +335,7 @@ const BLOG_POSTS_DATA: Record<string, any> = {
   },
   "8": {
     id: 8,
-    title: "Excurs\u00e3o A\u00e9rea da Paradise Turismo \u00e0 It\u00e1lia \u2013 De Mil\u00e3o a Roma",
+    title: "Excursão Aérea da Paradise Turismo à Itália – De Milão a Roma",
     category: "Internacional",
     date: "12 a 21 de Abril de 2024",
     author: "Paradise Turismo",
@@ -348,35 +348,78 @@ const BLOG_POSTS_DATA: Record<string, any> = {
     content: [
       {
         type: "p",
-        text: "Em abril de 2024, um grupo de viajantes teve a oportunidade de explorar as maravilhas da It\u00e1lia em uma emocionante excurs\u00e3o de 12 dias organizada pela Paradise Turismo. A viagem foi uma verdadeira imers\u00e3o na rica cultura, arte e gastronomia italiana."
+        text: "Em abril de 2024, um grupo de viajantes teve a oportunidade de explorar as maravilhas da Itália em uma emocionante excursão de 12 dias organizada pela Paradise Turismo. A viagem foi uma verdadeira imersão na rica cultura, arte e gastronomia italiana."
       },
       {
         type: "p",
-        text: "A jornada teve in\u00edcio em Mil\u00e3o, onde a energia vibrante da cidade contagiu a todos. Os turistas se encantaram com a majestosa Catedral e se perderam nas boutiques da elegante Galeria Vittorio Emanuele II. A expectativa estava no ar, e cada esquina revelava novos detalhes e hist\u00f3rias."
+        text: "A jornada teve início em Milão, onde a energia vibrante da cidade contagiu a todos. Os turistas se encantaram com a majestosa Catedral e se perderam nas boutiques da elegante Galeria Vittorio Emanuele II. A expectativa estava no ar, e cada esquina revelava novos detalhes e histórias."
       },
       {
         type: "p",
-        text: "O roteiro foi repleto de experi\u00eancias inesquec\u00edveis. Em Assis, a tranquilidade do ambiente religioso envolveu o grupo, especialmente na Bas\u00edlica de S\u00e3o Francisco, onde momentos de reflex\u00e3o e beleza se tornaram marcantes. Veneza encantou com seus famosos canais, onde os participantes navegaram em g\u00f4ndolas, cercados por fachadas hist\u00f3ricas que pareciam flutuar."
+        text: "O roteiro foi repleto de experiências inesquecíveis. Em Assis, a tranquilidade do ambiente religioso envolveu o grupo, especialmente na Basílica de São Francisco, onde momentos de reflexão e beleza se tornaram marcantes. Veneza encantou com seus famosos canais, onde os participantes navegaram em gôndolas, cercados por fachadas históricas que pareciam flutuar."
       },
       {
         type: "quote",
-        text: "Essa aventura na It\u00e1lia n\u00e3o foi apenas uma excurs\u00e3o; foi uma verdadeira celebra\u00e7\u00e3o da vida, da cultura e das conex\u00f5es que fazemos ao viajar."
+        text: "Essa aventura na Itália não foi apenas uma excursão; foi uma verdadeira celebração da vida, da cultura e das conexões que fazemos ao viajar."
       },
       {
         type: "h2",
-        text: "Arte, Hist\u00f3ria e Gastronomia"
+        text: "Arte, História e Gastronomia"
       },
       {
         type: "p",
-        text: "Floren\u00e7a, o ber\u00e7o do Renascimento, trouxe \u00e0 vida obras-primas na Galeria Uffizi e na deslumbrante Catedral de Santa Maria del Fiore. Em Roma, a grandiosidade do Coliseu e a magnific\u00eancia do Vaticano deixaram todos em \u00eastase, enquanto a Fontana di Trevi trouxe a tradi\u00e7\u00e3o de fazer pedidos. A aventura culminou em N\u00e1poles, onde os sabores aut\u00eanticos da pizza napolitana encantaram os paladares, e uma visita a Pompeia adicionou mist\u00e9rio \u00e0 jornada."
+        text: "Florença, o berço do Renascimento, trouxe à vida obras-primas na Galeria Uffizi e na deslumbrante Catedral de Santa Maria del Fiore. Em Roma, a grandiosidade do Coliseu e a magnificência do Vaticano deixaram todos em êxtase, enquanto a Fontana di Trevi trouxe a tradição de fazer pedidos. A aventura culminou em Nápoles, onde os sabores autênticos da pizza napolitana encantaram os paladares, e uma visita a Pompeia adicionou mistério à jornada."
       },
       {
         type: "p",
-        text: "Os turistas ficaram maravilhados ao descobrir que a Catedral de Mil\u00e3o possui mais de 3.000 est\u00e1tuas e que a Fontana di Trevi foi projetada para ser vista de tr\u00e1s para frente! Cada cidade trouxe suas pr\u00f3prias peculiaridades, enriquecendo a experi\u00eancia."
+        text: "Os turistas ficaram maravilhados ao descobrir que a Catedral de Milão possui mais de 3.000 estátuas e que a Fontana di Trevi foi projetada para ser vista de trás para frente! Cada cidade trouxe suas próprias peculiaridades, enriquecendo a experiência."
       },
       {
         type: "p",
-        text: "Ao final da viagem, o grupo retornou com o cora\u00e7\u00e3o cheio de alegria e mem\u00f3rias inesquec\u00edveis. Os participantes voltaram para casa com hist\u00f3rias para contar e um desejo ardente de explorar mais."
+        text: "Ao final da viagem, o grupo retornou com o coração cheio de alegria e memórias inesquecíveis. Os participantes voltaram para casa com histórias para contar e um desejo ardente de explorar mais."
+      }
+    ]
+  },
+  "9": {
+    id: 9,
+    title: "Excurs\u00e3o A\u00e9rea a Gramado: Um Natal Luz M\u00e1gico",
+    category: "Nacional",
+    date: "11 a 15 de novembro de 2025",
+    author: "Paradise Turismo",
+    featuredImage: "https://images.unsplash.com/photo-1517400508447-f8dd518b86db?q=80&w=2000&auto=format&fit=crop",
+    gallery: [
+      "https://images.unsplash.com/photo-1506477331477-33d6d8b3dc85?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1582967788606-a171c1080cb0?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?q=80&w=1000&auto=format&fit=crop"
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Embarcamos numa aventura inesquec\u00edvel com a Paradise Turismo, que come\u00e7ou com a ansiedade e a alegria de um grupo animado, pronto para viver a magia do Natal Luz de Gramado. O c\u00e9u azul e a vista deslumbrante da aeronave j\u00e1 nos prepararam para o que estava por vir."
+      },
+      {
+        type: "p",
+        text: "Durante nossa estadia de 11 a 15 de novembro de 2025, exploramos as encantadoras cidades de Gramado e Canela. A visita \u00e0 Vin\u00edcola Jolimont nos brindou com degusta\u00e7\u00f5es de vinhos locais, enquanto o passeio de Trem Maria Fuma\u00e7a em Bento Gon\u00e7alves nos transportou para um mundo de paisagens deslumbrantes e hist\u00f3rias envolventes. Nova Petr\u00f3polis tamb\u00e9m nos surpreendeu com seu charme, e o jantar no Restaurante Garfo e Bombacha foi um verdadeiro espet\u00e1culo, com o Show Cultural da Noite Ga\u00facha aquecendo nossos cora\u00e7\u00f5es."
+      },
+      {
+        type: "p",
+        text: "As emo\u00e7\u00f5es estavam \u00e0 flor da pele. A cada show do Natal Luz, O Nativitaten e o Grande Desfile, \u00e9ramos envolvidos por uma atmosfera m\u00e1gica, repleta de luzes, m\u00fasica e a alegria contagiante do esp\u00edrito natalino. As risadas, os aplausos e os olhares maravilhados de todos foram momentos que ficar\u00e3o guardados para sempre."
+      },
+      {
+        type: "quote",
+        text: "Essa excurs\u00e3o foi mais do que uma viagem; foi uma verdadeira imers\u00e3o na magia do Natal."
+      },
+      {
+        type: "h2",
+        text: "Experi\u00eancias e Sabores"
+      },
+      {
+        type: "p",
+        text: "Entre os momentos especiais, destacamos as fotos em grupo diante dos atrativos e das decora\u00e7\u00f5es natalinas, al\u00e9m das compras dos deliciosos chocolates nas diversas lojas pelas ruas de Gramado. Tudo isto junto ao sentimento de amizade e companheirismo que cresceu a cada experi\u00eancia compartilhada."
+      },
+      {
+        type: "p",
+        text: "Ao final da viagem, todos concordamos: essa excurs\u00e3o foi mais do que uma viagem; foi uma verdadeira imers\u00e3o na magia do Natal. Voltamos para casa com o cora\u00e7\u00e3o aquecido, novas amizades e mem\u00f3rias que nos acompanhar\u00e3o por toda a vida."
       }
     ]
   }
