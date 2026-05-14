@@ -13,7 +13,8 @@ export const TravelHero = () => {
           alt="Fernando de Noronha - Morro Dois Irmãos"
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-black/40" />
+        <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/40 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
       </div>
 
       {/* Top: Headline + CTAs + Social proof */}
@@ -44,14 +45,13 @@ export const TravelHero = () => {
           <div className="flex flex-wrap items-center gap-6">
             <Button 
               onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20as%20viagens.", "_blank")}
-              className="bg-paradise-orange text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-opacity-90 transition-all flex items-center justify-center gap-2 group"
+              className="bg-gradient-to-r from-paradise-blue to-blue-600 text-white px-8 py-4 rounded-lg font-bold text-lg hover:shadow-lg hover:shadow-paradise-blue/20 transition-all flex items-center justify-center gap-2 group"
             >
               Quero meu roteiro
             </Button>
             <Button
-              variant="outline"
               onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20reservar%20uma%20viagem.", "_blank")}
-              className="border-2 border-white text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white hover:text-black transition-all flex items-center justify-center gap-2"
+              className="bg-white/10 backdrop-blur-md border border-white/20 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white/20 transition-all flex items-center justify-center gap-2"
             >
               Explorar Roteiro
             </Button>

@@ -58,7 +58,7 @@ const Index = () => {
           </button>
           <Button 
             onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20falar%20com%20um%20especialista.", "_blank")}
-            className="bg-paradise-blue text-white px-6 py-2 rounded-full font-medium text-sm hover:bg-paradise-blue/90 transition-all shadow-lg hover:shadow-paradise-blue/20"
+            className="bg-gradient-to-r from-paradise-blue to-blue-600 text-white px-6 py-2 rounded-full font-medium text-sm hover:shadow-lg hover:shadow-paradise-blue/20 transition-all"
           >
             Falar com Especialista
           </Button>
