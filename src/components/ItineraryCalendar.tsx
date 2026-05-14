@@ -205,20 +205,22 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
   const [durationFilter, setDurationFilter] = useState<string>("all");
   const [month, setMonth] = useState<Date>(new Date(2026, 5)); // Inicia em Junho de 2026
 
-  // Datas que possuem eventos para destaque no calendário
-  const eventDays = useMemo(() => {
-    const days: Date[] = [];
-    itineraries.forEach(item => {
-      const start = parseISO(item.inicio);
-      const end = parseISO(item.fim);
-      let current = start;
-      while (isBefore(current, end) || isSameDay(current, end)) {
-        days.push(new Date(current));
-        current = addDays(current, 1);
+  // Itinerários filtrados apenas por duração (para mostrar os pontos no calendário)
+  const filteredByType = useMemo(() => {
+    return itineraries.filter(item => {
+      if (durationFilter !== "all") {
+        const days = parseInt(durationFilter);
+        if (days === 5) {
+          if (item.duracao < 4) return false;
+        } else if (days === 3) {
+          if (item.duracao < 2 || item.duracao > 3) return false;
+        } else if (item.duracao !== days) {
+          return false;
+        }
       }
+      return true;
     });
-    return days;
-  }, []);
+  }, [durationFilter]);
 
   const filteredItineraries = useMemo(() => {
     return itineraries.filter(item => {
