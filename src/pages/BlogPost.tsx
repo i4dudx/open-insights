@@ -94,7 +94,7 @@ const BLOG_POSTS_DATA: Record<string, any> = {
       },
       {
         type: "p",
-        text: "Os momentos especiais foram muitos: desde as fotos em grupo em frente a monumentos icônicos até as noites animadas onde todos compartilharam histórias e risadas. Um dos pontos altos foi o cruzeiro pelo Sena em Paris, onde o grupo se maravilhou com as luzes da cidade refletidas nas águas, criando uma atmosfera mágica."
+        text: "Os momentos especiais foram muitos: desde as fotos em grupo em frente a monumentos icônicos até as noites animadas onde todos compartilharam histórias e risadas. Um dos pontos altos foi o cruzeiro pelo Sena em Paris, onde the group se maravilhou com as luzes da cidade refletidas nas águas, criando uma atmosfera mágica."
       },
       {
         type: "p",
@@ -219,7 +219,7 @@ const BLOG_POSTS_DATA: Record<string, any> = {
       },
       {
         type: "p",
-        text: "O centro de Buíque, à noite, foi um capítulo à parte. O Museu da cidade nos transportou para o passado, revelando curiosidades sobre a história local que deixaram todos fascinados. Entre exposições e relatos, o sentimento de pertencimento àquela terra tão rica em cultura e tradição cresceu em cada um de nós."
+        text: "O centro de Buíque, à noite, foi um capítulo à parte. O Museu da cidade nos transportou para o passado, revelando curiosidades sobre a história local que deixaram todos fascinados. Entre exposições e relatos, the feeling de pertencimento àquela terra tão rica em cultura e tradição cresceu em cada um de nós."
       },
       {
         type: "quote",
@@ -288,7 +288,7 @@ const BLOG_POSTS_DATA: Record<string, any> = {
   },
   "7": {
     id: 7,
-    title: "Excurs\u00e3o Rodovi\u00e1ria em Aracaju: Uma Aventura Inesquec\u00edvel!",
+    title: "Excursão Rodoviária em Aracaju: Uma Aventura Inesquecível!",
     category: "Nacional",
     date: "18 a 21.04.2025",
     author: "Paradise Turismo",
@@ -301,35 +301,82 @@ const BLOG_POSTS_DATA: Record<string, any> = {
     content: [
       {
         type: "p",
-        text: "Entre os dias 18 e 21 de abril de 2025, a Paradise Turismo proporcionou uma experi\u00eancia incr\u00edvel a um grupo de turistas durante a Semana Santa em Aracaju. A viagem come\u00e7ou com entusiasmo e expectativas, com todos se reunindo para embarcar em um confort\u00e1vel \u00f4nibus, repleto de alegria e ansiedade para explorar as belezas sergipanas."
+        text: "Entre os dias 18 e 21 de abril de 2025, a Paradise Turismo proporcionou uma experiência incrível a um grupo de turistas durante a Semana Santa em Aracaju. A viagem começou com entusiasmo e expectativas, com todos se reunindo para embarcar em um confortável ônibus, repleto de alegria e ansiedade para explorar as belezas sergipanas."
       },
       {
         type: "p",
-        text: "Durante a viagem, o grupo explorou os encantos de Aracaju. O passeio de trenzinho pela Orla de Atalaia foi um dos destaques, com a brisa do mar e as paisagens deslumbrantes. O Ocean\u00e1rio encantou a todos, com a diversidade da vida marinha, enquanto o Largo da Gente Sergipana trouxe \u00e0 tona a rica cultura local. A Feira do Turista foi um verdadeiro desfile de sabores e artesanato, onde todos puderam levar um pedacinho da cidade para casa."
+        text: "Durante a viagem, o grupo explorou os encantos de Aracaju. O passeio de trenzinho pela Orla de Atalaia foi um dos destaques, com a brisa do mar e as paisagens deslumbrantes. O Oceanário encantou a todos, com a diversidade da vida marinha, enquanto o Largo da Gente Sergipana trouxe à tona a rica cultura local. A Feira do Turista foi um verdadeiro desfile de sabores e artesanato, onde todos puderam levar um pedacinho da cidade para casa."
       },
       {
         type: "p",
-        text: "As emo\u00e7\u00f5es foram intensas! Risos, hist\u00f3rias compartilhadas e a alegria de descobrir novos lugares criaram la\u00e7os entre os participantes. Momentos de contempla\u00e7\u00e3o na Lagoa dos Tambaquis e nas areias da Praia do Saco foram verdadeiramente especiais, permitindo que todos se conectassem com a natureza e entre si."
+        text: "As emoções foram intensas! Risos, histórias compartilhadas e a alegria de descobrir novos lugares criaram laços entre os participantes. Momentos de contemplação na Lagoa dos Tambaquis e nas areias da Praia do Saco foram verdadeiramente especiais, permitindo que todos se conectassem com a natureza e entre si."
       },
       {
         type: "quote",
-        text: "A experi\u00eancia em Aracaju foi muito mais do que uma simples excurs\u00e3o; foi uma celebra\u00e7\u00e3o da vida, da cultura e da amizade."
+        text: "A experiência em Aracaju foi muito mais do que uma simples excursão; foi uma celebração da vida, da cultura e da amizade."
       },
       {
         type: "h2",
-        text: "Curiosidades e Pontos Tur\u00edsticos"
+        text: "Curiosidades e Pontos Turísticos"
       },
       {
         type: "p",
-        text: "Curiosidades n\u00e3o faltam: a Passarela do Caranguejo, famosa por seus bares e restaurantes, se tornou o ponto de encontro para muitas selfies e risadas. E a Croa do Gor\u00e9, no Povoado de Mosqueiro, encantou a todos com suas \u00e1guas calmas e tranquilas, sendo um local perfeito para relaxar e apreciar a beleza do entorno."
+        text: "Curiosidades não faltam: a Passarela do Caranguejo, famosa por seus bares e restaurantes, se tornou o ponto de encontro para muitas selfies e risadas. E a Croa do Goré, no Povoado de Mosqueiro, encantou a todos com suas águas calmas e tranquilas, sendo um local perfeito para relaxar e apreciar a beleza do entorno."
       },
       {
         type: "p",
-        text: "Os momentos especiais do grupo foram marcados por din\u00e2micas e brincadeiras, que fortaleceram a amizade entre os participantes. A troca de experi\u00eancias e a anima\u00e7\u00e3o em cada passeio tornaram a viagem ainda mais memor\u00e1vel."
+        text: "Os momentos especiais do grupo foram marcados por dinâmicas e brincadeiras, que fortaleceram a amizade entre os participantes. A troca de experiências e a animação em cada passeio tornaram a viagem ainda mais memorável."
       },
       {
         type: "p",
-        text: "Ao final dessa jornada, o grupo retornou para casa com os cora\u00e7\u00f5es cheios de gratid\u00e3o e alegria. A experi\u00eancia em Aracaju foi muito mais do que uma simples excurs\u00e3o; foi uma celebra\u00e7\u00e3o da vida, da cultura e da amizade. Todos sa\u00edram com a promessa de que essa viagem ficar\u00e1 para sempre na mem\u00f3ria, e, sem d\u00favida, ser\u00e1 apenas a primeira de muitas aventuras juntos!"
+        text: "Ao final dessa jornada, o grupo retornou para casa com os corações cheios de gratidão e alegria. A experiência em Aracaju foi muito mais do que uma simples excursão; foi uma celebração da vida, da cultura e da amizade. Todos saíram com a promessa de que essa viagem ficará para sempre na memória, e, sem dúvida, será apenas a primeira de muitas aventuras juntos!"
+      }
+    ]
+  },
+  "8": {
+    id: 8,
+    title: "Excurs\u00e3o A\u00e9rea da Paradise Turismo \u00e0 It\u00e1lia \u2013 De Mil\u00e3o a Roma",
+    category: "Internacional",
+    date: "12 a 21 de Abril de 2024",
+    author: "Paradise Turismo",
+    featuredImage: "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?q=80&w=2000&auto=format&fit=crop",
+    gallery: [
+      "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1543349689-9a4d426bee8e?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1534351590666-13e3e96b5017?q=80&w=1000&auto=format&fit=crop"
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Em abril de 2024, um grupo de viajantes teve a oportunidade de explorar as maravilhas da It\u00e1lia em uma emocionante excurs\u00e3o de 12 dias organizada pela Paradise Turismo. A viagem foi uma verdadeira imers\u00e3o na rica cultura, arte e gastronomia italiana."
+      },
+      {
+        type: "p",
+        text: "A jornada teve in\u00edcio em Mil\u00e3o, onde a energia vibrante da cidade contagiu a todos. Os turistas se encantaram com a majestosa Catedral e se perderam nas boutiques da elegante Galeria Vittorio Emanuele II. A expectativa estava no ar, e cada esquina revelava novos detalhes e hist\u00f3rias."
+      },
+      {
+        type: "p",
+        text: "O roteiro foi repleto de experi\u00eancias inesquec\u00edveis. Em Assis, a tranquilidade do ambiente religioso envolveu o grupo, especialmente na Bas\u00edlica de S\u00e3o Francisco, onde momentos de reflex\u00e3o e beleza se tornaram marcantes. Veneza encantou com seus famosos canais, onde os participantes navegaram em g\u00f4ndolas, cercados por fachadas hist\u00f3ricas que pareciam flutuar."
+      },
+      {
+        type: "quote",
+        text: "Essa aventura na It\u00e1lia n\u00e3o foi apenas uma excurs\u00e3o; foi uma verdadeira celebra\u00e7\u00e3o da vida, da cultura e das conex\u00f5es que fazemos ao viajar."
+      },
+      {
+        type: "h2",
+        text: "Arte, Hist\u00f3ria e Gastronomia"
+      },
+      {
+        type: "p",
+        text: "Floren\u00e7a, o ber\u00e7o do Renascimento, trouxe \u00e0 vida obras-primas na Galeria Uffizi e na deslumbrante Catedral de Santa Maria del Fiore. Em Roma, a grandiosidade do Coliseu e a magnific\u00eancia do Vaticano deixaram todos em \u00eastase, enquanto a Fontana di Trevi trouxe a tradi\u00e7\u00e3o de fazer pedidos. A aventura culminou em N\u00e1poles, onde os sabores aut\u00eanticos da pizza napolitana encantaram os paladares, e uma visita a Pompeia adicionou mist\u00e9rio \u00e0 jornada."
+      },
+      {
+        type: "p",
+        text: "Os turistas ficaram maravilhados ao descobrir que a Catedral de Mil\u00e3o possui mais de 3.000 est\u00e1tuas e que a Fontana di Trevi foi projetada para ser vista de tr\u00e1s para frente! Cada cidade trouxe suas pr\u00f3prias peculiaridades, enriquecendo a experi\u00eancia."
+      },
+      {
+        type: "p",
+        text: "Ao final da viagem, o grupo retornou com o cora\u00e7\u00e3o cheio de alegria e mem\u00f3rias inesquec\u00edveis. Os participantes voltaram para casa com hist\u00f3rias para contar e um desejo ardente de explorar mais."
       }
     ]
   }
