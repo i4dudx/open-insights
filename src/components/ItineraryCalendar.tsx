@@ -21,7 +21,9 @@ import {
   MessageSquare,
   MapPin,
   Search,
-  ArrowRight
+  ArrowRight,
+  ChevronLeft,
+  ChevronRight
 } from "lucide-react";
 import calendarBgParadise from "@/assets/calendar-bg-paradise.jpg";
 import { Link } from "react-router-dom";
