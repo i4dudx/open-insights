@@ -285,12 +285,20 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
              (isBefore(date, end) || isSameDay(date, end));
     });
 
+    const { buttonProps } = dayRender;
+
     return (
       <TooltipProvider>
         <Tooltip>
           <TooltipTrigger asChild>
             <motion.button
-              {...dayRender.buttonProps}
+              type="button"
+              onClick={buttonProps.onClick}
+              onMouseEnter={buttonProps.onMouseEnter}
+              onMouseLeave={buttonProps.onMouseLeave}
+              onFocus={buttonProps.onFocus}
+              onBlur={buttonProps.onBlur}
+              disabled={buttonProps.disabled}
               whileHover={{ scale: 1.1 }}
               whileTap={{ scale: 0.95 }}
               className={cn(
@@ -299,7 +307,7 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
                 !isSelected && !isOutside && "hover:bg-slate-100",
                 isOutside && "text-slate-300 opacity-50",
                 isToday && !isSelected && "border border-paradise-blue/30 text-paradise-blue font-bold",
-                dayRender.buttonProps.className
+                buttonProps.className
               )}
             >
               <span className="relative z-10">{date.getDate()}</span>
