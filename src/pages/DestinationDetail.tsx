@@ -173,14 +173,14 @@ const DestinationDetail = () => {
       </nav>
 
       {/* Hero Section */}
-      <section className="relative h-[90vh] min-h-[600px] flex items-center overflow-hidden">
+      <section className="relative h-screen flex items-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img 
             src={destination.heroImage} 
             alt={destination.title}
             className="w-full h-full object-cover scale-105"
           />
-          <div className="absolute inset-0 bg-black/50" />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/20 to-transparent" />
         </div>
         
         <div className="container relative z-10 mx-auto px-6">
