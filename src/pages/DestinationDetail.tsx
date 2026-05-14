@@ -343,7 +343,72 @@ const DestinationDetail = () => {
         </div>
       </section>
 
-      {/* Depoimentos */}
+      {/* Roteiro de Viagem Section */}
+      <section className="py-24 bg-slate-50">
+        <div className="container mx-auto px-6">
+          <div className="text-center mb-16">
+            <span className="inline-block px-4 py-1.5 rounded-full bg-green-50 text-green-600 text-xs font-bold tracking-widest uppercase mb-4">
+              ROTEIRO
+            </span>
+            <h2 className="text-4xl font-serif font-bold text-slate-900 mb-4">Como será nossa viagem</h2>
+            <p className="text-slate-400">Clique nos dias abaixo para conferir os detalhes.</p>
+          </div>
+
+          <div className="max-w-4xl mx-auto flex flex-col gap-4">
+            {[
+              { day: 1, title: "EMBARQUE E PARTIDA", desc: "Encontro do grupo no ponto combinado para início da nossa jornada. Teremos paradas técnicas para lanches e conforto durante o trajeto." },
+              { day: 2, title: "CHEGADA E CITY TOUR", desc: "Chegada ao destino, check-in no hotel e início do nosso tour guiado pelos principais pontos históricos e culturais da região." },
+              { day: 3, title: "EXPERIÊNCIA EXCLUSIVA", desc: "Dia dedicado às atividades principais do pacote, com acessos VIP e momentos únicos preparados pela equipe Paradise." },
+              { day: 4, title: "RETORNO", desc: "Café da manhã no hotel, tempo livre para compras de lembranças e início da nossa viagem de volta com o coração cheio de memórias." }
+            ].map((item, idx) => {
+              const [isOpen, setIsOpen] = useState(false);
+              return (
+                <div 
+                  key={idx}
+                  className="bg-white rounded-[2rem] border border-slate-100 shadow-sm overflow-hidden transition-all duration-300 hover:shadow-md"
+                >
+                  <button 
+                    onClick={() => setIsOpen(!isOpen)}
+                    className="w-full flex items-center justify-between p-6 md:p-8 text-left"
+                  >
+                    <div className="flex items-center gap-6">
+                      <div className="flex-shrink-0 w-12 h-12 rounded-full border-2 border-green-500 flex items-center justify-center text-green-600 font-bold">
+                        {item.day}
+                      </div>
+                      <div>
+                        <div className="text-green-500 text-xs font-bold uppercase tracking-wider mb-1">
+                          DIA {item.day}
+                        </div>
+                        <h3 className="text-xl font-bold text-slate-900">{item.title}</h3>
+                        <p className="text-slate-400 text-sm mt-1">Clique para ver detalhes</p>
+                      </div>
+                    </div>
+                    <ChevronDown 
+                      className={`text-green-500 transition-transform duration-300 ${isOpen ? 'rotate-180' : ''}`} 
+                      size={24} 
+                    />
+                  </button>
+                  <AnimatePresence>
+                    {isOpen && (
+                      <motion.div
+                        initial={{ height: 0, opacity: 0 }}
+                        animate={{ height: "auto", opacity: 1 }}
+                        exit={{ height: 0, opacity: 0 }}
+                        className="px-6 md:px-8 pb-8"
+                      >
+                        <div className="pt-4 border-t border-slate-50 text-slate-600 leading-relaxed">
+                          {item.desc}
+                        </div>
+                      </motion.div>
+                    )}
+                  </AnimatePresence>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
       <section className="py-24 lg:py-32">
         <div className="container mx-auto px-6">
           <div className="text-center mb-16">
