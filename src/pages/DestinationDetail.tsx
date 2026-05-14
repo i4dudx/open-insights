@@ -22,6 +22,7 @@ import { useState, useMemo } from "react";
 import { AnimatePresence } from "framer-motion";
 import { Logo } from "@/components/Logo";
 import { destinationsData } from "@/data/destinationsData";
+import { Footer } from "@/components/Footer";
 
 const FAQItem = ({ question, answer }: { question: string; answer: string }) => {
   const [isOpen, setIsOpen] = useState(false);
@@ -383,26 +384,7 @@ const DestinationDetail = () => {
         </div>
       </section>
 
-      {/* Footer Minimalista */}
-      <footer className="py-20 border-t border-slate-100">
-        <div className="container mx-auto px-6 text-center">
-          <Logo />
-          <p className="text-slate-400 text-sm mt-8 mb-8 max-w-lg mx-auto leading-relaxed">
-            A Paradise Turismo é sua companheira de viagem definitiva, dedicada a criar jornadas inesquecíveis e experiências perfeitas desde 1993.
-          </p>
-          <div className="flex justify-center gap-4 mb-12">
-            <Link to="/destinos">
-              <Button variant="ghost" className="text-slate-600 font-bold hover:text-blue-600">Ver outros destinos</Button>
-            </Link>
-            <Link to="/blog">
-              <Button variant="ghost" className="text-slate-600 font-bold hover:text-blue-600">Nosso blog</Button>
-            </Link>
-          </div>
-          <div className="text-slate-300 text-[10px] font-bold uppercase tracking-[0.3em]">
-            © 2026 Paradise Turismo. Todos os direitos reservados.
-          </div>
-        </div>
-      </footer>
+      <Footer />
 
       {/* Floating CTA for Mobile */}
       <div className="fixed bottom-6 left-6 right-6 z-40 lg:hidden">
