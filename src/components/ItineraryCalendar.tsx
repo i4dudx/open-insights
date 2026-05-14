@@ -284,11 +284,12 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
     const isToday = dayRender.activeModifiers.today;
     const isOutside = dayRender.activeModifiers.outside;
     
-    const itineraryOnDay = itineraries.find(item => {
-      const start = parseISO(item.inicio);
-      const end = parseISO(item.fim);
-      return (isAfter(date, start) || isSameDay(date, start)) && 
-             (isBefore(date, end) || isSameDay(date, end));
+    const dateAtStartOfDay = startOfDay(date);
+    const itineraryOnDay = filteredByType.find(item => {
+      const start = startOfDay(parseISO(item.inicio));
+      const end = startOfDay(parseISO(item.fim));
+      return (isAfter(dateAtStartOfDay, start) || isSameDay(dateAtStartOfDay, start)) && 
+             (isBefore(dateAtStartOfDay, end) || isSameDay(dateAtStartOfDay, end));
     });
 
     const { buttonProps } = dayRender;
