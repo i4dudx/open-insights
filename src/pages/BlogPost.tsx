@@ -139,7 +139,7 @@ const BlogPost = () => {
           animate={{ opacity: 1, scale: 1 }}
           className="aspect-[21/9] rounded-[3rem] overflow-hidden shadow-2xl border border-border/50"
         >
-          <img src={POST_DATA.featuredImage} alt={POST_DATA.title} className="w-full h-full object-cover" />
+          <img src={post.featuredImage} alt={post.title} className="w-full h-full object-cover" />
         </motion.div>
       </section>
 
@@ -149,7 +149,7 @@ const BlogPost = () => {
           
           {/* Article Body (Left) */}
           <article className="w-full lg:w-2/3 space-y-10">
-            {POST_DATA.content.map((block, idx) => {
+            {post.content.map((block: any, idx: number) => {
               if (block.type === "h2") return <h2 key={idx} className="text-3xl font-bold mt-12 mb-6">{block.text}</h2>;
               if (block.type === "h3") return <h3 key={idx} className="text-2xl font-bold mt-8 mb-4">{block.text}</h3>;
               if (block.type === "p") return <p key={idx} className="text-lg text-foreground/70 leading-relaxed mb-6">{block.text}</p>;
@@ -165,7 +165,7 @@ const BlogPost = () => {
                 <div key={idx} className="bg-white p-8 rounded-3xl border border-border shadow-sm space-y-4">
                   <h4 className="text-xl font-bold text-primary">{block.title}</h4>
                   <ul className="space-y-4">
-                    {block.items?.map((item, i) => (
+                    {block.items?.map((item: string, i: number) => (
                       <li key={i} className="flex items-start gap-3 text-foreground/80">
                         <div className="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary flex-shrink-0" />
                         <span>{item}</span>
@@ -177,28 +177,16 @@ const BlogPost = () => {
               return null;
             })}
 
-            {/* CTA to Destination Page */}
-            <div className="bg-gradient-to-r from-primary to-primary/70 p-10 rounded-3xl flex flex-col md:flex-row items-center justify-between gap-8 my-12 shadow-2xl shadow-primary/20">
-              <div className="text-center md:text-left">
-                <h3 className="text-2xl font-bold text-white mb-2">Inspirado por Bali?</h3>
-                <p className="text-white/80">Confira nosso guia completo de destino e planeje sua viagem.</p>
-              </div>
-              <Link to="/destinos/bali">
-                <Button className="bg-white text-primary hover:bg-slate-100 font-bold px-8 py-6 rounded-xl flex items-center gap-2 border-none">
-                  VER DETALHES DO DESTINO
-                  <ChevronRight size={18} />
-                </Button>
-              </Link>
-            </div>
-
             {/* Gallery */}
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 my-12">
-              {POST_DATA.gallery.map((img, i) => (
-                <div key={i} className={`overflow-hidden rounded-3xl border border-border ${i === 0 ? 'md:col-span-2' : ''}`}>
-                  <img src={img} alt="Gallery item" className="w-full h-64 object-cover hover:scale-105 transition-transform duration-500" />
-                </div>
-              ))}
-            </div>
+            {post.gallery && post.gallery.length > 0 && (
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 my-12">
+                {post.gallery.map((img: string, i: number) => (
+                  <div key={i} className={`overflow-hidden rounded-3xl border border-border ${i === 0 ? 'md:col-span-2' : ''}`}>
+                    <img src={img} alt="Gallery item" className="w-full h-64 object-cover hover:scale-105 transition-transform duration-500" />
+                  </div>
+                ))}
+              </div>
+            )}
 
             {/* Article Footer / Share */}
             <div className="pt-12 border-t border-border flex flex-col md:flex-row items-center justify-between gap-8">
