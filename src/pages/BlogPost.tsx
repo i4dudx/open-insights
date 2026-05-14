@@ -121,7 +121,7 @@ const BLOG_POSTS_DATA: Record<string, any> = {
       },
       {
         type: "p",
-        text: "Durante a viagem, cada cidade revelou seu charme único. Em Lisboa, as ruas de paralelepípedo e os azulejos coloridos contaram histórias antigas, enquanto a visita ao Santuário de Fátima trouxe momentos de reflexão e espiritualidade. Coimbra encantou com sua rica tradição universitária, e o Porto, com seu famoso vinho e as vistas deslumbrantes do Rio Douro, fez o coração de todos pulsar mais forte. Braga e Guimarães proporcionaram um mergulho na história, enquanto Aveiro, conhecida como a \"Veneza de Portugal\", impressionou com seus canais pitorescos e a gastronomia deliciosa, como os ovos moles. Óbidos, com suas muralhas medievais, fez todos se apresentarem em um conto de fadas."
+        text: "Durante a viagem, cada cidade revelou seu charme único. Em Lisboa, as ruas de paralelepípedo e os azulejos coloridos contaram histórias antigas, enquanto a visita ao Santuário de Fátima trouxe momentos de reflexão e espiritualidade. Coimbra encantou com sua rica tradição universitária, e o Porto, com seu famoso vinho e as vistas deslumbrantes do Rio Douro, fez o coração de todos pulsar mais forte. Braga e Guimarães proporcionaram um mergulho na história, enquanto Aveiro, conhecida como a \"Veneza de Portugal\", impressionou com seus canais pitorescos e a gastronomia deliciosa, como os ovos moles. Óbidos, com suas muralhas medievais, fez todos se sentirem parte de um conto de fadas."
       },
       {
         type: "p",
@@ -193,6 +193,49 @@ const BLOG_POSTS_DATA: Record<string, any> = {
       {
         type: "p",
         text: "Ao final da viagem, no retorno a Recife, passamos pela graciosa Garanhuns, onde nos deliciamos com um chocolate quente na Chocolataria Sete Colinas. O sentimento era de gratidão e alegria por tudo que vivemos juntos. Foi mais que uma excursão; foi uma celebração de amizade, cultura e as belezas do nosso Brasil. O grupo voltou para casa com o coração cheio de histórias e a certeza de que o Carnaval no Velho Chico foi uma experiência inesquecível!"
+      }
+    ]
+  },
+  "5": {
+    id: 5,
+    title: "Excursão Rodoviária ao Vale do Catimbau: Uma Aventura Inesquecível com a Paradise Turismo",
+    category: "Aventura",
+    date: "28 a 29.09.2024",
+    author: "Paradise Turismo",
+    featuredImage: "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?q=80&w=2000&auto=format&fit=crop",
+    gallery: [
+      "https://images.unsplash.com/photo-1506477331477-33d6d8b3dc85?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1582967788606-a171c1080cb0?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?q=80&w=1000&auto=format&fit=crop"
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Nos dias 28 e 29 de setembro de 2024, um grupo animado de turistas da Paradise Turismo embarcou em uma jornada mágica rumo ao Vale do Catimbau, em Bu\u00edque-PE. A viagem come\u00e7ou com um clima de expectativa no ponto de encontro, onde risadas e trocas de hist\u00f3rias j\u00e1 sinalizavam que momentos especiais estavam por vir."
+      },
+      {
+        type: "p",
+        text: "Durante a travessia, a emo\u00e7\u00e3o tomou conta ao subirmos no ic\u00f4nico caminh\u00e3o Pau de Arara. O transporte, com seu charme r\u00fastico, fez a alegria de todos, proporcionando uma experi\u00eancia aut\u00eantica e divertida. As trilhas do Santu\u00e1rio e do Chapad\u00e3o revelaram paisagens deslumbrantes, com forma\u00e7\u00f5es rochosas impressionantes e uma biodiversidade que encantou os olhares curiosos do grupo. Cada passo na trilha era uma descoberta, e a sensa\u00e7\u00e3o de estar em meio \u00e0 natureza era revigorante."
+      },
+      {
+        type: "p",
+        text: "O centro de Bu\u00edque, \u00e0 noite, foi um cap\u00edtulo \u00e0 parte. O Museu da cidade nos transportou para o passado, revelando curiosidades sobre a hist\u00f3ria local que deixaram todos fascinados. Entre exposi\u00e7\u00f5es e relatos, o sentimento de pertencimento \u00e0quela terra t\u00e3o rica em cultura e tradi\u00e7\u00e3o cresceu em cada um de n\u00f3s."
+      },
+      {
+        type: "quote",
+        text: "O Vale do Catimbau n\u00e3o foi apenas um destino; foi um cap\u00edtulo inesquec\u00edvel nas hist\u00f3rias de cada um dos participantes."
+      },
+      {
+        type: "p",
+        text: "Momentos especiais foram registrados a cada atividade, criando la\u00e7os que foram al\u00e9m da viagem. O grupo se uniu em uma sintonia incr\u00edvel, compartilhando experi\u00eancias que ficar\u00e3o guardadas na mem\u00f3ria."
+      },
+      {
+        type: "p",
+        text: "Ao final da excurs\u00e3o, os sorrisos eram evidentes. A sensa\u00e7\u00e3o de ter explorado um lugar t\u00e3o belo e aut\u00eantico, acompanhado de pessoas t\u00e3o especiais, fez dessa viagem uma experi\u00eancia transformadora. O Vale do Catimbau n\u00e3o foi apenas um destino; foi um cap\u00edtulo inesquec\u00edvel nas hist\u00f3rias de cada um dos participantes."
+      },
+      {
+        type: "p",
+        text: "Essa excurs\u00e3o com a Paradise Turismo reafirmou a beleza do viajar: descobrir novos lugares e criar mem\u00f3rias que aquecem o cora\u00e7\u00e3o. Que venha a pr\u00f3xima aventura!"
       }
     ]
   }
