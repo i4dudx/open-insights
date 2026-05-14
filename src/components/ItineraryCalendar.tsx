@@ -224,14 +224,15 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
 
   const filteredItineraries = useMemo(() => {
     return itineraries.filter(item => {
-      const start = parseISO(item.inicio);
-      const end = parseISO(item.fim);
+      const start = startOfDay(parseISO(item.inicio));
+      const end = startOfDay(parseISO(item.fim));
       
       // Filtro por data/período
       if (dateRange?.from) {
         const rangeFrom = startOfDay(dateRange.from);
         const rangeTo = dateRange.to ? startOfDay(dateRange.to) : rangeFrom;
         
+        // Verifica se o roteiro está ativo em QUALQUER dia do período selecionado
         const overlaps = (
           (isAfter(start, rangeFrom) || isSameDay(start, rangeFrom)) && 
           (isBefore(start, rangeTo) || isSameDay(start, rangeTo))
