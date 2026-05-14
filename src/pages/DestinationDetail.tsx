@@ -350,14 +350,13 @@ const DestinationDetail = () => {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
-              { name: "Alzenir Nascimento", text: "Sou cliente da Paradise Turismo há alguns anos, sempre realizando viagens nacionais e internacionais. Fico sempre muito satisfeita.", img: "https://i.pravatar.cc/100?u=a1" },
-              { name: "Antônio Percebão", text: "O item mais importante é a segurança que a Paradise Turismo nos proporciona. É top, é 10.", img: "https://i.pravatar.cc/100?u=a2" },
-              { name: "Fátima Silva", text: "Viajar com a Paradise Turismo é sinônimo de confiança, seriedade e credibilidade.", img: "https://i.pravatar.cc/100?u=a3" }
+              { name: "Alzenir Nascimento", text: "Sou cliente da Paradise Turismo há alguns anos, sempre realizando viagens nacionais e internacionais. Fico sempre muito satisfeita." },
+              { name: "Antônio Percebão", text: "O item mais importante é a segurança que a Paradise Turismo nos proporciona. É top, é 10." },
+              { name: "Fátima Silva", text: "Viajar com a Paradise Turismo é sinônimo de confiança, seriedade e credibilidade." }
             ].map((item, idx) => (
               <div key={idx} className="bg-white p-8 rounded-[2rem] border border-slate-100 shadow-sm text-center">
-                <img src={item.img} className="w-16 h-16 rounded-full mx-auto mb-6 border-2 border-blue-100" alt={item.name} />
-                <div className="flex justify-center gap-1 mb-4 text-yellow-400">
-                  {[1, 2, 3, 4, 5].map(i => <Star key={i} size={14} fill="currentColor" />)}
+                <div className="flex justify-center gap-1 mb-6 text-yellow-400">
+                  {[1, 2, 3, 4, 5].map(i => <Star key={i} size={16} fill="currentColor" />)}
                 </div>
                 <p className="text-slate-600 italic mb-6 leading-relaxed">"{item.text}"</p>
                 <h4 className="font-bold text-slate-900">{item.name}</h4>
