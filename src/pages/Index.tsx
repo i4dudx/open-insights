@@ -27,25 +27,13 @@ const Index = () => {
         <Logo />
 
         {/* Desktop Menu - Pill */}
-        <div className="hidden lg:flex items-center gap-10 bg-black/40 backdrop-blur-md px-6 py-2 rounded-full border border-white/10">
-          <Link to="/" className="text-white/90 hover:text-white transition-colors font-medium text-sm">
-            Início
-          </Link>
-          <Link to="/about" className="text-white/90 hover:text-white transition-colors font-medium text-sm">
-            Sobre Nós
-          </Link>
-          <Link to="/destinos" className="text-white/90 hover:text-white transition-colors font-medium text-sm">
-            Destinos
-          </Link>
-          <a href="#calendar" className="text-white/90 hover:text-white transition-colors font-medium text-sm">
-            Calendário
-          </a>
-          <Link to="/blog" className="text-white/90 hover:text-white transition-colors font-medium text-sm">
-            Blog
-          </Link>
-          <Link to="/contato" className="text-white/90 hover:text-white transition-colors font-medium text-sm">
-            Contato
-          </Link>
+        <div className="hidden lg:flex items-center gap-8 bg-black/40 backdrop-blur-xl shadow-sm border border-white/10 rounded-full px-10 py-4">
+          <Link to="/" className="text-primary text-sm font-bold tracking-wider uppercase">Início</Link>
+          <Link to="/about" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Sobre Nós</Link>
+          <Link to="/destinos" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</Link>
+          <a href="#calendar" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Calendário</a>
+          <Link to="/blog" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Blog</Link>
+          <Link to="/contato" className="text-white/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Contato</Link>
         </div>
 
         {/* Right Actions */}
@@ -57,10 +45,10 @@ const Index = () => {
             <Search size={18} />
           </button>
           <Button 
-            onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20falar%20com%20um%20especialista.", "_blank")}
-            className="bg-gradient-to-r from-paradise-blue to-blue-600 text-white px-6 py-2 rounded-full font-medium text-sm hover:shadow-lg hover:shadow-paradise-blue/20 transition-all"
+            onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20fazer%20uma%20reserva.", "_blank")}
+            className="bg-secondary hover:bg-secondary/90 text-white rounded-md px-7 py-6 text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 active:scale-95 border-none"
           >
-            Falar com Especialista
+            Reserve Agora
           </Button>
         </div>
 

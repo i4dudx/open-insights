@@ -5,7 +5,7 @@ import heroNoronha from "@/assets/hero-noronha.jpg";
 
 export const TravelHero = () => {
   return (
-    <section className="relative bg-background pt-32 pb-32 lg:pt-48 lg:pb-48 overflow-hidden h-screen">
+    <section className="relative bg-background pt-32 pb-32 lg:pt-48 lg:pb-48 overflow-hidden">
       {/* Background Image (Fernando de Noronha) + Overlays */}
       <div className="absolute inset-0 z-0">
         <img
@@ -13,8 +13,9 @@ export const TravelHero = () => {
           alt="Fernando de Noronha - Morro Dois Irmãos"
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-blue-900/40" />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
+        {/* Deep blue gradient overlay */}
+        <div className="absolute inset-0 bg-gradient-to-b from-primary/85 via-primary/55 to-primary" />
+        <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/40 to-transparent" />
       </div>
 
       {/* Top: Headline + CTAs + Social proof */}
@@ -32,28 +33,29 @@ export const TravelHero = () => {
             </span>
           </div>
 
-          <h1 className="text-4xl lg:text-6xl font-bold text-white mb-6 leading-tight">
+          <h1 className="text-5xl lg:text-7xl xl:text-8xl font-serif text-white leading-[1.05] mb-8">
             Experiências de Viagem
             <br />
             Memoráveis desde 1993
           </h1>
 
-          <p className="text-xl text-white/90 mb-10 max-w-2xl">
+          <p className="text-white/70 text-base lg:text-lg max-w-xl mb-10 leading-relaxed">
             Fundada por especialistas dedicados à arte de viajar, a Paradise Turismo conecta você às melhores experiências do Nordeste e do mundo com segurança e tradição.
           </p>
 
           <div className="flex flex-wrap items-center gap-6">
             <Button 
               onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20as%20viagens.", "_blank")}
-              className="bg-secondary hover:bg-secondary/90 text-white px-8 py-4 rounded-lg font-bold text-lg transition-all flex items-center justify-center gap-2"
+              className="bg-secondary hover:bg-secondary/90 text-white rounded-full px-8 py-6 text-sm font-bold tracking-[0.15em] uppercase shadow-2xl shadow-secondary/40 transition-all hover:translate-y-[-2px]"
             >
               Saiba Mais
             </Button>
             <Button
+              variant="outline"
               onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20reservar%20uma%20viagem.", "_blank")}
-              className="bg-paradise-blue hover:bg-paradise-blue/90 text-white px-8 py-4 rounded-lg font-bold text-lg transition-all flex items-center justify-center gap-2"
+              className="border-white/30 text-white bg-white/5 hover:bg-white/10 rounded-full px-8 py-6 text-sm font-bold tracking-[0.15em] uppercase backdrop-blur-md transition-all hover:translate-y-[-2px]"
             >
-              Reserve sua Viagem
+              Reserve Sua Viagem
             </Button>
 
             {/* Social proof */}
@@ -63,17 +65,17 @@ export const TravelHero = () => {
                   <img
                     key={i}
                     src={`https://i.pravatar.cc/150?u=traveler${i}`}
-                    className="w-12 h-12 rounded-full border-4 border-white/20 overflow-hidden"
+                    className="w-11 h-11 rounded-full border-2 border-[#020617] object-cover"
                     alt="Cliente"
                   />
                 ))}
-                <div className="w-12 h-12 rounded-full border-4 border-white/20 bg-secondary flex items-center justify-center text-white text-[10px] font-bold shadow-sm -ml-4">
+                <div className="w-11 h-11 rounded-full border-2 border-primary bg-secondary flex items-center justify-center text-white text-[10px] font-bold">
                   +2k
                 </div>
               </div>
               <div>
-                <p className="text-white/80 font-medium">
-                  2.5K+ Clientes Felizes
+                <p className="text-white font-bold text-sm leading-tight">
+                  2.5K+ <span className="text-white/70 font-medium">Clientes Felizes</span>
                 </p>
                 <div className="flex items-center gap-2 mt-1">
                   <div className="flex text-yellow-400">
