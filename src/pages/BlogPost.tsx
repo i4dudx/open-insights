@@ -557,15 +557,7 @@ const BlogPost = () => {
             )}
 
             {/* Article Footer */}
-            <div className="pt-12 border-t border-border flex flex-col md:flex-row items-center justify-end gap-8">
-              <div className="flex gap-4">
-                <Button variant="outline" className="rounded-full border-border bg-white text-foreground hover:bg-muted px-8">
-                  Post Anterior
-                </Button>
-                <Button variant="outline" className="rounded-full border-border bg-white text-foreground hover:bg-muted px-8">
-                  Próximo Post
-                </Button>
-              </div>
+            <div className="pt-12 border-t border-border">
             </div>
           </article>
 
