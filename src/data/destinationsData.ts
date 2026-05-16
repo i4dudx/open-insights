@@ -3,6 +3,10 @@ import saoJoao2 from "@/assets/sao-joao-2.png";
 import saoJoao3 from "@/assets/sao-joao-3.png";
 import saoJoao4 from "@/assets/sao-joao-4.png";
 import saoJoao5 from "@/assets/sao-joao-5.png";
+import blogSaoJoao1 from "@/assets/blog-sao-joao-1.png";
+import blogSaoJoao2 from "@/assets/blog-sao-joao-2.png";
+import blogSaoJoao3 from "@/assets/blog-sao-joao-3.png";
+import blogSaoJoao4 from "@/assets/blog-sao-joao-4.png";
 import gallerySaoJoao from "@/assets/gallery-sao-joao.jpg";
 import galleryGaranhuns from "@/assets/gallery-garanhuns.jpg";
 import galleryTriunfo from "@/assets/gallery-triunfo.jpg";
@@ -30,7 +34,7 @@ export const destinationsData: DestinationContent[] = [
     history: "Em sua sétima edição, nossa expedição para o São João de Campina Grande consolidou-se como a escolha premium para quem busca vivenciar a maior festa junina do mundo sem abrir mão do conforto. Desde a nossa primeira edição, buscamos os melhores acessos e as experiências mais autênticas da cultura paraibana.",
     heroImage: gallerySaoJoao,
     highlights: ["Camarote Exclusivo no Parque do Povo", "Tour pelos Engenhos da Região", "Hospedagem de Alto Padrão", "Guia Especialista em Cultura Nordestina"],
-    gallery: [saoJoao1, saoJoao2, saoJoao3, saoJoao4, saoJoao5]
+    gallery: [saoJoao1, saoJoao2, saoJoao3, saoJoao4, saoJoao5, blogSaoJoao1, blogSaoJoao2, blogSaoJoao3, blogSaoJoao4]
   },
   {
     slug: "festival-inverno-garanhuns",
