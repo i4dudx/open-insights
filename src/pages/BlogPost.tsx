@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import { Search, Calendar, User, ChevronRight, Menu, X, ChevronDown, Share2, Facebook, Twitter, Instagram, MessageSquare, Quote } from "lucide-react";
+import { Search, Calendar, User, ChevronRight, Menu, X, ChevronDown, Share2, Facebook, Instagram, MessageSquare, Quote, Twitter } from "lucide-react";
 import { Logo } from "@/components/Logo";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
@@ -556,25 +556,8 @@ const BlogPost = () => {
               </div>
             )}
 
-            {/* Article Footer / Share */}
-            <div className="pt-12 border-t border-border flex flex-col md:flex-row items-center justify-between gap-8">
-              <div className="flex items-center gap-4">
-                <span className="text-sm font-bold uppercase tracking-widest text-muted-foreground">Compartilhar:</span>
-                <div className="flex gap-2">
-                  <button className="w-10 h-10 rounded-full bg-white border border-border flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
-                    <Facebook size={18} />
-                  </button>
-                  <button className="w-10 h-10 rounded-full bg-white border border-border flex items-center justify-center hover:bg-secondary hover:text-white transition-colors">
-                    <Twitter size={18} />
-                  </button>
-                  <button className="w-10 h-10 rounded-full bg-white border border-border flex items-center justify-center hover:bg-pink-600 hover:text-white transition-colors">
-                    <Instagram size={18} />
-                  </button>
-                  <button className="w-10 h-10 rounded-full bg-white border border-border flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
-                    <Share2 size={18} />
-                  </button>
-                </div>
-              </div>
+            {/* Article Footer */}
+            <div className="pt-12 border-t border-border flex flex-col md:flex-row items-center justify-end gap-8">
               <div className="flex gap-4">
                 <Button variant="outline" className="rounded-full border-border bg-white text-foreground hover:bg-muted px-8">
                   Post Anterior
