@@ -16,6 +16,7 @@ import galleryTaquaritinga from "@/assets/gallery-taquaritinga.jpg";
 import fozDoIguacu from "@/assets/foz-do-iguacu.png";
 import saoMiguelGostoso from "@/assets/sao-miguel-gostoso.png";
 import natalGaranhuns from "@/assets/natal-garanhuns.png";
+import natalTaquaritinga from "@/assets/natal-taquaritinga.png";
 
 export interface DestinationContent {
   slug: string;
@@ -157,10 +158,10 @@ export const destinationsData: DestinationContent[] = [
     date: "25 a 27/12/2026",
     description: "Celebre o Natal com o frescor da serra e a tranquilidade que só as montanhas oferecem.",
     history: "Para quem prefere um Natal mais intimista e tranquilo, Taquaritinga do Norte é o refúgio ideal. As luzes de Natal na praça central e a vista das serras oferecem um cenário de paz e renovação.",
-    heroImage: "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=2000",
+    heroImage: natalTaquaritinga,
     highlights: ["Ceia de Natal Serrana", "Missa do Galo Histórica", "Tour pelos Mirantes", "Degustação de Cafés Especiais"],
     gallery: [
-      "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=800",
+      natalTaquaritinga,
       "https://images.unsplash.com/photo-1516528387618-afa90b13e000?auto=format&fit=crop&q=80&w=800",
       "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800"
     ]
