@@ -18,6 +18,7 @@ import saoMiguelGostoso from "@/assets/sao-miguel-gostoso.png";
 import natalGaranhuns from "@/assets/natal-garanhuns.png";
 import natalTaquaritinga from "@/assets/natal-taquaritinga.png";
 import reveillonCamaratuba from "@/assets/reveillon-camaratuba.png";
+import serraDaCapivara from "@/assets/serra-da-capivara.png";
 
 export interface DestinationContent {
   slug: string;
@@ -187,10 +188,10 @@ export const destinationsData: DestinationContent[] = [
     date: "08 a 14/01/2027",
     description: "Expedição Arqueológica. Das pinturas rupestres milenares ao pôr do sol místico na Pedra Furada (PI).",
     history: "A Serra da Capivara é um museu a céu aberto da humanidade. Juntamente com a modernidade de Petrolina e o Rio São Francisco, este roteiro é uma viagem no tempo.",
-    heroImage: "https://images.unsplash.com/photo-1598439210625-5067c578f3f6?auto=format&fit=crop&q=80&w=2000",
+    heroImage: serraDaCapivara,
     highlights: ["Visita à Pedra Furada", "Pinturas Rupestres Milenares", "Pôr do Sol no Rio São Francisco", "Tour pelas Vinícolas de Petrolina"],
     gallery: [
-      "https://images.unsplash.com/photo-1598439210625-5067c578f3f6?auto=format&fit=crop&q=80&w=800",
+      serraDaCapivara,
       "https://images.unsplash.com/photo-1506197603052-3cc9c3a201bd?auto=format&fit=crop&q=80&w=800",
       "https://images.unsplash.com/photo-1512428559083-a401c4383f65?auto=format&fit=crop&q=80&w=800"
     ]
