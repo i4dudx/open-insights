@@ -14,6 +14,7 @@ import galleryBoqueirao from "@/assets/gallery-boqueirao.jpg";
 import gallerySaire from "@/assets/gallery-saire.jpg";
 import galleryTaquaritinga from "@/assets/gallery-taquaritinga.jpg";
 import fozDoIguacu from "@/assets/foz-do-iguacu.png";
+import saoMiguelGostoso from "@/assets/sao-miguel-gostoso.png";
 
 export interface DestinationContent {
   slug: string;
@@ -127,10 +128,10 @@ export const destinationsData: DestinationContent[] = [
     date: "13 a 15/11/2026",
     description: "Pôr do sol, redes ao vento e praias desertas. Onde o sossego encontra o paraíso azul.",
     history: "No litoral norte potiguar, São Miguel do Gostoso e Galinhos oferecem um refúgio da agitação. Galinhos, com seu acesso restrito por barco e charretes, é um dos últimos paraísos intocados do Brasil.",
-    heroImage: "https://images.unsplash.com/photo-1605722243979-fe0be8158232?auto=format&fit=crop&q=80&w=2000",
+    heroImage: saoMiguelGostoso,
     highlights: ["Passeio de Barco em Galinhos", "Pôr do Sol Místico", "Praias de Águas Cristalinas", "Hospedagem à Beira Mar"],
     gallery: [
-      "https://images.unsplash.com/photo-1605722243979-fe0be8158232?auto=format&fit=crop&q=80&w=800",
+      saoMiguelGostoso,
       "https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?auto=format&fit=crop&q=80&w=800",
       "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=800"
     ]
