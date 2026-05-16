@@ -17,6 +17,7 @@ import fozDoIguacu from "@/assets/foz-do-iguacu.png";
 import saoMiguelGostoso from "@/assets/sao-miguel-gostoso.png";
 import natalGaranhuns from "@/assets/natal-garanhuns.png";
 import natalTaquaritinga from "@/assets/natal-taquaritinga.png";
+import reveillonCamaratuba from "@/assets/reveillon-camaratuba.png";
 
 export interface DestinationContent {
   slug: string;
@@ -172,10 +173,10 @@ export const destinationsData: DestinationContent[] = [
     date: "31/12/2026 a 03/01/2027",
     description: "Inicie 2027 onde o rio encontra o mar. Um réveillon pé na areia com energia renovada.",
     history: "A Paradise escolheu um dos destinos mais vibrantes para saudar o novo ano. Barra de Camaratuba une a força da cultura indígena Potiguara com praias selvagens.",
-    heroImage: "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&q=80&w=2000",
+    heroImage: reveillonCamaratuba,
     highlights: ["Festa de Réveillon Exclusiva", "Banho de Rio no Encontro com o Mar", "Visita a Aldeia Potiguara", "Passeio de Buggy nas Dunas"],
     gallery: [
-      "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&q=80&w=800",
+      reveillonCamaratuba,
       "https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?auto=format&fit=crop&q=80&w=800",
       "https://images.unsplash.com/photo-1605722243979-fe0be8158232?auto=format&fit=crop&q=80&w=800"
     ]
