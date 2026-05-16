@@ -2,6 +2,9 @@ import { Play, Star } from "lucide-react";
 import { motion } from "framer-motion";
 import { Button } from "./ui/button";
 import heroNoronha from "@/assets/hero-noronha.jpg";
+import fozDoIguacu from "@/assets/foz-do-iguacu.png";
+import serraDaCapivara from "@/assets/serra-da-capivara.png";
+import maragogi from "@/assets/maragogi.png";
 
 export const TravelHero = () => {
   return (
@@ -103,8 +106,8 @@ export const TravelHero = () => {
             className="hidden sm:block w-[26%] aspect-[3/5] rounded-t-full rounded-b-full overflow-hidden shadow-2xl border-4 border-white/10"
           >
             <img
-              src="https://images.unsplash.com/photo-1516912481808-3406841bd33c?auto=format&fit=crop&q=80&w=800"
-              alt="Lençóis Maranhenses"
+              src={fozDoIguacu}
+              alt="Foz do Iguaçu"
               className="w-full h-full object-cover"
             />
           </motion.div>
@@ -117,8 +120,8 @@ export const TravelHero = () => {
             className="relative w-[58%] sm:w-[36%] aspect-[3/5.2] rounded-t-full rounded-b-full overflow-hidden shadow-[0_30px_70px_-15px_rgba(0,0,0,0.7)] border-4 border-white/20 -mt-12 lg:-mt-20"
           >
             <img
-              src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=1200"
-              alt="Dunas de Jericoacoara"
+              src={serraDaCapivara}
+              alt="Serra da Capivara"
               className="w-full h-full object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
@@ -135,8 +138,8 @@ export const TravelHero = () => {
             className="hidden sm:block w-[26%] aspect-[3/5] rounded-t-full rounded-b-full overflow-hidden shadow-2xl border-4 border-white/10"
           >
             <img
-              src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&q=80&w=800"
-              alt="Rio de Janeiro"
+              src={maragogi}
+              alt="Maragogi"
               className="w-full h-full object-cover"
             />
           </motion.div>
