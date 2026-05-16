@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { Search, Calendar, User, ChevronRight, Menu, X, ChevronDown } from "lucide-react";
+import { Search, Calendar, User, ChevronRight, Menu, X, ChevronDown, Share2, Instagram, Facebook } from "lucide-react";
 import { Logo } from "@/components/Logo";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";

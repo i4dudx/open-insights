@@ -621,19 +621,24 @@ const BlogPost = () => {
               </div>
             </div>
 
-            {/* Related Topics / Newsletter */}
-            <div className="bg-gradient-to-br from-primary to-primary-dark p-8 rounded-[2rem] text-center space-y-6">
+            {/* Social Media Card */}
+            <div className="bg-gradient-to-br from-primary to-primary-dark p-8 rounded-[2rem] text-center space-y-6 text-white">
               <div className="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto">
-                <MessageSquare className="text-white" />
+                <Share2 className="text-white" size={32} />
               </div>
-              <h3 className="text-2xl font-bold">Assine nossa Newsletter</h3>
-              <p className="text-white/80 text-sm">Receba dicas exclusivas de viagem e promoções imperdíveis.</p>
-              <div className="space-y-3">
-                <Input placeholder="Seu e-mail" className="bg-white/20 border-white/10 placeholder:text-white/60 text-white rounded-xl" />
-                <Button className="w-full bg-white text-primary hover:bg-white/90 font-bold py-6 rounded-xl border-none">
-                  Inscrever-se
-                </Button>
+              <h3 className="text-2xl font-bold">Siga nossas Redes</h3>
+              <p className="text-white/80 text-sm">Acompanhe nossos roteiros em tempo real e fique por dentro de todas as novidades.</p>
+              <div className="flex justify-center gap-4">
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="w-12 h-12 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors">
+                  <Instagram size={24} />
+                </a>
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="w-12 h-12 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors">
+                  <Facebook size={24} />
+                </a>
               </div>
+              <Button className="w-full bg-white text-primary hover:bg-white/90 font-bold py-6 rounded-xl border-none">
+                Ver no Instagram
+              </Button>
             </div>
           </aside>
         </div>
