@@ -437,7 +437,7 @@ const DEFAULT_POST = {
 };
 
 const RECENT_POSTS = [
-  { id: 1, title: "São João da Paradise Turismo", date: "2026/2027", image: "https://images.unsplash.com/photo-1590480597474-9be467d93a0e?q=80&w=200&auto=format&fit=crop" },
+  { id: 1, title: "São João da Paradise Turismo", date: "2026/2027", image: blogSaoJoao3 },
   { id: 4, title: "Carnaval no Velho Chico", date: "Fev 2026", image: "https://images.unsplash.com/photo-1506477331477-33d6d8b3dc85?q=80&w=200&auto=format&fit=crop" },
   { id: 9, title: "Natal Luz Gramado", date: "Nov 2025", image: "https://images.unsplash.com/photo-1517400508447-f8dd518b86db?q=80&w=200&auto=format&fit=crop" },
 ];

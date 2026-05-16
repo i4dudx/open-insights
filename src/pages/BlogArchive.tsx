@@ -6,6 +6,7 @@ import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Footer } from "@/components/Footer";
+import blogSaoJoaoCover from "@/assets/blog-sao-joao-3.png";
 
 const BLOG_POSTS = [
   {
@@ -15,7 +16,7 @@ const BLOG_POSTS = [
     author: "Paradise Turismo",
     date: "2026/2027",
     category: "Evento",
-    image: "https://images.unsplash.com/photo-1590480597474-9be467d93a0e?q=80&w=1000&auto=format&fit=crop",
+    image: blogSaoJoaoCover,
   },
   {
     id: 2,

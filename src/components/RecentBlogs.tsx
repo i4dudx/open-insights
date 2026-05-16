@@ -1,6 +1,7 @@
 import { User, Clock } from "lucide-react";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
+import blogSaoJoaoCover from "@/assets/blog-sao-joao-3.png";
 
 const blogs = [
   {
@@ -8,7 +9,7 @@ const blogs = [
     title: "São João da Paradise Turismo: Uma Festa Junina Inesquecível!",
     date: "2026/2027",
     author: "Paradise Turismo",
-    image: "https://images.unsplash.com/photo-1590480597474-9be467d93a0e?q=80&w=800&auto=format&fit=crop",
+    image: blogSaoJoaoCover,
   },
   {
     id: 4,
