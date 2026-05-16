@@ -221,10 +221,10 @@ const BlogArchive = () => {
                 <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="w-12 h-12 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors">
                   <Facebook size={24} />
                 </a>
+                <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" className="w-12 h-12 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors font-bold text-xl">
+                  
+                </a>
               </div>
-              <Button className="w-full bg-white text-primary hover:bg-white/90 font-bold py-6 rounded-xl border-none">
-                Ver no Instagram
-              </Button>
             </div>
           </aside>
 
