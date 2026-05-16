@@ -18,8 +18,8 @@ const BLOG_POSTS_DATA: Record<string, any> = {
     category: "Evento",
     date: "2026/2027",
     author: "Paradise Turismo",
-    featuredImage: blogSaoJoao1,
-    gallery: [blogSaoJoao1, blogSaoJoao2, blogSaoJoao3, blogSaoJoao4],
+    featuredImage: blogSaoJoao3,
+    gallery: [blogSaoJoao1, blogSaoJoao2, blogSaoJoao4],
     content: [
       {
         type: "p",
