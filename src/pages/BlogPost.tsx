@@ -6,6 +6,10 @@ import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Footer } from "@/components/Footer";
+import blogSaoJoao1 from "@/assets/blog-sao-joao-1.png";
+import blogSaoJoao2 from "@/assets/blog-sao-joao-2.png";
+import blogSaoJoao3 from "@/assets/blog-sao-joao-3.png";
+import blogSaoJoao4 from "@/assets/blog-sao-joao-4.png";
 
 const BLOG_POSTS_DATA: Record<string, any> = {
   "1": {
@@ -14,12 +18,8 @@ const BLOG_POSTS_DATA: Record<string, any> = {
     category: "Evento",
     date: "2026/2027",
     author: "Paradise Turismo",
-    featuredImage: "https://images.unsplash.com/photo-1590480597474-9be467d93a0e?q=80&w=2000&auto=format&fit=crop",
-    gallery: [
-      "https://images.unsplash.com/photo-1506477331477-33d6d8b3dc85?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1582967788606-a171c1080cb0?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?q=80&w=1000&auto=format&fit=crop"
-    ],
+    featuredImage: blogSaoJoao1,
+    gallery: [blogSaoJoao1, blogSaoJoao2, blogSaoJoao3, blogSaoJoao4],
     content: [
       {
         type: "p",
