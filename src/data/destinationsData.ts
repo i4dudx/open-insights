@@ -15,6 +15,7 @@ import gallerySaire from "@/assets/gallery-saire.jpg";
 import galleryTaquaritinga from "@/assets/gallery-taquaritinga.jpg";
 import fozDoIguacu from "@/assets/foz-do-iguacu.png";
 import saoMiguelGostoso from "@/assets/sao-miguel-gostoso.png";
+import natalGaranhuns from "@/assets/natal-garanhuns.png";
 
 export interface DestinationContent {
   slug: string;
@@ -142,10 +143,10 @@ export const destinationsData: DestinationContent[] = [
     date: "12 a 13/12/2026",
     description: "A magia das luzes na Suíça Pernambucana. Um natal serrano emocionante para toda a família.",
     history: "O Natal de Garanhuns tornou-se um dos maiores eventos natalinos do Brasil. A cidade se ilumina e o clima frio da serra cria a atmosfera perfeita para celebrar o Natal.",
-    heroImage: "https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&q=80&w=2000",
+    heroImage: natalGaranhuns,
     highlights: ["Desfile de Natal", "Vila de Papai Noel", "Decoração das Praças", "Noite Gastronômica Especial"],
     gallery: [
-      "https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&q=80&w=800",
+      natalGaranhuns,
       "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=800",
       "https://images.unsplash.com/photo-1601581875309-fafbf2d3ed3a?auto=format&fit=crop&q=80&w=800"
     ]
