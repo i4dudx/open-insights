@@ -635,8 +635,8 @@ const BlogPost = () => {
                 <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="w-12 h-12 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors">
                   <Facebook size={24} />
                 </a>
-                <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" className="w-12 h-12 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors font-bold text-xl">
-                  
+                <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" className="w-12 h-12 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors">
+                  <svg className="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.17-2.89-.6-4.13-1.47-.13-.08-.23-.19-.35-.28l-.01 5.38c.01 1.61-.2 3.26-1.01 4.67-1.32 2.37-4.04 3.96-6.77 3.73-3.23-.1-6.1-2.61-6.65-5.8-.62-3.13 1.18-6.63 4.17-7.73.66-.27 1.37-.41 2.08-.43v4.16c-.53.11-1.05.29-1.51.6-.74.52-1.18 1.4-1.22 2.31-.05.9.3 1.84 1.02 2.4.67.55 1.54.76 2.38.63.85-.1 1.67-.62 2.11-1.38.38-.63.51-1.39.49-2.12l.02-12.83z"/></svg>
                 </a>
               </div>
             </div>
