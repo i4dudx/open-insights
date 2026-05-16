@@ -10,6 +10,10 @@ import blogSaoJoao1 from "@/assets/blog-sao-joao-1.png";
 import blogSaoJoao2 from "@/assets/blog-sao-joao-2.png";
 import blogSaoJoao3 from "@/assets/blog-sao-joao-3.png";
 import blogSaoJoao4 from "@/assets/blog-sao-joao-4.png";
+import blogVelhoChico1 from "@/assets/blog-velho-chico-1.png";
+import blogVelhoChico2 from "@/assets/blog-velho-chico-2.png";
+import blogVelhoChico3 from "@/assets/blog-velho-chico-3.png";
+import blogVelhoChico4 from "@/assets/blog-velho-chico-4.png";
 
 const BLOG_POSTS_DATA: Record<string, any> = {
   "1": {
@@ -155,12 +159,8 @@ const BLOG_POSTS_DATA: Record<string, any> = {
     category: "Nacional",
     date: "14 a 17.02.2026",
     author: "Paradise Turismo",
-    featuredImage: "https://images.unsplash.com/photo-1506477331477-33d6d8b3dc85?q=80&w=2000&auto=format&fit=crop",
-    gallery: [
-      "https://images.unsplash.com/photo-1506477331477-33d6d8b3dc85?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1582967788606-a171c1080cb0?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?q=80&w=1000&auto=format&fit=crop"
-    ],
+    featuredImage: blogVelhoChico1,
+    gallery: [blogVelhoChico2, blogVelhoChico3, blogVelhoChico4],
     content: [
       {
         type: "p",
