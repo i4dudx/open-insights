@@ -18,6 +18,7 @@ import saoMiguelGostoso from "@/assets/sao-miguel-gostoso.png";
 import natalGaranhuns from "@/assets/natal-garanhuns.png";
 import natalTaquaritinga from "@/assets/natal-taquaritinga.png";
 import reveillonCamaratuba from "@/assets/reveillon-camaratuba.png";
+import serraDaCapivara from "@/assets/serra-da-capivara.png";
 
 export interface DestinationContent {
   slug: string;
