@@ -19,6 +19,7 @@ import natalGaranhuns from "@/assets/natal-garanhuns.png";
 import natalTaquaritinga from "@/assets/natal-taquaritinga.png";
 import reveillonCamaratuba from "@/assets/reveillon-camaratuba.png";
 import serraDaCapivara from "@/assets/serra-da-capivara.png";
+import maragogi from "@/assets/maragogi.png";
 
 export interface DestinationContent {
   slug: string;
@@ -202,10 +203,10 @@ export const destinationsData: DestinationContent[] = [
     date: "06 a 09/02/2027",
     description: "Troque a folia pelo azul turquesa. Mergulhe nas Galés de Maragogi e na história colonial de Penedo.",
     history: "Alagoas oferece o Carnaval dos sonhos para quem quer fugir da multidão. Das famosas Galés de Maragogi ao charme histórico de Penedo, nas margens do Velho Chico.",
-    heroImage: "https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?auto=format&fit=crop&q=80&w=2000",
+    heroImage: maragogi,
     highlights: ["Mergulho nas Galés de Maragogi", "Tour Histórico em Penedo", "Day Use em Dunas de Marapé", "Gastronomia Marinha Premium"],
     gallery: [
-      "https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?auto=format&fit=crop&q=80&w=800",
+      maragogi,
       "https://images.unsplash.com/photo-1605722243979-fe0be8158232?auto=format&fit=crop&q=80&w=800",
       "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&q=80&w=800"
     ]
