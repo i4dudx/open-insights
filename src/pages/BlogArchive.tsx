@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { Search, Calendar, User, ChevronRight, Menu, X, ChevronDown } from "lucide-react";
+import { Search, Calendar, User, ChevronRight, Menu, X, ChevronDown, Share2, Instagram, Facebook } from "lucide-react";
 import { Logo } from "@/components/Logo";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
@@ -206,6 +206,25 @@ const BlogArchive = () => {
                   </Link>
                 ))}
               </div>
+            </div>
+            {/* Social Media Card */}
+            <div className="bg-gradient-to-br from-primary to-primary-dark p-8 rounded-[2rem] text-center space-y-6 text-white">
+              <div className="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto">
+                <Share2 className="text-white" size={32} />
+              </div>
+              <h3 className="text-2xl font-bold">Siga nossas Redes</h3>
+              <p className="text-white/80 text-sm">Acompanhe nossos roteiros em tempo real e fique por dentro de todas as novidades.</p>
+              <div className="flex justify-center gap-4">
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="w-12 h-12 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors">
+                  <Instagram size={24} />
+                </a>
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="w-12 h-12 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors">
+                  <Facebook size={24} />
+                </a>
+              </div>
+              <Button className="w-full bg-white text-primary hover:bg-white/90 font-bold py-6 rounded-xl border-none">
+                Ver no Instagram
+              </Button>
             </div>
           </aside>
 
