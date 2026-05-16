@@ -2,6 +2,7 @@ import { User, Clock } from "lucide-react";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import blogSaoJoaoCover from "@/assets/blog-sao-joao-3.png";
+import blogVelhoChicoCover from "@/assets/blog-velho-chico-1.png";
 
 const blogs = [
   {
@@ -16,7 +17,7 @@ const blogs = [
     title: "Excursão Rodoviária: Carnaval no Velho Chico",
     date: "14 a 17.02.2026",
     author: "Paradise Turismo",
-    image: "https://images.unsplash.com/photo-1506477331477-33d6d8b3dc85?q=80&w=800&auto=format&fit=crop",
+    image: blogVelhoChicoCover,
   },
   {
     id: 9,

@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Footer } from "@/components/Footer";
 import blogSaoJoaoCover from "@/assets/blog-sao-joao-3.png";
+import blogVelhoChicoCover from "@/assets/blog-velho-chico-1.png";
 
 const BLOG_POSTS = [
   {
@@ -43,7 +44,7 @@ const BLOG_POSTS = [
     author: "Paradise Turismo",
     date: "14 a 17.02.2026",
     category: "Nacional",
-    image: "https://images.unsplash.com/photo-1506477331477-33d6d8b3dc85?q=80&w=1000&auto=format&fit=crop",
+    image: blogVelhoChicoCover,
   },
   {
     id: 5,
