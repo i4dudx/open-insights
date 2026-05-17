@@ -116,7 +116,7 @@ const BlogArchive = () => {
           <Link to="/" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Contato</Link>
         </div>
 
-        <div className="hidden lg:flex items-center gap-3 ml-4">
+        <div className="hidden lg:flex items-center gap-3">
           <Button className="bg-secondary hover:bg-secondary/90 text-white rounded-md px-7 py-6 text-sm font-bold tracking-wider uppercase transition-all hover:scale-105">
             Reserve Agora
           </Button>
