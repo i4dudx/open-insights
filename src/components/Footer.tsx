@@ -28,7 +28,7 @@ export const Footer = () => {
               {[
                 { Icon: Instagram, label: "Instagram", href: "https://www.instagram.com/paradise_turismo/" },
                 { Icon: Facebook, label: "Facebook", href: "#" },
-                { Icon: Mail, label: "Gmail", href: "mailto:contato@paradiseturismo.com.br" }
+                { Icon: Mail, label: "Gmail", href: "mailto:paradiseturismo1@gmail.com" }
               ].map(({ Icon, label, href }, i) => (
                 <a 
                   key={i} 
@@ -69,7 +69,7 @@ export const Footer = () => {
                 </div>
                 <div>
                   <p className="text-white/60 text-xs uppercase tracking-widest font-bold mb-0.5">Endereço de E-mail</p>
-                  <p className="text-xl font-medium">CONTATO@PARADISETURISMO.COM.BR</p>
+                  <p className="text-xl font-medium">PARADISETURISMO1@GMAIL.COM</p>
                 </div>
               </div>
             </div>
