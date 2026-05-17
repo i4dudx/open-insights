@@ -103,33 +103,37 @@ const TestimonialsPage = () => {
 
   return (
     <div className="min-h-screen bg-slate-50 font-sans selection:bg-paradise-orange selection:text-white">
-      {/* Navigation Header */}
-      <header className="relative h-[40vh] min-h-[350px] flex flex-col overflow-hidden">
+      {/* Hero Header */}
+      <header className="relative min-h-[60vh] lg:min-h-[70vh] flex flex-col overflow-hidden">
         {/* Background Image with Overlay */}
         <div 
-          className="absolute inset-0 z-0 bg-cover bg-center"
+          className="absolute inset-0 z-0 bg-cover bg-center transition-transform duration-1000 scale-105"
           style={{ 
             backgroundImage: 'url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=2066&auto=format&fit=crop")',
           }}
         >
-          <div className="absolute inset-0 bg-black/60 backdrop-blur-[2px]" />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/40 to-slate-50" />
         </div>
 
         {/* Navbar */}
         <nav className="relative z-50 flex items-center justify-between px-8 lg:px-12 py-6 max-w-[1600px] mx-auto w-full">
           <Logo />
 
-          {/* Desktop Menu */}
-          <div className="hidden lg:flex items-center gap-8 text-white/90">
-            <Link to="/" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Início</Link>
-            <Link to="/about" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Sobre Nós</Link>
-            <Link to="/roteiros" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Roteiros</Link>
-            <Link to="/blog" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Blog</Link>
+          {/* Desktop Menu - Pill style from Index */}
+          <div className="hidden lg:flex items-center gap-8 bg-black/40 backdrop-blur-xl shadow-sm border border-white/10 rounded-full px-10 py-4 text-white/90">
+            <Link to="/" className="hover:text-secondary text-sm font-semibold tracking-wider uppercase transition-colors">Início</Link>
+            <Link to="/about" className="hover:text-secondary text-sm font-semibold tracking-wider uppercase transition-colors">Sobre Nós</Link>
+            <Link to="/destinos" className="hover:text-secondary text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</Link>
+            <Link to="/blog" className="hover:text-secondary text-sm font-semibold tracking-wider uppercase transition-colors">Blog</Link>
+            <Link to="/contato" className="hover:text-secondary text-sm font-semibold tracking-wider uppercase transition-colors">Contato</Link>
           </div>
 
           {/* Actions */}
           <div className="hidden lg:flex items-center gap-4">
-            <Button className="bg-secondary hover:bg-secondary/90 text-white rounded-full px-8 py-6 text-sm font-bold tracking-wider uppercase transition-all shadow-lg">
+            <Button 
+              onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20fazer%20uma%20reserva.", "_blank")}
+              className="bg-secondary hover:bg-secondary/90 text-white rounded-full px-8 py-6 text-sm font-bold tracking-wider uppercase transition-all shadow-lg hover:scale-105"
+            >
               Reserve Agora
             </Button>
           </div>
@@ -141,31 +145,66 @@ const TestimonialsPage = () => {
         </nav>
 
         {/* Hero Content */}
-        <div className="relative z-10 flex-grow flex flex-col items-center justify-center text-center px-6">
-          <motion.span 
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            className="text-secondary font-bold tracking-[0.2em] uppercase mb-4"
+        <div className="relative z-10 flex-grow flex flex-col items-center justify-center text-center px-6 max-w-5xl mx-auto">
+          <motion.div
+            initial={{ opacity: 0, scale: 0.9 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.8 }}
+            className="mb-8"
           >
-            DEPOIMENTOS
-          </motion.span>
+            <div className="inline-flex items-center gap-2 mb-6">
+              <span className="w-8 h-px bg-secondary" />
+              <span className="text-secondary font-bold tracking-[0.3em] text-xs lg:text-sm uppercase">
+                Depoimentos Reais
+              </span>
+              <span className="w-8 h-px bg-secondary" />
+            </div>
+          </motion.div>
+
           <motion.h1 
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.1 }}
-            className="text-4xl md:text-6xl lg:text-7xl font-serif font-bold text-white mb-6 leading-tight"
+            transition={{ delay: 0.2, duration: 0.8 }}
+            className="text-5xl md:text-7xl lg:text-8xl font-serif font-bold text-white mb-8 leading-[1.1]"
             style={{ fontFamily: "'Cormorant Garamond', serif" }}
           >
             A voz de quem <br className="hidden md:block" /> viaja com a Paradise
           </motion.h1>
+
           <motion.p 
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.4, duration: 0.8 }}
+            className="text-white/80 text-lg md:text-xl max-w-2xl px-4 leading-relaxed"
+          >
+            Sua satisfação é o que nos move há 33 anos. Confira as experiências reais de quem transformou sonhos em roteiros inesquecíveis.
+          </motion.p>
+          
+          <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.2 }}
-            className="text-white/80 text-lg max-w-2xl px-4"
+            transition={{ delay: 0.6, duration: 0.8 }}
+            className="mt-12 flex items-center gap-4"
           >
-            Sua satisfação é o que nos move há 33 anos. Confira as experiências reais de nossos clientes.
-          </motion.p>
+            <div className="flex -space-x-3">
+              {[1, 2, 3, 4].map((i) => (
+                <img
+                  key={i}
+                  src={`https://i.pravatar.cc/150?u=traveler${i}`}
+                  className="w-12 h-12 rounded-full border-2 border-black/20 object-cover"
+                  alt="Viajante"
+                />
+              ))}
+            </div>
+            <div className="text-left">
+              <div className="flex text-yellow-400 mb-1">
+                {[1, 2, 3, 4, 5].map((s) => (
+                  <Star key={s} size={14} fill="currentColor" strokeWidth={0} />
+                ))}
+              </div>
+              <p className="text-white/60 text-xs font-medium uppercase tracking-wider">+2.5k avaliações positivas</p>
+            </div>
+          </motion.div>
         </div>
       </header>
 
