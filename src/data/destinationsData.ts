@@ -42,7 +42,7 @@ export const destinationsData: DestinationContent[] = [
     slug: "sao-joao-paraiba",
     title: "São João na Paraíba 2026 – Ano VIII",
     date: "20 a 24/06/2026",
-    description: "05 dias de muito São Jorro e Forró por Ingá, Alagoa Grande, Areia, Bananeiras, Borborema e Campina Grande.",
+    description: "05 dias de muito São João e Forró por Ingá, Alagoa Grande, Areia, Bananeiras, Borborema e Campina Grande.",
     history: `Entre os dias 20 e 24 de junho de 2026, o roteiro percorre os principais destinos do São João da Paraíba, passando por Ingá, Alagoa Grande, Areia, Bananeiras, Borborema, Campina Grande e Galante. A saída acontece do Recife, com embarques em Candeias, Piedade, Boa Viagem e Derby.
 
 No primeiro dia, a viagem segue para Ingá, com visita ao Sítio Arqueológico da Pedra do Ingá e ao Memorial do Cuscuz, com muito forró pé de serra. Em seguida, o grupo segue para Alagoa Grande, onde será realizado o check-in na pousada. À noite, haverá opção de jantar e transporte opcional para o show de Flávio José em Bananeiras.
