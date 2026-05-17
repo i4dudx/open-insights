@@ -16,61 +16,48 @@ export const Footer = () => {
       
       {/* Optional: Add a very faint SVG world map if available, but dots are cleaner for watermark */}
       
-      <div className="relative z-10 max-w-7xl mx-auto px-6 py-20 lg:py-28">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-16 lg:gap-24">
-          {/* Column 1: About Company */}
-          <div className="space-y-8">
-            <h3 className="text-3xl font-serif font-bold tracking-tight text-white">Sobre a Empresa</h3>
-            <p className="text-white/70 leading-relaxed font-light text-lg">
-              A Paradise Turismo é sua companheira de viagem definitiva, dedicada a criar jornadas inesquecíveis e experiências perfeitas. Acreditamos que cada viagem é uma história esperando para ser contada.
-            </p>
-            <div className="flex gap-4">
-              {[
-                { Icon: Instagram, label: "Instagram", href: "https://www.instagram.com/paradise_turismo/" },
-                { Icon: Facebook, label: "Facebook", href: "#" },
-                { Icon: Mail, label: "Gmail", href: "mailto:paradiseturismo1@gmail.com" }
-              ].map(({ Icon, label, href }, i) => (
-                <a 
-                  key={i} 
-                  href={href} 
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={label}
-                  className="w-11 h-11 rounded-full border border-white/30 flex items-center justify-center transition-all hover:bg-white hover:text-primary hover:scale-110 active:scale-95 bg-transparent"
-                >
-                  <Icon size={18} />
-                </a>
-              ))}
-            </div>
-          </div>
-
-          {/* Column 2: Customer Support */}
-          <div className="space-y-8">
-            <h3 className="text-3xl font-serif font-bold tracking-tight text-white">Suporte ao Cliente</h3>
-            <p className="text-white/70 leading-relaxed font-light text-lg">
-              Nossa dedicada equipe de suporte está disponível 24 horas por dia para garantir que suas viagens sejam tranquilas e sem preocupações.
-            </p>
-            <div className="space-y-6">
-              <div 
-                onClick={() => window.open("https://wa.me/5581982296400", "_blank")}
-                className="flex items-center gap-5 group cursor-pointer"
+      <div className="relative z-10 max-w-7xl mx-auto px-6 py-12 lg:py-16">
+        <div className="flex flex-col items-center justify-center space-y-8">
+          <div className="flex gap-6">
+            {[
+              { Icon: Instagram, label: "Instagram", href: "https://www.instagram.com/paradise_turismo/" },
+              { Icon: Facebook, label: "Facebook", href: "#" },
+              { Icon: Mail, label: "Gmail", href: "mailto:paradiseturismo1@gmail.com" }
+            ].map(({ Icon, label, href }, i) => (
+              <a 
+                key={i} 
+                href={href} 
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={label}
+                className="w-14 h-14 rounded-full border border-white/30 flex items-center justify-center transition-all hover:bg-white hover:text-primary hover:scale-110 active:scale-95 bg-transparent"
               >
-                <div className="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center transition-all group-hover:bg-white/20 group-hover:scale-105">
-                  <Phone size={20} />
-                </div>
-                <div>
-                  <p className="text-white/60 text-xs uppercase tracking-widest font-bold mb-0.5">Número de Telefone</p>
-                  <p className="text-xl font-medium">81- 982296400</p>
-                </div>
+                <Icon size={24} />
+              </a>
+            ))}
+          </div>
+          
+          <div className="flex flex-col md:flex-row items-center gap-8 md:gap-16">
+            <div 
+              onClick={() => window.open("https://wa.me/5581982296400", "_blank")}
+              className="flex items-center gap-4 group cursor-pointer"
+            >
+              <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center transition-all group-hover:bg-white/20">
+                <Phone size={18} />
               </div>
-              <div className="flex items-center gap-5 group cursor-pointer">
-                <div className="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center transition-all group-hover:bg-white/20 group-hover:scale-105">
-                  <Mail size={20} />
-                </div>
-                <div>
-                  <p className="text-white/60 text-xs uppercase tracking-widest font-bold mb-0.5">Endereço de E-mail</p>
-                  <p className="text-xl font-medium">PARADISETURISMO1@GMAIL.COM</p>
-                </div>
+              <div>
+                <p className="text-white/60 text-[10px] uppercase tracking-widest font-bold mb-0.5">Telefone</p>
+                <p className="text-lg font-medium">81- 982296400</p>
+              </div>
+            </div>
+            
+            <div className="flex items-center gap-4 group">
+              <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center transition-all group-hover:bg-white/20">
+                <Mail size={18} />
+              </div>
+              <div>
+                <p className="text-white/60 text-[10px] uppercase tracking-widest font-bold mb-0.5">E-mail</p>
+                <p className="text-lg font-medium">PARADISETURISMO1@GMAIL.COM</p>
               </div>
             </div>
           </div>
