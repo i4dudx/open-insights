@@ -409,6 +409,11 @@ const DestinationDetail = () => {
                       em até 12 parcelas de R$197,00 nos cartões de crédito
                     </span>
                   )}
+                  {slug?.includes('foz') && (
+                    <span className="text-[10px] md:text-xs font-bold mt-2 block opacity-90 uppercase tracking-wider">
+                      Sinal de R$499,00 + 10x R$250,00 nos cartões de crédito
+                    </span>
+                  )}
                 </div>
 
                 <Button 
