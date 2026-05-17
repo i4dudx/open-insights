@@ -74,9 +74,6 @@ const About = () => {
 
           {/* Actions */}
           <div className="hidden lg:flex items-center gap-4">
-            <button className="text-white hover:text-secondary transition-colors">
-              <User size={20} />
-            </button>
             <Button 
               onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20fazer%20uma%20reserva.", "_blank")}
               className="bg-secondary hover:bg-secondary/90 text-white rounded-full px-8 py-6 text-sm font-bold tracking-wider uppercase transition-all shadow-lg hover:shadow-secondary/20"
