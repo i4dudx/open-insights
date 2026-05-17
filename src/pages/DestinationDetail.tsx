@@ -352,9 +352,6 @@ const DestinationDetail = () => {
           >
             <div className="flex flex-col md:flex-row items-center justify-between gap-8">
               <div className="text-center md:text-left">
-                <span className="text-white/70 text-xs font-bold uppercase tracking-widest block mb-2">
-                  6 ANOS OU MAIS
-                </span>
                 <h3 className="text-white text-3xl md:text-5xl font-bold">
                   Pacote completo
                 </h3>
