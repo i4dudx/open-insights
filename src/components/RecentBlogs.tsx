@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import blogSaoJoaoCover from "@/assets/blog-sao-joao-3.png";
 import blogVelhoChicoCover from "@/assets/blog-velho-chico-1.png";
+import gramadoCover from "@/assets/gramado-3.png";
 
 const blogs = [
   {
@@ -24,7 +25,7 @@ const blogs = [
     title: "Excursão Aérea a Gramado: Um Natal Luz Mágico",
     date: "11 a 15 de novembro de 2025",
     author: "Paradise Turismo",
-    image: "https://images.unsplash.com/photo-1517400508447-f8dd518b86db?q=80&w=800&auto=format&fit=crop",
+    image: gramadoCover,
   },
 ];
 

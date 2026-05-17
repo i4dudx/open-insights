@@ -8,6 +8,7 @@ import { Input } from "@/components/ui/input";
 import { Footer } from "@/components/Footer";
 import blogSaoJoaoCover from "@/assets/blog-sao-joao-3.png";
 import blogVelhoChicoCover from "@/assets/blog-velho-chico-1.png";
+import gramadoCover from "@/assets/gramado-3.png";
 
 const BLOG_POSTS = [
   {
@@ -89,7 +90,7 @@ const BLOG_POSTS = [
     author: "Paradise Turismo",
     date: "11 a 15.11.2025",
     category: "Nacional",
-    image: "https://images.unsplash.com/photo-1517400508447-f8dd518b86db?q=80&w=1000&auto=format&fit=crop",
+    image: gramadoCover,
   },
 ];
 
