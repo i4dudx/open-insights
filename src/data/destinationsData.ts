@@ -139,8 +139,12 @@ No último dia, antes do retorno para Recife, haverá visita ao tradicional dist
     slug: "foz-do-iguacu",
     title: "Foz do Iguaçu (Aérea)",
     date: "03 a 07/11/2026",
-    description: "Contemple a força das águas. Uma das sete maravilhas da natureza vivida com suporte completo da Paradise.",
-    history: "As Cataratas do Iguaçu transcendem a ideia comum de turismo. É uma experiência de conexão com a natureza em sua forma mais poderosa. Nosso roteiro aéreo garante que cada momento seja aproveitado com o máximo de conforto.",
+    description: "Um Poema da natureza, de tantas belezas e emoções! Simplesmente, imperdível!!!",
+    history: `Um Poema da natureza, de tantas belezas e emoções! ✨🌿 Simplesmente, imperdível!!! 🌍✈️
+
+A nossa programação inclui passagem aérea Recife-Foz do Iguaçu-Recife voando Gol com taxas inclusas. A ida acontece em 03.11.2026 (03:40h – 10:40h) e o retorno em 07.11.2026 (14:20h – 20:05h).
+
+A experiência conta com 04 diárias no Hotel Viale Iguaçu com café da manhã, transfer in/out, seguro viagem e brinde exclusivo: Bolsa da Paradise Turismo.`,
     heroImage: fozIguacuCover,
     highlights: ["Cataratas (Lado Brasileiro e Argentino)", "Macuco Safari (Opcional)", "Marco das Três Fronteiras", "Parque das Aves"],
     gallery: [
