@@ -1,4 +1,4 @@
-import { MapPin, Users, Clock, Phone, ArrowRight, Star } from "lucide-react";
+import { MapPin, Users, Clock, Phone, ArrowRight, Star, Lock } from "lucide-react";
 import gallerySaoJoao from "@/assets/gallery-sao-joao.jpg";
 import galleryGaranhuns from "@/assets/gallery-garanhuns.jpg";
 import galleryTriunfo from "@/assets/gallery-triunfo.jpg";
@@ -6,6 +6,7 @@ import fozIguacuCover from "@/assets/foz-iguacu-cover.png";
 import { motion } from "framer-motion";
 import { Button } from "./ui/button";
 import { Link } from "react-router-dom";
+import { cn } from "@/lib/utils";
 
 const packages = [
   {
@@ -67,72 +68,104 @@ export const PopularPackages = () => {
 
         {/* Grid */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
-          {packages.map((pkg, index) => (
-            <motion.div
-              key={pkg.id}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: index * 0.1 }}
-              whileHover={{ y: -10 }}
-              className="group rounded-2xl overflow-hidden shadow-2xl transition-all duration-300"
-            >
-              {/* Image Header */}
-              <div className="relative h-64 overflow-hidden">
-                <motion.img 
-                  whileHover={{ scale: 1.1 }}
-                  transition={{ duration: 0.6 }}
-                  src={pkg.image} 
-                  alt={pkg.title}
-                  className="w-full h-full object-cover"
-                />
-                <div className="absolute top-4 left-4 bg-white/20 backdrop-blur-md border border-white/30 rounded-full px-4 py-1.5 flex items-center gap-2">
-                  <MapPin size={14} className="text-white" />
-                  <span className="text-white text-xs font-bold uppercase tracking-wider">{pkg.country}</span>
+          {packages.map((pkg, index) => {
+            const isAvailable = pkg.title === "São João na Paraíba Ano VIII" || pkg.title === "Foz do Iguaçu (Aérea)";
+            
+            return (
+              <motion.div
+                key={pkg.id}
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: index * 0.1 }}
+                whileHover={isAvailable ? { y: -10 } : {}}
+                className={cn(
+                  "group rounded-2xl overflow-hidden shadow-2xl transition-all duration-300",
+                  !isAvailable && "cursor-default"
+                )}
+              >
+                {/* Image Header */}
+                <div className="relative h-64 overflow-hidden">
+                  <motion.img 
+                    whileHover={isAvailable ? { scale: 1.1 } : {}}
+                    transition={{ duration: 0.6 }}
+                    src={pkg.image} 
+                    alt={pkg.title}
+                    className={cn(
+                      "w-full h-full object-cover transition-all duration-500",
+                      !isAvailable && "grayscale brightness-[0.3]"
+                    )}
+                  />
+                  
+                  {isAvailable ? (
+                    <div className="absolute top-4 left-4 bg-white/20 backdrop-blur-md border border-white/30 rounded-full px-4 py-1.5 flex items-center gap-2">
+                      <MapPin size={14} className="text-white" />
+                      <span className="text-white text-xs font-bold uppercase tracking-wider">{pkg.country}</span>
+                    </div>
+                  ) : (
+                    <div className="absolute inset-0 flex flex-col items-center justify-center p-6 text-center">
+                      <motion.div
+                        initial={{ scale: 0.8, opacity: 0 }}
+                        whileInView={{ scale: 1, opacity: 1 }}
+                        className="bg-white/10 backdrop-blur-md p-4 rounded-full mb-4 border border-white/20"
+                      >
+                        <Lock className="text-white w-8 h-8" />
+                      </motion.div>
+                      <h4 className="text-white font-bold text-lg mb-2">Novo destino chegando!</h4>
+                      <p className="text-white/70 text-sm leading-relaxed">
+                        Aguarde, em breve divulgaremos todas as informações deste roteiro.
+                      </p>
+                    </div>
+                  )}
                 </div>
-              </div>
 
-              {/* Body */}
-              <div className="bg-white p-8 pt-10 relative">
-                {/* Rating Badge */}
-                <div className="absolute -top-6 right-8 bg-paradise-green rounded-full px-4 py-2 flex items-center gap-1 shadow-lg">
-                  {[1, 2, 3, 4, 5].map((s) => (
-                    <Star key={s} size={12} fill="white" className="text-white" />
-                  ))}
-                </div>
-
-                <h3 className="text-primary-dark text-xl font-bold mb-6 group-hover:text-primary transition-colors">
-                  {pkg.title}
-                </h3>
-
-                <div className="flex items-center gap-6 mb-8 text-slate-500">
-                  <div className="flex items-center gap-2">
-                    <Users size={18} className="text-paradise-green" />
-                    <span className="text-sm">Pessoas: {pkg.pax}</span>
+                {/* Body */}
+                <div className={cn(
+                  "bg-white p-8 pt-10 relative",
+                  !isAvailable && "opacity-50 pointer-events-none"
+                )}>
+                  {/* Rating Badge */}
+                  <div className="absolute -top-6 right-8 bg-paradise-green rounded-full px-4 py-2 flex items-center gap-1 shadow-lg">
+                    {[1, 2, 3, 4, 5].map((s) => (
+                      <Star key={s} size={12} fill="white" className="text-white" />
+                    ))}
                   </div>
-                  <div className="flex items-center gap-2">
-                    <Clock size={18} className="text-paradise-green" />
-                    <span className="text-sm">Duração: {pkg.time}</span>
+
+                  <h3 className="text-primary-dark text-xl font-bold mb-6 group-hover:text-primary transition-colors line-clamp-2">
+                    {pkg.title}
+                  </h3>
+
+                  <div className="flex items-center gap-6 mb-8 text-slate-500">
+                    <div className="flex items-center gap-2">
+                      <Users size={18} className="text-paradise-green" />
+                      <span className="text-sm">Pessoas: {pkg.pax}</span>
+                    </div>
+                    <div className="flex items-center gap-2">
+                      <Clock size={18} className="text-paradise-green" />
+                      <span className="text-sm">Duração: {pkg.time}</span>
+                    </div>
+                  </div>
+
+                  <div className="h-px bg-slate-100 w-full mb-6" />
+
+                  <div className="flex items-center justify-between">
+                    <div className="flex flex-col">
+                      <span className="text-slate-400 text-xs uppercase font-bold tracking-widest">A partir de:</span>
+                      <span className="text-secondary text-2xl font-bold">R${pkg.price.toLocaleString('pt-BR')}</span>
+                    </div>
+                    {isAvailable && (
+                      <Link 
+                        to={`/expedicao/${pkg.slug}`}
+                        className="flex items-center gap-2 text-primary font-bold text-sm uppercase tracking-wider hover:gap-3 transition-all group/btn"
+                      >
+                        RESERVE AGORA <ArrowRight size={16} className="text-secondary group-hover/btn:translate-x-1 transition-transform" />
+                      </Link>
+                    )}
                   </div>
                 </div>
-
-                <div className="h-px bg-slate-100 w-full mb-6" />
-
-                <div className="flex items-center justify-between">
-                  <div className="flex flex-col">
-                    <span className="text-slate-400 text-xs uppercase font-bold tracking-widest">A partir de:</span>
-                    <span className="text-secondary text-2xl font-bold">${pkg.price}</span>
-                  </div>
-                  <Link 
-                    to={`/expedicao/${pkg.slug}`}
-                    className="flex items-center gap-2 text-primary font-bold text-sm uppercase tracking-wider hover:gap-3 transition-all group/btn"
-                  >
-                    RESERVE AGORA <ArrowRight size={16} className="text-secondary group-hover/btn:translate-x-1 transition-transform" />
-                  </Link>
-                </div>
-              </div>
-            </motion.div>
-          ))}
+              </motion.div>
+            );
+          })}
         </div>
 
         {/* Bottom CTA */}
