@@ -1,7 +1,13 @@
-import { motion, AnimatePresence } from "framer-motion";
-import { ChevronLeft, ChevronRight, Star, ArrowUpRight } from "lucide-react";
+import { Star, ArrowUpRight } from "lucide-react";
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel";
 
 const testimonials = [
   {
@@ -47,7 +53,6 @@ const testimonials = [
 ];
 
 export const TestimonialsSection = () => {
-  const [currentIndex, setCurrentIndex] = useState(0);
   const [isMobile, setIsMobile] = useState(false);
 
   useEffect(() => {
@@ -56,18 +61,6 @@ export const TestimonialsSection = () => {
     window.addEventListener('resize', checkMobile);
     return () => window.removeEventListener('resize', checkMobile);
   }, []);
-
-  const next = () => {
-    setCurrentIndex((prev) => (prev + 1) % testimonials.length);
-  };
-
-  const prev = () => {
-    setCurrentIndex((prev) => (prev - 1 + testimonials.length) % testimonials.length);
-  };
-
-  const cardWidth = isMobile ? 320 : 450;
-  const gap = 32;
-  const containerWidth = isMobile ? cardWidth : (cardWidth * 2 + gap);
 
   return (
     <section className="relative w-full min-h-[850px] overflow-hidden flex flex-col pt-24 pb-16 px-6 lg:px-24">
@@ -94,113 +87,69 @@ export const TestimonialsSection = () => {
       {/* Carousel Container */}
       <div className="relative z-10 flex-grow flex items-center justify-center">
         <div className="relative w-full max-w-7xl">
-          {/* Main Slider Area */}
-          <div className="overflow-visible flex justify-center items-center">
-            <div 
-              className="flex gap-8 transition-transform duration-500 ease-out"
-              style={{ 
-                transform: `translateX(calc(50% - ${currentIndex * (cardWidth + gap) + (cardWidth + (isMobile ? 0 : gap/2)) / 2}px))`
-              }}
-            >
-              {testimonials.map((testimonial, index) => {
-                const isActive = index === currentIndex || (!isMobile && index === (currentIndex + 1) % testimonials.length);
-                
-                return (
-                  <div
-                    key={testimonial.id}
-                    className="transition-all duration-500 shrink-0"
-                    style={{ 
-                      width: `${cardWidth}px`,
-                      opacity: isActive ? 1 : 0.4,
-                      filter: isActive ? "blur(0px)" : "blur(4px)",
-                      transform: isActive ? "scale(1)" : "scale(0.92)"
-                    }}
-                  >
-                    <div className="bg-white rounded-[40px] p-10 lg:p-12 shadow-2xl h-full flex flex-col gap-8 min-h-[420px] relative overflow-hidden group">
-                      {/* Blue accents similar to the photos and testimonials page */}
-                      <div className="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full -translate-y-1/2 translate-x-1/2 blur-2xl group-hover:bg-primary/10 transition-colors" />
-                      <div className="absolute bottom-0 left-0 w-24 h-24 bg-secondary/5 rounded-full translate-y-1/2 -translate-x-1/2 blur-xl group-hover:bg-secondary/10 transition-colors" />
+          <Carousel
+            opts={{
+              align: "center",
+              loop: true,
+            }}
+            className="w-full"
+          >
+            <CarouselContent className="-ml-4 lg:-ml-8">
+              {testimonials.map((testimonial) => (
+                <CarouselItem key={testimonial.id} className="pl-4 lg:pl-8 md:basis-1/2 lg:basis-[450px]">
+                  <div className="bg-white rounded-[40px] p-10 lg:p-12 shadow-2xl h-full flex flex-col gap-8 min-h-[420px] relative overflow-hidden group transition-all duration-500">
+                    {/* Blue accents */}
+                    <div className="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full -translate-y-1/2 translate-x-1/2 blur-2xl group-hover:bg-primary/10 transition-colors" />
+                    <div className="absolute bottom-0 left-0 w-24 h-24 bg-secondary/5 rounded-full translate-y-1/2 -translate-x-1/2 blur-xl group-hover:bg-secondary/10 transition-colors" />
 
-                      {/* Card Top: Author Initials */}
-                      <div className="flex justify-between items-start relative z-10">
-                        <div className="flex items-center gap-4">
-                          <div className="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center border-2 border-primary/20 shadow-sm overflow-hidden">
-                            <span className="text-primary font-bold text-xl">
-                              {testimonial.author.charAt(0)}
-                            </span>
-                          </div>
-                          <span className="font-bold text-slate-900 text-lg leading-tight">{testimonial.author}</span>
+                    {/* Card Top: Author Initials */}
+                    <div className="flex justify-between items-start relative z-10">
+                      <div className="flex items-center gap-4">
+                        <div className="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center border-2 border-primary/20 shadow-sm overflow-hidden">
+                          <span className="text-primary font-bold text-xl">
+                            {testimonial.author.charAt(0)}
+                          </span>
                         </div>
+                        <span className="font-bold text-slate-900 text-lg leading-tight">{testimonial.author}</span>
+                      </div>
+                    </div>
+
+                    {/* Card Middle: Rating and Date */}
+                    <div className="flex flex-col gap-5">
+                      <div className="flex items-center gap-3">
+                        <div className="flex text-paradise-green">
+                          {[...Array(5)].map((_, i) => (
+                            <Star key={i} size={18} fill="currentColor" strokeWidth={0} />
+                          ))}
+                        </div>
+                        <div className="h-1 w-1 rounded-full bg-slate-300" />
+                        <span className="text-sm text-slate-400 font-semibold uppercase tracking-wide">{testimonial.date}</span>
                       </div>
 
-                      {/* Card Middle: Rating and Date */}
-                      <div className="flex flex-col gap-5">
-                        <div className="flex items-center gap-3">
-                          <div className="flex text-paradise-green">
-                            {[...Array(5)].map((_, i) => (
-                              <Star key={i} size={18} fill="currentColor" strokeWidth={0} />
-                            ))}
-                          </div>
-                          <div className="h-1 w-1 rounded-full bg-slate-300" />
-                          <span className="text-sm text-slate-400 font-semibold uppercase tracking-wide">{testimonial.date}</span>
-                        </div>
-
-                        {/* Card Bottom: Review Content */}
-                        <div className="flex flex-col gap-3">
-                          <h3 className="text-2xl font-extrabold text-slate-900 tracking-tight leading-tight">
-                            "{testimonial.title}"
-                          </h3>
-                          <p className="text-slate-600 leading-relaxed text-base">
-                            {testimonial.text}
-                          </p>
-                        </div>
+                      {/* Card Bottom: Review Content */}
+                      <div className="flex flex-col gap-3">
+                        <h3 className="text-2xl font-extrabold text-slate-900 tracking-tight leading-tight">
+                          "{testimonial.title}"
+                        </h3>
+                        <p className="text-slate-600 leading-relaxed text-base">
+                          {testimonial.text}
+                        </p>
                       </div>
                     </div>
                   </div>
-                );
-              })}
+                </CarouselItem>
+              ))}
+            </CarouselContent>
+            
+            {/* Navigation Arrows */}
+            <div className="absolute top-1/2 -translate-y-1/2 -left-4 lg:-left-20 z-20">
+              <CarouselPrevious className="relative left-0 translate-y-0 w-14 h-14 bg-white hover:bg-white text-slate-900 shadow-xl border-none" />
             </div>
-          </div>
-
-          {/* Navigation Arrows - Circular White, positioned at edges of center cards */}
-          <div 
-            className="absolute top-1/2 -translate-y-1/2 z-20 w-full flex justify-between pointer-events-none px-4"
-            style={{ 
-              maxWidth: isMobile ? '100%' : `${containerWidth + 80}px`,
-              left: '50%',
-              transform: 'translate(-50%, -50%)'
-            }}
-          >
-            <button 
-              onClick={prev}
-              className="w-14 h-14 rounded-full bg-white flex items-center justify-center shadow-xl text-slate-900 hover:scale-110 active:scale-95 transition-all pointer-events-auto"
-              aria-label="Avaliação anterior"
-            >
-              <ChevronLeft size={28} />
-            </button>
-            <button 
-              onClick={next}
-              className="w-14 h-14 rounded-full bg-white flex items-center justify-center shadow-xl text-slate-900 hover:scale-110 active:scale-95 transition-all pointer-events-auto"
-              aria-label="Próxima avaliação"
-            >
-              <ChevronRight size={28} />
-            </button>
-          </div>
+            <div className="absolute top-1/2 -translate-y-1/2 -right-4 lg:-right-20 z-20">
+              <CarouselNext className="relative right-0 translate-y-0 w-14 h-14 bg-white hover:bg-white text-slate-900 shadow-xl border-none" />
+            </div>
+          </Carousel>
         </div>
-      </div>
-
-      {/* Pagination Dots */}
-      <div className="relative z-10 flex justify-center items-center gap-3 mt-12">
-        {testimonials.map((_, i) => (
-          <button
-            key={i}
-            onClick={() => setCurrentIndex(i)}
-            className={`transition-all duration-300 rounded-full h-2 ${
-              currentIndex === i ? 'bg-white w-8' : 'bg-white/30 w-2 hover:bg-white/50'
-            }`}
-            aria-label={`Ir para o slide ${i + 1}`}
-          />
-        ))}
       </div>
     </section>
   );
