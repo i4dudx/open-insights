@@ -1,4 +1,4 @@
-import { Facebook, Instagram, Mail, Phone, Music2 } from "lucide-react";
+import { Facebook, Instagram, Mail, Phone } from "lucide-react";
 import { Button } from "./ui/button";
 import { Link } from "react-router-dom";
 
@@ -28,8 +28,7 @@ export const Footer = () => {
               {[
                 { Icon: Instagram, label: "Instagram", href: "https://www.instagram.com/paradise_turismo/" },
                 { Icon: Facebook, label: "Facebook", href: "#" },
-                { Icon: Mail, label: "Gmail", href: "mailto:contato@paradiseturismo.com.br" },
-                { Icon: Music2, label: "TikTok", href: "#" }
+                { Icon: Mail, label: "Gmail", href: "mailto:contato@paradiseturismo.com.br" }
               ].map(({ Icon, label, href }, i) => (
                 <a 
                   key={i} 
