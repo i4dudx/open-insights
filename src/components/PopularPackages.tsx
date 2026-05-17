@@ -26,7 +26,7 @@ const packages = [
     title: "Foz do Iguaçu (Aérea)",
     pax: 40,
     time: "5 Dias",
-    price: 2750,
+    price: 2999,
     slug: "foz-do-iguacu"
   },
   {
@@ -151,7 +151,7 @@ export const PopularPackages = () => {
                   <div className="flex items-center justify-between">
                     <div className="flex flex-col">
                       <span className="text-slate-400 text-xs uppercase font-bold tracking-widest">A partir de:</span>
-                      <span className="text-secondary text-2xl font-bold">R${pkg.price.toLocaleString('pt-BR')}</span>
+                      <span className="text-secondary text-2xl font-bold">R${pkg.price.toLocaleString('pt-BR')},00</span>
                     </div>
                     {isAvailable && (
                       <Link 
