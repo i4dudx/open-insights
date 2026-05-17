@@ -15,7 +15,8 @@ import {
   Camera,
   Info,
   Calendar,
-  Zap
+  Zap,
+  Clock,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useState, useMemo } from "react";
@@ -303,6 +304,39 @@ const DestinationDetail = () => {
           </div>
         </div>
       </section>
+
+      {/* Detalhes de Embarque */}
+      {slug?.includes('sao-joao') && (
+        <section className="py-24 bg-white border-t border-slate-100">
+          <div className="container mx-auto px-6">
+            <div className="max-w-4xl mx-auto bg-slate-50 rounded-[2.5rem] p-8 md:p-12 border border-slate-100">
+              <div className="flex flex-col md:flex-row gap-12 items-center">
+                <div className="w-full md:w-1/3 text-center md:text-left">
+                  <div className="w-16 h-16 bg-blue-600 text-white rounded-2xl flex items-center justify-center mb-6 mx-auto md:mx-0 shadow-lg shadow-blue-500/20">
+                    <Clock size={32} />
+                  </div>
+                  <h2 className="text-3xl font-serif font-bold text-slate-900 mb-4">Embarque</h2>
+                  <p className="text-slate-500">Confira os horários e locais exatos para não perder nossa partida.</p>
+                </div>
+                <div className="w-full md:w-2/3 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                  {[
+                    { time: "06:00h", location: "EXTRA DE CANDEIAS" },
+                    { time: "06:15h", location: "MAC DONALDS DE PIEDADE" },
+                    { time: "06:30h", location: "PRACINHA DE BOA VIAGEM" },
+                    { time: "07:00h", location: "PRAÇA DO DERBY – SUBWAY" }
+                  ].map((item, idx) => (
+                    <div key={idx} className="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 flex items-center gap-4 group hover:border-blue-200 transition-colors">
+                      <div className="text-blue-600 font-bold text-lg whitespace-nowrap">{item.time}</div>
+                      <div className="w-px h-8 bg-slate-100" />
+                      <div className="text-slate-700 font-bold text-sm leading-tight uppercase tracking-tight">{item.location}</div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* O que está incluso */}
       <section className="py-24 bg-slate-50">
