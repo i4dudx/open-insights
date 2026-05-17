@@ -150,8 +150,14 @@ export const PopularPackages = () => {
 
                   <div className="flex items-center justify-between">
                     <div className="flex flex-col">
-                      <span className="text-slate-400 text-xs uppercase font-bold tracking-widest">A partir de:</span>
-                      <span className="text-secondary text-2xl font-bold">R${pkg.price.toLocaleString('pt-BR')},00</span>
+                      {isAvailable ? (
+                        <>
+                          <span className="text-slate-400 text-xs uppercase font-bold tracking-widest">A partir de:</span>
+                          <span className="text-secondary text-2xl font-bold">R${pkg.price.toLocaleString('pt-BR')},00</span>
+                        </>
+                      ) : (
+                        <span className="text-slate-400 text-xs uppercase font-bold tracking-widest italic">Preço em breve</span>
+                      )}
                     </div>
                     {isAvailable && (
                       <Link 
