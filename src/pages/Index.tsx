@@ -15,12 +15,17 @@ import { Footer } from "@/components/Footer";
 import { RecentBlogs } from "@/components/RecentBlogs";
 import { FAQSection } from "@/components/FAQSection";
 import { VirtualAssistant } from "@/components/VirtualAssistant";
+import { SEO } from "@/components/SEO";
 
 const Index = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
     <div className="min-h-screen font-sans selection:bg-paradise-orange selection:text-white bg-background">
+      <SEO 
+        title="Início" 
+        description="Agência de viagens com 33 anos de tradição. Roteiros exclusivos para Foz do Iguaçu, Maragogi, Serra da Capivara e mais. Viva experiências memoráveis."
+      />
       {/* Navbar */}
       <nav className="absolute top-0 left-0 right-0 z-50 flex items-center justify-between px-8 lg:px-12 py-6 max-w-[1600px] mx-auto w-full">
         {/* Logo */}
