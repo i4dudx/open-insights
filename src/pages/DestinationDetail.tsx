@@ -23,6 +23,7 @@ import { AnimatePresence } from "framer-motion";
 import { Logo } from "@/components/Logo";
 import { destinationsData } from "@/data/destinationsData";
 import { Footer } from "@/components/Footer";
+import { SEO } from "@/components/SEO";
 
 const FAQItem = ({ question, answer }: { question: string; answer: string }) => {
   const [isOpen, setIsOpen] = useState(false);
@@ -159,6 +160,12 @@ const DestinationDetail = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-900 font-sans selection:bg-blue-600 selection:text-white">
+      <SEO 
+        title={destination.title}
+        description={destination.description}
+        ogImage={destination.heroImage}
+        ogType="article"
+      />
       {/* Navbar Minimalista */}
       <nav className="fixed top-0 left-0 right-0 z-50 bg-transparent px-6 py-6">
         <div className="max-w-7xl mx-auto flex items-center justify-between">

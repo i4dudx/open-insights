@@ -15,12 +15,57 @@ import { Footer } from "@/components/Footer";
 import { RecentBlogs } from "@/components/RecentBlogs";
 import { FAQSection } from "@/components/FAQSection";
 import { VirtualAssistant } from "@/components/VirtualAssistant";
+import { SEO } from "@/components/SEO";
+import { JsonLd } from "@/components/JsonLd";
 
 const Index = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
+  const travelAgencySchema = {
+    "@context": "https://schema.org",
+    "@type": "TravelAgency",
+    "name": "Paradise Turismo",
+    "image": "https://paradise-turismo.lovable.app/logo.png",
+    "@id": "https://paradise-turismo.lovable.app",
+    "url": "https://paradise-turismo.lovable.app",
+    "telephone": "+5581982296400",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Exemplo, 123",
+      "addressLocality": "Recife",
+      "addressRegion": "PE",
+      "postalCode": "50000-000",
+      "addressCountry": "BR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -8.047562,
+      "longitude": -34.877002
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "09:00",
+      "closes": "18:00"
+    },
+    "sameAs": [
+      "https://www.instagram.com/paradise.turismo"
+    ]
+  };
+
   return (
     <div className="min-h-screen font-sans selection:bg-paradise-orange selection:text-white bg-background">
+      <SEO 
+        title="Início" 
+        description="Agência de viagens com 33 anos de tradição. Roteiros exclusivos para Foz do Iguaçu, Maragogi, Serra da Capivara e mais. Viva experiências memoráveis."
+      />
+      <JsonLd data={travelAgencySchema} />
       {/* Navbar */}
       <nav className="absolute top-0 left-0 right-0 z-50 flex items-center justify-between px-8 lg:px-12 py-6 max-w-[1600px] mx-auto w-full">
         {/* Logo */}
