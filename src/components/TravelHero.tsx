@@ -3,8 +3,8 @@ import { motion } from "framer-motion";
 import { Button } from "./ui/button";
 import heroNoronha from "@/assets/hero-noronha.jpg";
 import fozDoIguacu from "@/assets/foz-do-iguacu.png";
+import gallerySaoJoao from "@/assets/gallery-sao-joao.jpg";
 import serraDaCapivara from "@/assets/serra-da-capivara.png";
-import maragogi from "@/assets/maragogi.png";
 
 export const TravelHero = () => {
   return (
@@ -120,8 +120,8 @@ export const TravelHero = () => {
             className="relative w-[58%] sm:w-[36%] aspect-[3/5.2] rounded-t-full rounded-b-full overflow-hidden shadow-[0_30px_70px_-15px_rgba(0,0,0,0.7)] border-4 border-white/20 -mt-12 lg:-mt-20"
           >
             <img
-              src={serraDaCapivara}
-              alt="Serra da Capivara"
+              src={gallerySaoJoao}
+              alt="São João na Paraíba"
               className="w-full h-full object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
@@ -138,8 +138,8 @@ export const TravelHero = () => {
             className="hidden sm:block w-[26%] aspect-[3/5] rounded-t-full rounded-b-full overflow-hidden shadow-2xl border-4 border-white/10"
           >
             <img
-              src={maragogi}
-              alt="Maragogi"
+              src={serraDaCapivara}
+              alt="Serra da Capivara"
               className="w-full h-full object-cover"
             />
           </motion.div>

@@ -18,6 +18,16 @@ const packages = [
     slug: "sao-joao-paraiba"
   },
   {
+    id: 4,
+    country: "Foz do Iguaçu, PR",
+    image: "/src/assets/foz-do-iguacu.png",
+    title: "Foz do Iguaçu (Aérea)",
+    pax: 40,
+    time: "5 Dias",
+    price: 2750,
+    slug: "foz-do-iguacu"
+  },
+  {
     id: 2,
     country: "Garanhuns, PE",
     image: galleryGaranhuns,
@@ -26,16 +36,6 @@ const packages = [
     time: "2 Dias",
     price: 480,
     slug: "festival-inverno-garanhuns"
-  },
-  {
-    id: 3,
-    country: "Triunfo, PE",
-    image: galleryTriunfo,
-    title: "Triunfo",
-    pax: 40,
-    time: "3 Dias",
-    price: 890,
-    slug: "triunfo"
   },
 ];
 
