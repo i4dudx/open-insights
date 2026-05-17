@@ -404,6 +404,11 @@ const DestinationDetail = () => {
                       {prices.promo},00
                     </span>
                   </div>
+                  {slug?.includes('sao-joao') && (
+                    <span className="text-[10px] md:text-xs font-bold mt-2 block opacity-90 uppercase tracking-wider">
+                      em até 12 parcelas de R$197,00 nos cartões de crédito
+                    </span>
+                  )}
                 </div>
 
                 <Button 
