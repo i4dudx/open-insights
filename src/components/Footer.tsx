@@ -17,7 +17,7 @@ export const Footer = () => {
       {/* Optional: Add a very faint SVG world map if available, but dots are cleaner for watermark */}
       
       <div className="relative z-10 max-w-7xl mx-auto px-6 py-20 lg:py-28">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-16 lg:gap-24">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-16 lg:gap-24">
           {/* Column 1: About Company */}
           <div className="space-y-8">
             <h3 className="text-3xl font-serif font-bold tracking-tight text-white">Sobre a Empresa</h3>
@@ -72,24 +72,6 @@ export const Footer = () => {
                   <p className="text-xl font-medium">PARADISETURISMO1@GMAIL.COM</p>
                 </div>
               </div>
-            </div>
-          </div>
-
-          {/* Column 3: Get Updates & More */}
-          <div className="space-y-8">
-            <h3 className="text-3xl font-serif font-bold tracking-tight text-white">Receba Atualizações</h3>
-            <p className="text-white/70 leading-relaxed font-light text-lg">
-              Junte-se à nossa comunidade e receba roteiros exclusivos e novidades em primeira mão ao se inscrever hoje.
-            </p>
-            <div className="space-y-4">
-              <input 
-                type="email" 
-                placeholder="Seu endereço de e-mail.." 
-                className="w-full px-7 py-5 rounded-full bg-white text-gray-900 focus:outline-none focus:ring-4 focus:ring-white/20 placeholder:text-gray-400 transition-all text-lg"
-              />
-              <Button className="w-full bg-transparent border border-white/60 hover:bg-white hover:text-primary rounded-full py-8 text-base font-black tracking-widest transition-all uppercase shadow-lg hover:shadow-white/10">
-                INSCREVA-SE AGORA
-              </Button>
             </div>
           </div>
         </div>
