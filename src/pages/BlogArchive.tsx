@@ -13,10 +13,10 @@ import gramadoCover from "@/assets/gramado-1.png";
 const BLOG_POSTS = [
   {
     id: 1,
-    title: "São João da Paradise Turismo: Uma Festa Junina Inesquecível!",
-    excerpt: "Prepare-se para a maior festa junina de todos os tempos com a Paradise Turismo em 2026/2027.",
+    title: "São João na Paraíba 2026 – Ano VIII: Uma Festa Junina Inesquecível!",
+    excerpt: "Explore o roteiro completo de 05 dias por Ingá, Alagoa Grande, Areia, Bananeiras e o Parque do Povo.",
     author: "Paradise Turismo",
-    date: "2026/2027",
+    date: "20 a 24.06.2026",
     category: "Evento",
     image: blogSaoJoaoCover,
   },
