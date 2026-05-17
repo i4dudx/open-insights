@@ -7,6 +7,7 @@ import { Footer } from "@/components/Footer";
 import { destinationsData } from "@/data/destinationsData";
 import { ChevronLeft, ChevronRight, Menu, X } from "lucide-react";
 import { useRef, useState } from "react";
+import { SEO } from "@/components/SEO";
 
 const DestinationsLandingPage = () => {
   const scrollRef = useRef<HTMLDivElement>(null);
