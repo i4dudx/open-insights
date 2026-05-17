@@ -105,7 +105,10 @@ const DestinationsLandingPage = () => {
           >
             O melhor guia para os destinos mais exclusivos do Nordeste
           </motion.p>
-          <Button className="bg-[#FF7F50] hover:bg-[#FF6347] text-white rounded-md px-8 py-6 text-xs font-bold tracking-[0.2em] uppercase shadow-xl">
+          <Button 
+            onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20as%20expedições%20exclusivas%20da%20Paradise%20Turismo.", "_blank")}
+            className="bg-[#FF7F50] hover:bg-[#FF6347] text-white rounded-md px-8 py-6 text-xs font-bold tracking-[0.2em] uppercase shadow-xl"
+          >
             SAIBA MAIS
           </Button>
         </div>
