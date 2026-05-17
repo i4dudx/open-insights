@@ -491,60 +491,89 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
             <div className="space-y-4">
               <AnimatePresence mode="popLayout">
                 {displayedItineraries.length > 0 ? (
-                  displayedItineraries.map((item) => (
-                    <motion.div
-                      key={item.id}
-                      initial={{ opacity: 0, y: 20 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      exit={{ opacity: 0, scale: 0.95 }}
-                      transition={{ duration: 0.4 }}
-                    >
-                      <Card className="group border-none shadow-2xl hover:shadow-[0_20px_50px_rgba(0,0,0,0.2)] transition-all duration-500 overflow-hidden bg-white rounded-[2.5rem] flex flex-col md:flex-row h-full md:h-48 border border-white/10">
-                        <div className="md:w-48 h-40 md:h-full relative overflow-hidden">
-                          <img 
-                            src={item.imagem} 
-                            alt={item.titulo}
-                            className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                          />
-                          <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                          <div className="absolute top-3 left-3">
-                            <Badge className="bg-white/90 text-paradise-blue backdrop-blur-sm border-none font-bold">
-                              {item.duracao} {item.duracao === 1 ? 'Dia' : 'Dias'}
-                            </Badge>
-                          </div>
-                        </div>
-                        <CardContent className="flex-1 p-5 md:p-6 flex flex-col justify-between">
-                          <div>
-                            <div className="flex items-center gap-1.5 text-paradise-blue font-bold text-xs uppercase tracking-wider mb-2">
-                              <MapPin className="w-3.5 h-3.5" />
-                              {item.local}
-                            </div>
-                            <h4 className="text-xl font-bold text-slate-800 group-hover:text-paradise-blue transition-colors line-clamp-2 leading-tight">
-                              {item.titulo}
-                            </h4>
-                            <div className="flex items-center gap-4 mt-3 text-slate-500 text-sm">
-                              <span className="flex items-center gap-1.5">
-                                <CalendarIcon className="w-4 h-4 text-slate-400" />
-                                {format(parseISO(item.inicio), "dd/MM")} a {format(parseISO(item.fim), "dd/MM/yy")}
-                              </span>
+                  displayedItineraries.map((item) => {
+                    const isAvailable = item.titulo === "São João na Paraíba Ano VIII" || item.titulo === "Foz do Iguaçu (Aéreo)";
+                    
+                    return (
+                      <motion.div
+                        key={item.id}
+                        initial={{ opacity: 0, y: 20 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        exit={{ opacity: 0, scale: 0.95 }}
+                        transition={{ duration: 0.4 }}
+                      >
+                        <Card className={cn(
+                          "group border-none shadow-2xl hover:shadow-[0_20px_50px_rgba(0,0,0,0.2)] transition-all duration-500 overflow-hidden bg-white rounded-[2.5rem] flex flex-col md:flex-row h-full md:h-48 border border-white/10",
+                          !isAvailable && "opacity-80"
+                        )}>
+                          <div className="md:w-48 h-40 md:h-full relative overflow-hidden">
+                            <img 
+                              src={item.imagem} 
+                              alt={item.titulo}
+                              className={cn(
+                                "w-full h-full object-cover group-hover:scale-110 transition-transform duration-700",
+                                !isAvailable && "grayscale brightness-[0.3]"
+                              )}
+                            />
+                            {!isAvailable && (
+                              <div className="absolute inset-0 flex items-center justify-center">
+                                <Lock className="text-white w-8 h-8 opacity-70" />
+                              </div>
+                            )}
+                            <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                            <div className="absolute top-3 left-3">
+                              <Badge className="bg-white/90 text-paradise-blue backdrop-blur-sm border-none font-bold">
+                                {item.duracao} {item.duracao === 1 ? 'Dia' : 'Dias'}
+                              </Badge>
                             </div>
                           </div>
-                          
-                          <div className="flex items-center gap-3 mt-4">
-                            <Button asChild className="flex-1 bg-slate-900 hover:bg-paradise-blue text-white rounded-xl h-10 transition-all font-bold text-sm">
-                               <Link to={`/expedicao/${item.slug}`}>
-                                 Ver Detalhes
-                               </Link>
-                            </Button>
-                            <Button variant="outline" className="flex-1 border-slate-200 text-slate-600 hover:border-paradise-green hover:text-paradise-green hover:bg-paradise-green/5 rounded-xl h-10 transition-all font-bold text-sm">
-                              <MessageSquare className="w-4 h-4 mr-2" />
-                              WhatsApp
-                            </Button>
-                          </div>
-                        </CardContent>
-                      </Card>
-                    </motion.div>
-                  ))
+                          <CardContent className="flex-1 p-5 md:p-6 flex flex-col justify-between">
+                            <div className={cn(!isAvailable && "opacity-60")}>
+                              <div className="flex items-center gap-1.5 text-paradise-blue font-bold text-xs uppercase tracking-wider mb-2">
+                                <MapPin className="w-3.5 h-3.5" />
+                                {item.local}
+                              </div>
+                              <h4 className="text-xl font-bold text-slate-800 group-hover:text-paradise-blue transition-colors line-clamp-2 leading-tight">
+                                {item.titulo}
+                              </h4>
+                              <div className="flex items-center gap-4 mt-3 text-slate-500 text-sm">
+                                <span className="flex items-center gap-1.5">
+                                  <CalendarIcon className="w-4 h-4 text-slate-400" />
+                                  {format(parseISO(item.inicio), "dd/MM")} a {format(parseISO(item.fim), "dd/MM/yy")}
+                                </span>
+                              </div>
+                            </div>
+                            
+                            <div className="flex items-center gap-3 mt-4">
+                              {isAvailable ? (
+                                <>
+                                  <Button asChild className="flex-1 bg-slate-900 hover:bg-paradise-blue text-white rounded-xl h-10 transition-all font-bold text-sm">
+                                     <Link to={`/expedicao/${item.slug}`}>
+                                       Ver Detalhes
+                                     </Link>
+                                  </Button>
+                                  <Button 
+                                    onClick={() => window.open(`https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20o%20roteiro%20${item.titulo}.`, "_blank")}
+                                    variant="outline" 
+                                    className="flex-1 border-slate-200 text-slate-600 hover:border-paradise-green hover:text-paradise-green hover:bg-paradise-green/5 rounded-xl h-10 transition-all font-bold text-sm"
+                                  >
+                                    <MessageSquare className="w-4 h-4 mr-2" />
+                                    WhatsApp
+                                  </Button>
+                                </>
+                              ) : (
+                                <div className="flex-1 text-center py-2 px-4 bg-slate-50 rounded-xl">
+                                  <p className="text-[10px] uppercase font-bold text-slate-400 tracking-wider">
+                                    Novo destino chegando! Em breve todas as informações.
+                                  </p>
+                                </div>
+                              )}
+                            </div>
+                          </CardContent>
+                        </Card>
+                      </motion.div>
+                    );
+                  })
                 ) : (
                   <motion.div 
                     initial={{ opacity: 0 }}
