@@ -507,6 +507,21 @@ const DestinationDetail = () => {
           </div>
           
           {slug?.includes('foz') && (
+            <div className="max-w-4xl mx-auto mt-12 p-8 bg-blue-50 rounded-[2rem] border border-blue-100">
+              <h3 className="text-2xl font-serif font-bold text-blue-900 mb-4 flex items-center gap-2">
+                <Star className="text-blue-600 fill-blue-600" size={24} />
+                Opcional: Rafain Churrascaria Show
+              </h3>
+              <p className="text-blue-800 text-sm leading-relaxed mb-4">
+                Uma casa tradicional de Foz do Iguaçu que funciona desde 1959. Oferece um grandioso espetáculo artístico de música e dança, aliado a um saboroso churrasco de carnes nobres.
+              </p>
+              <p className="text-blue-800 text-sm leading-relaxed">
+                O show latino-americano contempla o maior número de danças nacionais apresentadas em um jantar, com uma viagem pela cultura e o folclore de nove países. Inclui jantar, sobremesas, bebidas e transporte.
+              </p>
+            </div>
+          )}
+          
+          {slug?.includes('foz') && (
             <div className="max-w-4xl mx-auto mt-8 p-6 bg-amber-50 rounded-2xl border border-amber-100">
               <div className="flex gap-4">
                 <Info className="text-amber-600 shrink-0" size={24} />
