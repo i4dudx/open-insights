@@ -13,8 +13,10 @@ import {
   addDays, 
   isAfter, 
   isBefore,
+  addMonths,
+  subMonths
 } from "date-fns";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence, useDragControls } from "framer-motion";
 import { 
   Calendar as CalendarIcon, 
   Clock, 
