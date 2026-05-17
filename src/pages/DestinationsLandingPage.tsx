@@ -5,20 +5,21 @@ import { Logo } from "@/components/Logo";
 import destinosHero from "@/assets/destinos-hero.png";
 import { Footer } from "@/components/Footer";
 import { destinationsData } from "@/data/destinationsData";
-import { ChevronLeft, ChevronRight, Menu, X } from "lucide-react";
-import { useRef, useState } from "react";
+import { ChevronLeft, ChevronRight, Lock, Menu, X } from "lucide-react";
+import { useRef, useState, useMemo } from "react";
 import { SEO } from "@/components/SEO";
 
 const DestinationsLandingPage = () => {
   const scrollRef = useRef<HTMLDivElement>(null);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   
-  const destinations = destinationsData.map(dest => ({
+  const destinations = useMemo(() => destinationsData.map(dest => ({
     name: dest.title,
     subtitle: dest.date,
     image: dest.heroImage,
-    slug: dest.slug
-  }));
+    slug: dest.slug,
+    isAvailable: dest.slug === "sao-joao-paraiba" || dest.slug === "foz-do-iguacu"
+  })), []);
 
   const scroll = (direction: "left" | "right") => {
     if (scrollRef.current) {
@@ -122,21 +123,50 @@ const DestinationsLandingPage = () => {
               transition={{ delay: idx * 0.1 }}
               className="flex-none w-[280px] sm:w-[320px] lg:w-[calc(20%-20px)] flex flex-col items-center text-center group snap-start"
             >
-              <Link to={`/destinos/${dest.slug}`} className="w-full">
-                <div className="w-full aspect-[3/4] rounded-[2rem] overflow-hidden mb-4 shadow-lg">
-                  <img
-                    src={dest.image}
-                    alt={dest.name}
-                    className="w-full h-full object-cover transition-transform group-hover:scale-110 duration-500"
-                  />
-                </div>
-                <h3 className="text-sm font-bold text-[#FF7F50] mb-1 group-hover:text-[#FF6347] transition-colors line-clamp-2 px-4">
-                  {dest.name}
-                </h3>
-                <p className="text-[11px] text-gray-500 leading-snug whitespace-pre-line">
-                  {dest.subtitle}
-                </p>
-              </Link>
+              <div className="w-full h-full flex flex-col items-center">
+                {dest.isAvailable ? (
+                  <Link to={`/destinos/${dest.slug}`} className="w-full">
+                    <div className="w-full aspect-[3/4] rounded-[2rem] overflow-hidden mb-4 shadow-lg">
+                      <img
+                        src={dest.image}
+                        alt={dest.name}
+                        className="w-full h-full object-cover transition-transform group-hover:scale-110 duration-500"
+                      />
+                    </div>
+                    <h3 className="text-sm font-bold text-[#FF7F50] mb-1 group-hover:text-[#FF6347] transition-colors line-clamp-2 px-4">
+                      {dest.name}
+                    </h3>
+                    <p className="text-[11px] text-gray-500 leading-snug whitespace-pre-line">
+                      {dest.subtitle}
+                    </p>
+                  </Link>
+                ) : (
+                  <div className="w-full opacity-75 grayscale cursor-default">
+                    <div className="w-full aspect-[3/4] rounded-[2rem] overflow-hidden mb-4 shadow-lg relative bg-black/40">
+                      <img
+                        src={dest.image}
+                        alt={dest.name}
+                        className="w-full h-full object-cover mix-blend-overlay"
+                      />
+                      <div className="absolute inset-0 flex flex-col items-center justify-center p-6 text-white text-center">
+                        <Lock className="w-8 h-8 mb-3 opacity-90" />
+                        <p className="text-xs font-bold leading-tight mb-2">
+                          Novo destino chegando!
+                        </p>
+                        <p className="text-[10px] leading-tight opacity-90 font-light">
+                          Aguarde, em breve divulgaremos todas as informações deste roteiro.
+                        </p>
+                      </div>
+                    </div>
+                    <h3 className="text-sm font-bold text-gray-400 mb-1 line-clamp-2 px-4">
+                      {dest.name}
+                    </h3>
+                    <p className="text-[11px] text-gray-400 leading-snug">
+                      Em breve
+                    </p>
+                  </div>
+                )}
+              </div>
             </motion.div>
           ))}
         </div>
