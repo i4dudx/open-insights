@@ -26,7 +26,7 @@ const packages = [
     title: "Foz do Iguaçu (Aérea)",
     pax: 40,
     time: "5 Dias",
-    price: 2750,
+    price: 2999,
     slug: "foz-do-iguacu"
   },
   {
