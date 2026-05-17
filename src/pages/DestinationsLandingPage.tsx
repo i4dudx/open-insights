@@ -32,6 +32,10 @@ const DestinationsLandingPage = () => {
 
   return (
     <div className="min-h-screen bg-white font-sans text-[#1A1A1A]">
+      <SEO 
+        title="Destinos" 
+        description="Explore os melhores destinos do Nordeste: São João, Maragogi, Foz do Iguaçu, Serra da Capivara e mais com a Paradise Turismo."
+      />
       <nav className="fixed top-0 left-0 right-0 z-[100] bg-white/95 backdrop-blur-md border-b border-gray-100 px-6 py-4 lg:px-12 lg:py-6">
         <div className="max-w-[1400px] mx-auto flex items-center justify-between">
           <div className="hidden lg:flex items-center gap-12 text-sm font-medium uppercase tracking-widest text-gray-600">
