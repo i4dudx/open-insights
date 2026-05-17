@@ -474,6 +474,16 @@ const DestinationDetail = () => {
               ].map((item, idx) => (
                 <ItineraryDay key={idx} item={item} />
               ))
+            ) : slug?.includes('foz') ? (
+              [
+                { day: 1, title: "CHEGADA E MARCO DAS 3 FRONTEIRAS", desc: "Chegada em Foz do Iguaçu, check-in no hotel. À tarde, visita ao Marco das 3 Fronteiras (Brasil) seguido de jantar." },
+                { day: 2, title: "ITAIPU, PARAGUAI E TEMPLO BUDISTA", desc: "Visita à Itaipu Binacional, compras no Paraguai em Ciudad del Este e Templo Budista. À noite, opcional Jantar Show na Rafain Churrascaria." },
+                { day: 3, title: "CATARATAS, AVES E MUSEU", desc: "Visita ao Museu de Cera, Parque das Aves, Macuco Safari e Cataratas do Iguaçu (lado brasileiro)." },
+                { day: 4, title: "ARGENTINA E PUERTO IGUAZU", desc: "Manhã livre. À tarde, tour em Puerto Iguazu (Argentina), Duty Free, Marco das 3 Fronteiras argentino, feirinha e jantar na Argentina." },
+                { day: 5, title: "RETORNO", desc: "Café da manhã no hotel e transfer para o aeroporto para embarque de retorno às 14:20h." }
+              ].map((item, idx) => (
+                <ItineraryDay key={idx} item={item} />
+              ))
             ) : (
               [
                 { day: 1, title: "EMBARQUE E PARTIDA", desc: "Encontro do grupo no ponto combinado para início da nossa jornada. Teremos paradas técnicas para lanches e conforto durante o trajeto." },
