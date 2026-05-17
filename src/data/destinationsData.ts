@@ -18,6 +18,7 @@ import fozIguacu1 from "@/assets/foz-iguacu-1.png";
 import fozIguacu2 from "@/assets/foz-iguacu-2.png";
 import fozIguacu3 from "@/assets/foz-iguacu-3.png";
 import fozIguacu4 from "@/assets/foz-iguacu-4.png";
+import fozIguacuCover from "@/assets/foz-iguacu-cover.png";
 import saoMiguelGostoso from "@/assets/sao-miguel-gostoso.png";
 import natalGaranhuns from "@/assets/natal-garanhuns.png";
 import natalTaquaritinga from "@/assets/natal-taquaritinga.png";
@@ -123,7 +124,7 @@ export const destinationsData: DestinationContent[] = [
     date: "03 a 07/11/2026",
     description: "Contemple a força das águas. Uma das sete maravilhas da natureza vivida com suporte completo da Paradise.",
     history: "As Cataratas do Iguaçu transcendem a ideia comum de turismo. É uma experiência de conexão com a natureza em sua forma mais poderosa. Nosso roteiro aéreo garante que cada momento seja aproveitado com o máximo de conforto.",
-    heroImage: fozIguacu1,
+    heroImage: fozIguacuCover,
     highlights: ["Cataratas (Lado Brasileiro e Argentino)", "Macuco Safari (Opcional)", "Marco das Três Fronteiras", "Parque das Aves"],
     gallery: [
       fozIguacu1,
