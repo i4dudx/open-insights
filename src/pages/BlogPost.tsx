@@ -633,12 +633,12 @@ const BlogPost = () => {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {RECENT_POSTS.map((post) => (
-              <div key={post.id} className="group cursor-pointer">
+              <Link key={post.id} to={`/blog/${post.id}`} className="group block">
                 <div className="aspect-video rounded-3xl overflow-hidden mb-6 border border-border">
-                  <img src={post.image.replace('200', '1000')} alt={post.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                  <img src={typeof post.image === 'string' ? post.image.replace('200', '1000') : post.image} alt={post.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
                 </div>
                 <h3 className="text-xl font-bold group-hover:text-primary transition-colors">{post.title}</h3>
-              </div>
+              </Link>
             ))}
           </div>
         </div>
