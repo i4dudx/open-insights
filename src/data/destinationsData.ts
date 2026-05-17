@@ -14,6 +14,10 @@ import galleryBoqueirao from "@/assets/gallery-boqueirao.jpg";
 import gallerySaire from "@/assets/gallery-saire.jpg";
 import galleryTaquaritinga from "@/assets/gallery-taquaritinga.jpg";
 import fozDoIguacu from "@/assets/foz-do-iguacu.png";
+import fozIguacu1 from "@/assets/foz-iguacu-1.png";
+import fozIguacu2 from "@/assets/foz-iguacu-2.png";
+import fozIguacu3 from "@/assets/foz-iguacu-3.png";
+import fozIguacu4 from "@/assets/foz-iguacu-4.png";
 import saoMiguelGostoso from "@/assets/sao-miguel-gostoso.png";
 import natalGaranhuns from "@/assets/natal-garanhuns.png";
 import natalTaquaritinga from "@/assets/natal-taquaritinga.png";
@@ -119,12 +123,14 @@ export const destinationsData: DestinationContent[] = [
     date: "03 a 07/11/2026",
     description: "Contemple a força das águas. Uma das sete maravilhas da natureza vivida com suporte completo da Paradise.",
     history: "As Cataratas do Iguaçu transcendem a ideia comum de turismo. É uma experiência de conexão com a natureza em sua forma mais poderosa. Nosso roteiro aéreo garante que cada momento seja aproveitado com o máximo de conforto.",
-    heroImage: fozDoIguacu,
+    heroImage: fozIguacu1,
     highlights: ["Cataratas (Lado Brasileiro e Argentino)", "Macuco Safari (Opcional)", "Marco das Três Fronteiras", "Parque das Aves"],
     gallery: [
-      fozDoIguacu,
-      "https://images.unsplash.com/photo-1512428559083-a401c4383f65?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1544989164-1fbc96739988?auto=format&fit=crop&q=80&w=800"
+      fozIguacu1,
+      fozIguacu2,
+      fozIguacu3,
+      fozIguacu4,
+      fozDoIguacu
     ]
   },
   {
