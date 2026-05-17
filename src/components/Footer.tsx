@@ -30,7 +30,7 @@ export const Footer = () => {
                 { Icon: Facebook, label: "Facebook", href: "#" },
                 { Icon: Mail, label: "Gmail", href: "mailto:contato@paradiseturismo.com.br" },
                 { Icon: Music2, label: "TikTok", href: "#" }
-              ].map(({ Icon, label }, i) => (
+              ].map(({ Icon, label, href }, i) => (
                 <a 
                   key={i} 
                   href={href} 
