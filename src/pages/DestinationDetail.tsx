@@ -152,12 +152,22 @@ const DestinationDetail = () => {
     window.open(`https://wa.me/5581982296400?text=Olá! Gostaria de saber mais sobre o roteiro: ${destination.title}`, "_blank");
   };
 
-  const features = [
-    { icon: <Map className="w-6 h-6" />, title: "Roteiro Completo", desc: "Acesso ao guia detalhado em PDF." },
-    { icon: <ShieldCheck className="w-6 h-6" />, title: "Seguro Viagem", desc: "Cobertura total durante a expedição." },
-    { icon: <Headphones className="w-6 h-6" />, title: "Suporte VIP", desc: "Atendimento 24h via WhatsApp." },
-    { icon: <CheckCircle2 className="w-6 h-6" />, title: "Guia Bilíngue", desc: "Especialista em cultura local." }
-  ];
+  const features = useMemo(() => {
+    if (slug?.includes('foz')) {
+      return [
+        { icon: <Zap className="w-6 h-6" />, title: "Passagem Aérea", desc: "Recife-Foz-Recife voando Gol." },
+        { icon: <ShieldCheck className="w-6 h-6" />, title: "Seguro Viagem", desc: "Cobertura total inclusa." },
+        { icon: <Info className="w-6 h-6" />, title: "Hospedagem", desc: "Hotel Viale Iguaçu com café." },
+        { icon: <CheckCircle2 className="w-6 h-6" />, title: "Brinde", desc: "Bolsa exclusiva Paradise." }
+      ];
+    }
+    return [
+      { icon: <Map className="w-6 h-6" />, title: "Roteiro Completo", desc: "Acesso ao guia detalhado em PDF." },
+      { icon: <ShieldCheck className="w-6 h-6" />, title: "Seguro Viagem", desc: "Cobertura total durante a expedição." },
+      { icon: <Headphones className="w-6 h-6" />, title: "Suporte VIP", desc: "Atendimento 24h via WhatsApp." },
+      { icon: <CheckCircle2 className="w-6 h-6" />, title: "Guia Bilíngue", desc: "Especialista em cultura local." }
+    ];
+  }, [slug]);
 
   return (
     <div className="min-h-screen bg-white text-slate-900 font-sans selection:bg-blue-600 selection:text-white">
