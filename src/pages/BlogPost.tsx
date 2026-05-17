@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, useParams, useNavigate } from "react-router-dom";
 import { Search, Calendar, User, ChevronRight, Menu, X, ChevronDown, Share2, Facebook, Instagram, MessageSquare, Quote, Twitter } from "lucide-react";
 import { Logo } from "@/components/Logo";
 import { motion } from "framer-motion";
@@ -444,7 +444,17 @@ const RECENT_POSTS = [
 
 const BlogPost = () => {
   const { id } = useParams();
+  const navigate = useNavigate();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [searchTerm, setSearchTerm] = useState("");
+
+  const handleSearch = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (searchTerm.trim()) {
+      navigate(`/blog?search=${encodeURIComponent(searchTerm.trim())}`);
+    }
+  };
+
 
   const post = id ? (BLOG_POSTS_DATA[id] || DEFAULT_POST) : DEFAULT_POST;
 
@@ -566,12 +576,17 @@ const BlogPost = () => {
             {/* Search */}
             <div className="bg-white p-8 rounded-3xl border border-border shadow-sm">
               <h3 className="text-xl font-bold mb-6">Buscar no Blog</h3>
-              <div className="relative">
-                <Input placeholder="Pesquisar..." className="bg-muted border-border rounded-full py-6 pl-6 pr-12 text-foreground focus:ring-primary" />
-                <button className="absolute right-4 top-1/2 -translate-y-1/2 text-primary">
+              <form onSubmit={handleSearch} className="relative">
+                <Input 
+                  placeholder="Pesquisar..." 
+                  className="bg-muted border-border rounded-full py-6 pl-6 pr-12 text-foreground focus:ring-primary"
+                  value={searchTerm}
+                  onChange={(e) => setSearchTerm(e.target.value)}
+                />
+                <button type="submit" className="absolute right-4 top-1/2 -translate-y-1/2 text-primary">
                   <Search size={20} />
                 </button>
-              </div>
+              </form>
             </div>
 
             {/* Recent Posts */}

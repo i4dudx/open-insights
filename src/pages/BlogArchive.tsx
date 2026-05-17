@@ -1,5 +1,5 @@
-import { useState } from "react";
-import { Link } from "react-router-dom";
+import { useState, useEffect } from "react";
+import { Link, useSearchParams } from "react-router-dom";
 import { Search, Calendar, User, ChevronRight, Menu, X, ChevronDown, Share2, Instagram, Facebook } from "lucide-react";
 import { Logo } from "@/components/Logo";
 import { motion } from "framer-motion";
@@ -100,12 +100,21 @@ const CATEGORIES = ["Viagem", "Jornada", "Hiking", "Aventura"];
 const BlogArchive = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [searchTerm, setSearchTerm] = useState("");
+  const [searchParams] = useSearchParams();
+
+  useEffect(() => {
+    const query = searchParams.get("search");
+    if (query) {
+      setSearchTerm(query);
+    }
+  }, [searchParams]);
 
   const filteredPosts = BLOG_POSTS.filter(post => 
     post.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
     post.excerpt.toLowerCase().includes(searchTerm.toLowerCase()) ||
     post.category.toLowerCase().includes(searchTerm.toLowerCase())
   );
+
 
 
   return (
