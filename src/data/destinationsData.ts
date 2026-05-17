@@ -43,42 +43,17 @@ export const destinationsData: DestinationContent[] = [
     title: "São João na Paraíba 2026 – Ano VIII",
     date: "20 a 24/06/2026",
     description: "05 dias de muito São Jorro e Forró por Ingá, Alagoa Grande, Areia, Bananeiras, Borborema e Campina Grande.",
-    history: `📍 INGÁ, ALAGOA GRANDE, AREIA, BANANEIRAS, BORBOREMA, CAMPINA GRANDE E GALANTE PB
+    history: `Entre os dias 20 e 24 de junho de 2026, o roteiro percorre os principais destinos do São João da Paraíba, passando por Ingá, Alagoa Grande, Areia, Bananeiras, Borborema, Campina Grande e Galante. A saída acontece do Recife, com embarques em Candeias, Piedade, Boa Viagem e Derby.
 
-📅 20 A 24 DE JUNHO DE 2026
+No primeiro dia, a viagem segue para Ingá, com visita ao Sítio Arqueológico da Pedra do Ingá e ao Memorial do Cuscuz, com muito forró pé de serra. Em seguida, o grupo segue para Alagoa Grande, onde será realizado o check-in na pousada. À noite, haverá opção de jantar e transporte opcional para o show de Flávio José em Bananeiras.
 
-⏰ HORA E LOCAIS DE EMBARQUE:
-06:00h - EXTRA DE CANDEIAS
-06:15h - MAC DONALDS DE PIEDADE
-06:30h - PRACINHA DE BOA VIAGEM
-07:00h - PRAÇA DO DERBY – LANCHONETE SUBWAY
+No segundo dia, o passeio será em Areia, com tour cultural acompanhado de guia local, incluindo visita ao Centro Histórico, Casa do Doce e Engenho Triunfo (ingresso opcional). O dia termina com muito forró na Casa de Eventos Zeza da Pá Virada, com jantar incluso.
 
-⚠️ PROGRAMAÇÃO:
+O terceiro dia será dedicado a Bananeiras, em um animado passeio na Jardineira do Forró, seguido pelo São João vespertino em Borborema, com apresentações de quadrilhas juninas.
 
-PRIMEIRO DIA - 20.06.2026:
-🏞️ RECIFE - INGÁ – SÍTIO ARQUEOLÓGICO DA PEDRA DO INGÁ – MEMORIAL DO CUSCUZ COM FORRÓ PÉ DE SERRA – ALAGOA GRANDE – POUSADA DO PANDEIRO – JANTAR (OPCIONAL) E PERNOITE
-* Visitaremos o Sítio e Museu Arqueológico da Pedra do Ingá e o Memorial do Cuscuz com forrozinho pé de serra com Dona Lia.
-* IMPORTANTE: Show de Flávio José em Bananeiras (Transporte opcional disponível).
+No quarto dia, o grupo participa de um tour forrozeiro em Alagoa Grande e segue para Campina Grande, aproveitando a programação do Parque do Povo e da Vila Sítio São João, dois dos principais polos do Maior São João do Mundo.
 
-SEGUNDO DIA - 21.06:
-🏡 POUSADA – TOUR EM AREIA COM GUIA LOCAL – RESTAURANTE MATUTO ADAPTADO COM FORRÓ PÉ DE SERRA – JANTAR INCLUSO NA CASA DE EVENTOS ZEZA DA PÁ VIRADA – POUSADA - PERNOITE
-* Tour cultural em Areia, visitando Engenho Triunfo(ingresso opcional), Casa do Doce e Centro Histórico.
-* À noite, forró pé de serra na Casa de Eventos Zeza da Pá Virada, com jantar incluso.
-
-TERCEIRO DIA - 22.06:
-🚐 POUSADA – VISITA A BANANEIRAS COM JARDINEIRA DO FORRÓ – SÃO JOÃO VESPERTINO EM BORBOREMA – RETORNO À POUSADA - PERNOITE
-* Passeio pela encantadora Bananeiras na Jardineira do Forró.
-* À tarde, São João vespertino em Borborema com festival de quadrilha.
-
-QUARTO DIA - 23.06:
-🚍 POUSADA – TOUR NA JARDINEIRA DO FORRÓ EM ALAGOA GRANDE – TARDE E NOITE NA VILA SÍTIO SÃO JOÃO E PARQUE DO POVO EM CAMPINA GRANDE – POUSADA
-* Tour forrozeiro em Alagoa Grande na Jardineira do Forró.
-* À tarde e noite, São João no Parque do Povo e Vila Sítio São João em Campina Grande.
-
-QUINTO DIA - 24.06:
-🏠 POUSADA – DISTRITO DE GALANTE – RECIFE
-* Visita ao distrito de Galante, polo tradicional do São João de Campina Grande.
-* Partida para Recife às 15h.`,
+No último dia, antes do retorno para Recife, haverá visita ao tradicional distrito de Galante, conhecido pelo autêntico forró junino e clima festivo típico do interior paraibano.`,
     heroImage: gallerySaoJoao,
     highlights: [
       "Jardineira do Forró em Alagoa Grande e Bananeiras",
