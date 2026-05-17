@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import blogSaoJoaoCover from "@/assets/blog-sao-joao-3.png";
 import blogVelhoChicoCover from "@/assets/blog-velho-chico-1.png";
-import gramadoCover from "@/assets/gramado-3.png";
+import gramadoCover from "@/assets/gramado-1.png";
 
 const blogs = [
   {

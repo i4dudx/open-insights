@@ -8,7 +8,7 @@ import { Input } from "@/components/ui/input";
 import { Footer } from "@/components/Footer";
 import blogSaoJoaoCover from "@/assets/blog-sao-joao-3.png";
 import blogVelhoChicoCover from "@/assets/blog-velho-chico-1.png";
-import gramadoCover from "@/assets/gramado-3.png";
+import gramadoCover from "@/assets/gramado-1.png";
 
 const BLOG_POSTS = [
   {
