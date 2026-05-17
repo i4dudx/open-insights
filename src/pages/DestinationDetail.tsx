@@ -268,9 +268,13 @@ const DestinationDetail = () => {
             >
               <span className="text-blue-600 font-bold uppercase tracking-widest text-sm mb-4 block">Sobre o Destino</span>
               <h2 className="text-4xl md:text-5xl font-serif mb-8 leading-tight">Uma experiência autêntica que aquece o coração</h2>
-              <p className="text-slate-600 text-lg leading-relaxed mb-8">
-                {destination.history}
-              </p>
+              <div className="space-y-6 mb-8">
+                {destination.history.split('\n\n').map((paragraph, index) => (
+                  <p key={index} className="text-slate-600 text-lg leading-relaxed">
+                    {paragraph}
+                  </p>
+                ))}
+              </div>
               <div className="space-y-4">
                 {destination.highlights.map((h, i) => (
                   <div key={i} className="flex items-center gap-3 text-slate-800 font-bold">
