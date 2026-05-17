@@ -2,6 +2,7 @@ import { MapPin, Users, Clock, Phone, ArrowRight, Star } from "lucide-react";
 import gallerySaoJoao from "@/assets/gallery-sao-joao.jpg";
 import galleryGaranhuns from "@/assets/gallery-garanhuns.jpg";
 import galleryTriunfo from "@/assets/gallery-triunfo.jpg";
+import fozIguacuCover from "@/assets/foz-iguacu-cover.png";
 import { motion } from "framer-motion";
 import { Button } from "./ui/button";
 import { Link } from "react-router-dom";
@@ -20,7 +21,7 @@ const packages = [
   {
     id: 4,
     country: "Foz do Iguaçu, PR",
-    image: "/src/assets/foz-do-iguacu.png",
+    image: fozIguacuCover,
     title: "Foz do Iguaçu (Aérea)",
     pax: 40,
     time: "5 Dias",
