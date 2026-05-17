@@ -5,12 +5,18 @@ import { Logo } from "@/components/Logo";
 import destinosHero from "@/assets/destinos-hero.png";
 import { Footer } from "@/components/Footer";
 import { destinationsData } from "@/data/destinationsData";
-import { ChevronLeft, ChevronRight, Lock, Menu, X } from "lucide-react";
-import { useRef, useState, useMemo } from "react";
+import { Lock, Menu, X } from "lucide-react";
+import { useState, useMemo } from "react";
 import { SEO } from "@/components/SEO";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel";
 
 const DestinationsLandingPage = () => {
-  const scrollRef = useRef<HTMLDivElement>(null);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   
   const destinations = useMemo(() => destinationsData.map(dest => ({
@@ -20,16 +26,6 @@ const DestinationsLandingPage = () => {
     slug: dest.slug,
     isAvailable: dest.slug === "sao-joao-paraiba" || dest.slug === "foz-do-iguacu"
   })), []);
-
-  const scroll = (direction: "left" | "right") => {
-    if (scrollRef.current) {
-      const scrollAmount = 400;
-      scrollRef.current.scrollBy({
-        left: direction === "left" ? -scrollAmount : scrollAmount,
-        behavior: "smooth",
-      });
-    }
-  };
 
   return (
     <div className="min-h-screen bg-white font-sans text-[#1A1A1A]">
@@ -115,80 +111,79 @@ const DestinationsLandingPage = () => {
       </section>
 
       {/* Destinations Gallery */}
-      <section className="max-w-[1400px] mx-auto px-6 py-20 overflow-hidden relative group/section">
-        <div className="flex gap-6 overflow-x-auto pb-8 snap-x no-scrollbar" ref={scrollRef}>
-          {destinations.map((dest, idx) => (
-            <motion.div
-              key={idx}
-              initial={{ opacity: 0, x: 20 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: idx * 0.1 }}
-              className="flex-none w-[280px] sm:w-[320px] lg:w-[calc(20%-20px)] flex flex-col items-center text-center group snap-start"
-            >
-              <div className="w-full h-full flex flex-col items-center">
-                {dest.isAvailable ? (
-                  <Link to={`/destinos/${dest.slug}`} className="w-full">
-                    <div className="w-full aspect-[3/4] rounded-[2rem] overflow-hidden mb-4 shadow-lg">
-                      <img
-                        src={dest.image}
-                        alt={dest.name}
-                        className="w-full h-full object-cover transition-transform group-hover:scale-110 duration-500"
-                      />
-                    </div>
-                    <h3 className="text-sm font-bold text-[#FF7F50] mb-1 group-hover:text-[#FF6347] transition-colors line-clamp-2 px-4">
-                      {dest.name}
-                    </h3>
-                    <p className="text-[11px] text-gray-500 leading-snug whitespace-pre-line">
-                      {dest.subtitle}
-                    </p>
-                  </Link>
-                ) : (
-                  <div className="w-full opacity-75 grayscale cursor-default">
-                    <div className="w-full aspect-[3/4] rounded-[2rem] overflow-hidden mb-4 shadow-lg relative bg-black/40">
-                      <img
-                        src={dest.image}
-                        alt={dest.name}
-                        className="w-full h-full object-cover mix-blend-overlay"
-                      />
-                      <div className="absolute inset-0 flex flex-col items-center justify-center p-6 text-white text-center">
-                        <Lock className="w-8 h-8 mb-3 opacity-90" />
-                        <p className="text-xs font-bold leading-tight mb-2">
-                          Novo destino chegando!
+      <section className="max-w-[1400px] mx-auto px-6 py-20 overflow-visible relative group/section">
+        <Carousel
+          opts={{
+            align: "start",
+            loop: false,
+          }}
+          className="w-full"
+        >
+          <CarouselContent className="-ml-6">
+            {destinations.map((dest, idx) => (
+              <CarouselItem key={idx} className="pl-6 basis-full sm:basis-1/2 md:basis-1/3 lg:basis-1/4 xl:basis-1/5">
+                <motion.div
+                  initial={{ opacity: 0, x: 20 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: idx * 0.1 }}
+                  className="flex flex-col items-center text-center group"
+                >
+                  <div className="w-full flex flex-col items-center">
+                    {dest.isAvailable ? (
+                      <Link to={`/destinos/${dest.slug}`} className="w-full">
+                        <div className="w-full aspect-[3/4] rounded-[2rem] overflow-hidden mb-4 shadow-lg">
+                          <img
+                            src={dest.image}
+                            alt={dest.name}
+                            className="w-full h-full object-cover transition-transform group-hover:scale-110 duration-500"
+                          />
+                        </div>
+                        <h3 className="text-sm font-bold text-[#FF7F50] mb-1 group-hover:text-[#FF6347] transition-colors line-clamp-2 px-4">
+                          {dest.name}
+                        </h3>
+                        <p className="text-[11px] text-gray-500 leading-snug whitespace-pre-line">
+                          {dest.subtitle}
                         </p>
-                        <p className="text-[10px] leading-tight opacity-90 font-light">
-                          Aguarde, em breve divulgaremos todas as informações deste roteiro.
+                      </Link>
+                    ) : (
+                      <div className="w-full opacity-75 grayscale cursor-default">
+                        <div className="w-full aspect-[3/4] rounded-[2rem] overflow-hidden mb-4 shadow-lg relative bg-black/40">
+                          <img
+                            src={dest.image}
+                            alt={dest.name}
+                            className="w-full h-full object-cover mix-blend-overlay"
+                          />
+                          <div className="absolute inset-0 flex flex-col items-center justify-center p-6 text-white text-center">
+                            <Lock className="w-8 h-8 mb-3 opacity-90" />
+                            <p className="text-xs font-bold leading-tight mb-2">
+                              Novo destino chegando!
+                            </p>
+                            <p className="text-[10px] leading-tight opacity-90 font-light">
+                              Aguarde, em breve divulgaremos todas as informações deste roteiro.
+                            </p>
+                          </div>
+                        </div>
+                        <h3 className="text-sm font-bold text-gray-400 mb-1 line-clamp-2 px-4">
+                          {dest.name}
+                        </h3>
+                        <p className="text-[11px] text-gray-400 leading-snug">
+                          Em breve
                         </p>
                       </div>
-                    </div>
-                    <h3 className="text-sm font-bold text-gray-400 mb-1 line-clamp-2 px-4">
-                      {dest.name}
-                    </h3>
-                    <p className="text-[11px] text-gray-400 leading-snug">
-                      Em breve
-                    </p>
+                    )}
                   </div>
-                )}
-              </div>
-            </motion.div>
-          ))}
-        </div>
-        
-        {/* Scroll Buttons */}
-        <button
-          onClick={() => scroll("left")}
-          className="absolute left-2 top-[40%] -translate-y-1/2 z-20 bg-white/80 hover:bg-white p-3 rounded-full shadow-lg transition-all opacity-0 group-hover/section:opacity-100 hidden md:flex items-center justify-center border border-gray-100"
-          aria-label="Scroll left"
-        >
-          <ChevronLeft className="w-6 h-6 text-[#FF7F50]" />
-        </button>
-        <button
-          onClick={() => scroll("right")}
-          className="absolute right-2 top-[40%] -translate-y-1/2 z-20 bg-white/80 hover:bg-white p-3 rounded-full shadow-lg transition-all opacity-0 group-hover/section:opacity-100 hidden md:flex items-center justify-center border border-gray-100"
-          aria-label="Scroll right"
-        >
-          <ChevronRight className="w-6 h-6 text-[#FF7F50]" />
-        </button>
+                </motion.div>
+              </CarouselItem>
+            ))}
+          </CarouselContent>
+          
+          {/* Scroll Buttons */}
+          <div className="hidden md:block">
+            <CarouselPrevious className="absolute -left-12 top-1/2 -translate-y-1/2 h-12 w-12 rounded-full border border-gray-100 bg-white/80 hover:bg-white text-[#FF7F50] shadow-lg opacity-0 group-hover/section:opacity-100 transition-opacity" />
+            <CarouselNext className="absolute -right-12 top-1/2 -translate-y-1/2 h-12 w-12 rounded-full border border-gray-100 bg-white/80 hover:bg-white text-[#FF7F50] shadow-lg opacity-0 group-hover/section:opacity-100 transition-opacity" />
+          </div>
+        </Carousel>
       </section>
 
       {/* Info Section */}
@@ -292,9 +287,6 @@ const DestinationsLandingPage = () => {
           </div>
         </div>
       </section>
-
-      {/* Pre-footer CTA Section removed */}
-
 
       <Footer />
     </div>
