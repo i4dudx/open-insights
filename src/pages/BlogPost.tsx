@@ -14,6 +14,10 @@ import blogVelhoChico1 from "@/assets/blog-velho-chico-1.png";
 import blogVelhoChico2 from "@/assets/blog-velho-chico-2.png";
 import blogVelhoChico3 from "@/assets/blog-velho-chico-3.png";
 import blogVelhoChico4 from "@/assets/blog-velho-chico-4.png";
+import gramado1 from "@/assets/gramado-1.png";
+import gramado2 from "@/assets/gramado-2.png";
+import gramado3 from "@/assets/gramado-3.png";
+import gramado4 from "@/assets/gramado-4.png";
 
 const BLOG_POSTS_DATA: Record<string, any> = {
   "1": {
@@ -386,12 +390,8 @@ const BLOG_POSTS_DATA: Record<string, any> = {
     category: "Nacional",
     date: "11 a 15 de novembro de 2025",
     author: "Paradise Turismo",
-    featuredImage: "https://images.unsplash.com/photo-1517400508447-f8dd518b86db?q=80&w=2000&auto=format&fit=crop",
-    gallery: [
-      "https://images.unsplash.com/photo-1506477331477-33d6d8b3dc85?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1582967788606-a171c1080cb0?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?q=80&w=1000&auto=format&fit=crop"
-    ],
+    featuredImage: gramado3,
+    gallery: [gramado1, gramado2, gramado4],
     content: [
       {
         type: "p",
@@ -439,7 +439,7 @@ const DEFAULT_POST = {
 const RECENT_POSTS = [
   { id: 1, title: "São João da Paradise Turismo", date: "2026/2027", image: blogSaoJoao3 },
   { id: 4, title: "Carnaval no Velho Chico", date: "Fev 2026", image: blogVelhoChico1 },
-  { id: 9, title: "Natal Luz Gramado", date: "Nov 2025", image: "https://images.unsplash.com/photo-1517400508447-f8dd518b86db?q=80&w=200&auto=format&fit=crop" },
+  { id: 9, title: "Natal Luz Gramado", date: "Nov 2025", image: gramado3 },
 ];
 
 const BlogPost = () => {
