@@ -283,7 +283,10 @@ const DestinationsLandingPage = () => {
           </div>
 
           <div className="flex justify-center pt-4">
-            <Button className="bg-[#FF7F50] hover:bg-[#FF6347] text-white rounded-md px-8 py-6 text-xs font-bold tracking-[0.2em] uppercase shadow-lg">
+            <Button 
+              onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20o%20planejamento%20de%20expedições%20com%20a%20Paradise%20Turismo.", "_blank")}
+              className="bg-[#FF7F50] hover:bg-[#FF6347] text-white rounded-md px-8 py-6 text-xs font-bold tracking-[0.2em] uppercase shadow-lg"
+            >
               Saiba Mais
             </Button>
           </div>
