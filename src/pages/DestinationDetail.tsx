@@ -416,14 +416,26 @@ const DestinationDetail = () => {
           </div>
 
           <div className="max-w-4xl mx-auto flex flex-col gap-4">
-            {[
-              { day: 1, title: "EMBARQUE E PARTIDA", desc: "Encontro do grupo no ponto combinado para início da nossa jornada. Teremos paradas técnicas para lanches e conforto durante o trajeto." },
-              { day: 2, title: "CHEGADA E CITY TOUR", desc: "Chegada ao destino, check-in no hotel e início do nosso tour guiado pelos principais pontos históricos e culturais da região." },
-              { day: 3, title: "EXPERIÊNCIA EXCLUSIVA", desc: "Dia dedicado às atividades principais do pacote, com acessos VIP e momentos únicos preparados pela equipe Paradise." },
-              { day: 4, title: "RETORNO", desc: "Café da manhã no hotel, tempo livre para compras de lembranças e início da nossa viagem de volta com o coração cheio de memórias." }
-            ].map((item, idx) => (
-              <ItineraryDay key={idx} item={item} />
-            ))}
+            {slug?.includes('sao-joao') ? (
+              [
+                { day: 1, title: "RECIFE - INGÁ - ALAGOA GRANDE", desc: "Visita ao Sítio Arqueológico da Pedra do Ingá e Memorial do Cuscuz com forró pé de serra. Acomodação na Pousada do Pandeiro em Alagoa Grande." },
+                { day: 2, title: "AREIA E ZEZA DA PÁ VIRADA", desc: "Tour cultural em Areia (Engenho Triunfo, Casa do Doce). À noite, forró pé de serra na Casa Zeza da Pá Virada com jantar incluso." },
+                { day: 3, title: "BANANEIRAS E BORBOREMA", desc: "Passeio em Bananeiras na Jardineira do Forró. À tarde, São João vespertino em Borborema com festival de quadrilha." },
+                { day: 4, title: "CAMPINA GRANDE", desc: "Tour na Jardineira do Forró em Alagoa Grande. À tarde e noite, a magia do São João na Vila Sítio São João e no Parque do Povo." },
+                { day: 5, title: "GALANTE E RETORNO", desc: "Visita ao polo tradicional de Galante. Partida para Recife às 15h com chegada prevista às 20h." }
+              ].map((item, idx) => (
+                <ItineraryDay key={idx} item={item} />
+              ))
+            ) : (
+              [
+                { day: 1, title: "EMBARQUE E PARTIDA", desc: "Encontro do grupo no ponto combinado para início da nossa jornada. Teremos paradas técnicas para lanches e conforto durante o trajeto." },
+                { day: 2, title: "CHEGADA E CITY TOUR", desc: "Chegada ao destino, check-in no hotel e início do nosso tour guiado pelos principais pontos históricos e culturais da região." },
+                { day: 3, title: "EXPERIÊNCIA EXCLUSIVA", desc: "Dia dedicado às atividades principais do pacote, com acessos VIP e momentos únicos preparados pela equipe Paradise." },
+                { day: 4, title: "RETORNO", desc: "Café da manhã no hotel, tempo livre para compras de lembranças e início da nossa viagem de volta com o coração cheio de memórias." }
+              ].map((item, idx) => (
+                <ItineraryDay key={idx} item={item} />
+              ))
+            )}
           </div>
         </div>
       </section>
