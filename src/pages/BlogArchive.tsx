@@ -1,5 +1,5 @@
-import { useState } from "react";
-import { Link } from "react-router-dom";
+import { useState, useEffect } from "react";
+import { Link, useSearchParams } from "react-router-dom";
 import { Search, Calendar, User, ChevronRight, Menu, X, ChevronDown, Share2, Instagram, Facebook } from "lucide-react";
 import { Logo } from "@/components/Logo";
 import { motion } from "framer-motion";
@@ -99,6 +99,23 @@ const CATEGORIES = ["Viagem", "Jornada", "Hiking", "Aventura"];
 
 const BlogArchive = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [searchTerm, setSearchTerm] = useState("");
+  const [searchParams] = useSearchParams();
+
+  useEffect(() => {
+    const query = searchParams.get("search");
+    if (query) {
+      setSearchTerm(query);
+    }
+  }, [searchParams]);
+
+  const filteredPosts = BLOG_POSTS.filter(post => 
+    post.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
+    post.excerpt.toLowerCase().includes(searchTerm.toLowerCase()) ||
+    post.category.toLowerCase().includes(searchTerm.toLowerCase())
+  );
+
+
 
   return (
     <div className="min-h-screen bg-background text-foreground font-sans">
@@ -166,6 +183,8 @@ const BlogArchive = () => {
                 <Input 
                   placeholder="Pesquisar posts..." 
                   className="bg-muted border-border rounded-full py-6 pl-6 pr-12 text-foreground placeholder:text-muted-foreground focus:ring-primary"
+                  value={searchTerm}
+                  onChange={(e) => setSearchTerm(e.target.value)}
                 />
                 <button className="absolute right-4 top-1/2 -translate-y-1/2 text-primary">
                   <Search size={20} />
@@ -233,45 +252,64 @@ const BlogArchive = () => {
           {/* Blog Grid (Right) */}
           <section className="w-full lg:w-2/3">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              {BLOG_POSTS.map((post) => (
-                <motion.div 
-                  key={post.id}
-                  whileHover={{ y: -10 }}
-                  className="group"
-                >
-                  <Link to={`/blog/${post.id}`}>
-                    <div className="relative aspect-[4/3] rounded-[2rem] overflow-hidden mb-6">
-                      <img 
-                        src={post.image} 
-                        alt={post.title} 
-                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                      />
-                      <div className="absolute top-6 left-6">
-                        <span className="bg-primary text-white text-[10px] font-bold uppercase tracking-widest px-4 py-2 rounded-full">
-                          {post.category}
-                        </span>
+              {filteredPosts.length > 0 ? (
+                filteredPosts.map((post) => (
+                  <motion.div 
+                    key={post.id}
+                    whileHover={{ y: -10 }}
+                    className="group"
+                  >
+                    <Link to={`/blog/${post.id}`}>
+                      <div className="relative aspect-[4/3] rounded-[2rem] overflow-hidden mb-6">
+                        <img 
+                          src={post.image} 
+                          alt={post.title} 
+                          className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                        />
+                        <div className="absolute top-6 left-6">
+                          <span className="bg-primary text-white text-[10px] font-bold uppercase tracking-widest px-4 py-2 rounded-full">
+                            {post.category}
+                          </span>
+                        </div>
                       </div>
-                    </div>
-                    <div className="space-y-3 px-2">
-                      <div className="flex items-center gap-4 text-muted-foreground text-sm">
-                        <span className="flex items-center gap-1.5 font-medium text-foreground">
-                          <User size={14} className="text-primary" /> {post.author}
-                        </span>
-                        <span className="w-1 h-1 rounded-full bg-border" />
-                        <span className="flex items-center gap-1.5 font-medium text-foreground">
-                          <Calendar size={14} className="text-primary" /> {post.date}
-                        </span>
+                      <div className="space-y-3 px-2">
+                        <div className="flex items-center gap-4 text-muted-foreground text-sm">
+                          <span className="flex items-center gap-1.5 font-medium text-foreground">
+                            <User size={14} className="text-primary" /> {post.author}
+                          </span>
+                          <span className="w-1 h-1 rounded-full bg-border" />
+                          <span className="flex items-center gap-1.5 font-medium text-foreground">
+                            <Calendar size={14} className="text-primary" /> {post.date}
+                          </span>
+                        </div>
+                        <h2 className="text-2xl font-bold group-hover:text-primary transition-colors leading-snug">
+                          {post.title}
+                        </h2>
+                        <p className="text-muted-foreground line-clamp-2 leading-relaxed">
+                          {post.excerpt}
+                        </p>
                       </div>
-                      <h2 className="text-2xl font-bold group-hover:text-primary transition-colors leading-snug">
-                        {post.title}
-                      </h2>
-                      <p className="text-muted-foreground line-clamp-2 leading-relaxed">
-                        {post.excerpt}
-                      </p>
-                    </div>
-                  </Link>
-                </motion.div>
-              ))}
+                    </Link>
+                  </motion.div>
+                ))
+              ) : (
+                <div className="col-span-full py-20 text-center">
+                  <div className="bg-slate-50 rounded-3xl p-12 border border-dashed border-border">
+                    <Search size={48} className="mx-auto text-muted-foreground mb-4 opacity-20" />
+                    <h3 className="text-2xl font-bold text-foreground mb-2">Nenhum resultado encontrado</h3>
+                    <p className="text-muted-foreground">
+                      Não encontramos nada para "{searchTerm}". Tente pesquisar por outros termos como "Carnaval", "São João" ou "Europa".
+                    </p>
+                    <Button 
+                      variant="link" 
+                      className="mt-4 text-primary font-bold"
+                      onClick={() => setSearchTerm("")}
+                    >
+                      Limpar pesquisa
+                    </Button>
+                  </div>
+                </div>
+              )}
             </div>
 
             {/* Pagination Placeholder */}
