@@ -276,6 +276,15 @@ export const ItineraryCalendar = ({ limit, showAllByDefault = false }: Itinerary
     setDurationFilter("all");
   };
 
+  const handleDragEnd = (event: any, info: any) => {
+    const threshold = 50;
+    if (info.offset.x > threshold) {
+      setMonth(prev => subMonths(prev, 1));
+    } else if (info.offset.x < -threshold) {
+      setMonth(prev => addMonths(prev, 1));
+    }
+  };
+
   const CustomDay = (props: any) => {
     const { date, displayMonth } = props;
     const buttonRef = React.useRef<HTMLButtonElement>(null);
