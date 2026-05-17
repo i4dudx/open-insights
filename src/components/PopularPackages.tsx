@@ -12,10 +12,10 @@ const packages = [
     id: 1,
     country: "Campina Grande, PB",
     image: gallerySaoJoao,
-    title: "São João na Paraíba Ano VII",
+    title: "São João na Paraíba Ano VIII",
     pax: 40,
     time: "5 Dias",
-    price: 1850,
+    price: 1970,
     slug: "sao-joao-paraiba"
   },
   {
