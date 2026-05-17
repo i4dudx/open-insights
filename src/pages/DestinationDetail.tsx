@@ -142,7 +142,7 @@ const DestinationDetail = () => {
     if (slug?.includes('sao-joao')) return { original: "2.364", promo: "1.970" };
     if (slug?.includes('garanhuns')) return { original: "650", promo: "480" };
     if (slug?.includes('noronha')) return { original: "4.500", promo: "3.800" };
-    if (slug?.includes('foz')) return { original: "3.200", promo: "2.750" };
+    if (slug?.includes('foz')) return { original: "3.500", promo: "2.999" };
     return { original: "1.200", promo: "890" };
   };
 
@@ -152,12 +152,22 @@ const DestinationDetail = () => {
     window.open(`https://wa.me/5581982296400?text=Olá! Gostaria de saber mais sobre o roteiro: ${destination.title}`, "_blank");
   };
 
-  const features = [
-    { icon: <Map className="w-6 h-6" />, title: "Roteiro Completo", desc: "Acesso ao guia detalhado em PDF." },
-    { icon: <ShieldCheck className="w-6 h-6" />, title: "Seguro Viagem", desc: "Cobertura total durante a expedição." },
-    { icon: <Headphones className="w-6 h-6" />, title: "Suporte VIP", desc: "Atendimento 24h via WhatsApp." },
-    { icon: <CheckCircle2 className="w-6 h-6" />, title: "Guia Bilíngue", desc: "Especialista em cultura local." }
-  ];
+  const features = useMemo(() => {
+    if (slug?.includes('foz')) {
+      return [
+        { icon: <Zap className="w-6 h-6" />, title: "Passagem Aérea", desc: "Recife-Foz-Recife voando Gol." },
+        { icon: <ShieldCheck className="w-6 h-6" />, title: "Seguro Viagem", desc: "Cobertura total inclusa." },
+        { icon: <Info className="w-6 h-6" />, title: "Hospedagem", desc: "Hotel Viale Iguaçu com café." },
+        { icon: <CheckCircle2 className="w-6 h-6" />, title: "Brinde", desc: "Bolsa exclusiva Paradise." }
+      ];
+    }
+    return [
+      { icon: <Map className="w-6 h-6" />, title: "Roteiro Completo", desc: "Acesso ao guia detalhado em PDF." },
+      { icon: <ShieldCheck className="w-6 h-6" />, title: "Seguro Viagem", desc: "Cobertura total durante a expedição." },
+      { icon: <Headphones className="w-6 h-6" />, title: "Suporte VIP", desc: "Atendimento 24h via WhatsApp." },
+      { icon: <CheckCircle2 className="w-6 h-6" />, title: "Guia Bilíngue", desc: "Especialista em cultura local." }
+    ];
+  }, [slug]);
 
   return (
     <div className="min-h-screen bg-white text-slate-900 font-sans selection:bg-blue-600 selection:text-white">
@@ -409,6 +419,11 @@ const DestinationDetail = () => {
                       em até 12 parcelas de R$197,00 nos cartões de crédito
                     </span>
                   )}
+                  {slug?.includes('foz') && (
+                    <span className="text-[10px] md:text-xs font-bold mt-2 block opacity-90 uppercase tracking-wider">
+                      Sinal de R$499,00 + 10x R$250,00 nos cartões de crédito
+                    </span>
+                  )}
                 </div>
 
                 <Button 
@@ -469,6 +484,16 @@ const DestinationDetail = () => {
               ].map((item, idx) => (
                 <ItineraryDay key={idx} item={item} />
               ))
+            ) : slug?.includes('foz') ? (
+              [
+                { day: 1, title: "CHEGADA E MARCO DAS 3 FRONTEIRAS", desc: "Chegada em Foz do Iguaçu, check-in no hotel. À tarde, visita ao Marco das 3 Fronteiras (Brasil) seguido de jantar." },
+                { day: 2, title: "ITAIPU, PARAGUAI E TEMPLO BUDISTA", desc: "Visita à Itaipu Binacional, compras no Paraguai em Ciudad del Este e Templo Budista. À noite, opcional Jantar Show na Rafain Churrascaria." },
+                { day: 3, title: "CATARATAS, AVES E MUSEU", desc: "Visita ao Museu de Cera, Parque das Aves, Macuco Safari e Cataratas do Iguaçu (lado brasileiro)." },
+                { day: 4, title: "ARGENTINA E PUERTO IGUAZU", desc: "Manhã livre. À tarde, tour em Puerto Iguazu (Argentina), Duty Free, Marco das 3 Fronteiras argentino, feirinha e jantar na Argentina." },
+                { day: 5, title: "RETORNO", desc: "Café da manhã no hotel e transfer para o aeroporto para embarque de retorno às 14:20h." }
+              ].map((item, idx) => (
+                <ItineraryDay key={idx} item={item} />
+              ))
             ) : (
               [
                 { day: 1, title: "EMBARQUE E PARTIDA", desc: "Encontro do grupo no ponto combinado para início da nossa jornada. Teremos paradas técnicas para lanches e conforto durante o trajeto." },
@@ -480,6 +505,32 @@ const DestinationDetail = () => {
               ))
             )}
           </div>
+          
+          {slug?.includes('foz') && (
+            <div className="max-w-4xl mx-auto mt-12 p-8 bg-blue-50 rounded-[2rem] border border-blue-100">
+              <h3 className="text-2xl font-serif font-bold text-blue-900 mb-4 flex items-center gap-2">
+                <Star className="text-blue-600 fill-blue-600" size={24} />
+                Opcional: Rafain Churrascaria Show
+              </h3>
+              <p className="text-blue-800 text-sm leading-relaxed mb-4">
+                Uma casa tradicional de Foz do Iguaçu que funciona desde 1959. Oferece um grandioso espetáculo artístico de música e dança, aliado a um saboroso churrasco de carnes nobres.
+              </p>
+              <p className="text-blue-800 text-sm leading-relaxed">
+                O show latino-americano contempla o maior número de danças nacionais apresentadas em um jantar, com uma viagem pela cultura e o folclore de nove países. Inclui jantar, sobremesas, bebidas e transporte.
+              </p>
+            </div>
+          )}
+          
+          {slug?.includes('foz') && (
+            <div className="max-w-4xl mx-auto mt-8 p-6 bg-amber-50 rounded-2xl border border-amber-100">
+              <div className="flex gap-4">
+                <Info className="text-amber-600 shrink-0" size={24} />
+                <p className="text-amber-800 text-sm leading-relaxed">
+                  <strong>OBS:</strong> OS INGRESSOS DE PARQUES, DAS CATARATAS DO IGUAÇU, DA USINA ITAIPU BINACIONAL, MUSEUS, MACUCO SAFARI, ENTRE OUTROS NÃO ESTÃO INCLUSOS NA PROGRAMAÇÃO! DEVEM SER ADQUIRIDOS NOS LOCAIS DE VISITAÇÃO DE FORMA INDIVIDUAL.
+                </p>
+              </div>
+            </div>
+          )}
         </div>
       </section>
 
