@@ -23,6 +23,7 @@ import { AnimatePresence } from "framer-motion";
 import { Logo } from "@/components/Logo";
 import { destinationsData } from "@/data/destinationsData";
 import { Footer } from "@/components/Footer";
+import { SEO } from "@/components/SEO";
 
 const FAQItem = ({ question, answer }: { question: string; answer: string }) => {
   const [isOpen, setIsOpen] = useState(false);
