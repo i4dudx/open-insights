@@ -1,4 +1,4 @@
-import { Facebook, Twitter, Instagram, Phone, Mail, Globe, MessageCircle } from "lucide-react";
+import { Facebook, Instagram, Mail, Phone, Music2 } from "lucide-react";
 import { Button } from "./ui/button";
 import { Link } from "react-router-dom";
 
@@ -26,17 +26,16 @@ export const Footer = () => {
             </p>
             <div className="flex gap-4">
               {[
-                { Icon: Facebook, label: "Facebook" },
-                { Icon: Twitter, label: "Twitter" },
-                { Icon: Instagram, label: "Instagram" },
-                { Icon: MessageCircle, label: "WhatsApp" },
-                { Icon: Globe, label: "Behance" }
-              ].map(({ Icon, label }, i) => (
+                { Icon: Instagram, label: "Instagram", href: "https://www.instagram.com/paradise_turismo/" },
+                { Icon: Facebook, label: "Facebook", href: "#" },
+                { Icon: Mail, label: "Gmail", href: "mailto:contato@paradiseturismo.com.br" },
+                { Icon: Music2, label: "TikTok", href: "#" }
+              ].map(({ Icon, label, href }, i) => (
                 <a 
                   key={i} 
-                  href={label === "WhatsApp" ? "https://wa.me/5581982296400" : "#"} 
-                  target={label === "WhatsApp" ? "_blank" : undefined}
-                  rel={label === "WhatsApp" ? "noopener noreferrer" : undefined}
+                  href={href} 
+                  target="_blank"
+                  rel="noopener noreferrer"
                   aria-label={label}
                   className="w-11 h-11 rounded-full border border-white/30 flex items-center justify-center transition-all hover:bg-white hover:text-primary hover:scale-110 active:scale-95 bg-transparent"
                 >
