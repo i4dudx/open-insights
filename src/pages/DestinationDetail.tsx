@@ -142,7 +142,7 @@ const DestinationDetail = () => {
     if (slug?.includes('sao-joao')) return { original: "2.364", promo: "1.970" };
     if (slug?.includes('garanhuns')) return { original: "650", promo: "480" };
     if (slug?.includes('noronha')) return { original: "4.500", promo: "3.800" };
-    if (slug?.includes('foz')) return { original: "3.200", promo: "2.750" };
+    if (slug?.includes('foz')) return { original: "3.500", promo: "2.999" };
     return { original: "1.200", promo: "890" };
   };
 
