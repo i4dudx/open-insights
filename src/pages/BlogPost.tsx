@@ -390,8 +390,8 @@ const BLOG_POSTS_DATA: Record<string, any> = {
     category: "Nacional",
     date: "11 a 15 de novembro de 2025",
     author: "Paradise Turismo",
-    featuredImage: gramado3,
-    gallery: [gramado1, gramado2, gramado4],
+    featuredImage: gramado1,
+    gallery: [gramado3, gramado2, gramado4],
     content: [
       {
         type: "p",
@@ -439,7 +439,7 @@ const DEFAULT_POST = {
 const RECENT_POSTS = [
   { id: 1, title: "São João da Paradise Turismo", date: "2026/2027", image: blogSaoJoao3 },
   { id: 4, title: "Carnaval no Velho Chico", date: "Fev 2026", image: blogVelhoChico1 },
-  { id: 9, title: "Natal Luz Gramado", date: "Nov 2025", image: gramado3 },
+  { id: 9, title: "Natal Luz Gramado", date: "Nov 2025", image: gramado1 },
 ];
 
 const BlogPost = () => {
