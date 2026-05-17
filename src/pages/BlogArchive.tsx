@@ -99,6 +99,14 @@ const CATEGORIES = ["Viagem", "Jornada", "Hiking", "Aventura"];
 
 const BlogArchive = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [searchTerm, setSearchTerm] = useState("");
+
+  const filteredPosts = BLOG_POSTS.filter(post => 
+    post.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
+    post.excerpt.toLowerCase().includes(searchTerm.toLowerCase()) ||
+    post.category.toLowerCase().includes(searchTerm.toLowerCase())
+  );
+
 
   return (
     <div className="min-h-screen bg-background text-foreground font-sans">
@@ -166,6 +174,8 @@ const BlogArchive = () => {
                 <Input 
                   placeholder="Pesquisar posts..." 
                   className="bg-muted border-border rounded-full py-6 pl-6 pr-12 text-foreground placeholder:text-muted-foreground focus:ring-primary"
+                  value={searchTerm}
+                  onChange={(e) => setSearchTerm(e.target.value)}
                 />
                 <button className="absolute right-4 top-1/2 -translate-y-1/2 text-primary">
                   <Search size={20} />
