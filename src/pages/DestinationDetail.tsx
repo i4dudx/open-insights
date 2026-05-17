@@ -495,6 +495,17 @@ const DestinationDetail = () => {
               ))
             )}
           </div>
+          
+          {slug?.includes('foz') && (
+            <div className="max-w-4xl mx-auto mt-8 p-6 bg-amber-50 rounded-2xl border border-amber-100">
+              <div className="flex gap-4">
+                <Info className="text-amber-600 shrink-0" size={24} />
+                <p className="text-amber-800 text-sm leading-relaxed">
+                  <strong>OBS:</strong> OS INGRESSOS DE PARQUES, DAS CATARATAS DO IGUAÇU, DA USINA ITAIPU BINACIONAL, MUSEUS, MACUCO SAFARI, ENTRE OUTROS NÃO ESTÃO INCLUSOS NA PROGRAMAÇÃO! DEVEM SER ADQUIRIDOS NOS LOCAIS DE VISITAÇÃO DE FORMA INDIVIDUAL.
+                </p>
+              </div>
+            </div>
+          )}
         </div>
       </section>
 
