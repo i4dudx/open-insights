@@ -67,7 +67,7 @@ const BLOG_POSTS = [
   },
   {
     id: 7,
-    title: "Excursão Rodoviária em Aracaju: Uma Aventura Inesquecível!",
+    title: "Excursão Rodoviária em Aracaju: Um roteiro de muitas belezas!",
     excerpt: "Uma experiência única na Semana Santa em Aracaju, desbravando as belezas de Sergipe.",
     author: "Paradise Turismo",
     date: "18 a 21.04.2025",

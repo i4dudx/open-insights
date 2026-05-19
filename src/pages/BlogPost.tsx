@@ -292,7 +292,7 @@ const BLOG_POSTS_DATA: Record<string, any> = {
   },
   "7": {
     id: 7,
-    title: "Excursão Rodoviária em Aracaju: Uma Aventura Inesquecível!",
+    title: "Excursão Rodoviária em Aracaju: Um roteiro de muitas belezas!",
     category: "Nacional",
     date: "18 a 21.04.2025",
     author: "Paradise Turismo",
