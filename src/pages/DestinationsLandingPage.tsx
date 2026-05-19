@@ -236,46 +236,49 @@ const DestinationsLandingPage = () => {
             Paradise Turismo
           </p>
           <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A1A] leading-tight">
-            Planeje sua próxima expedição para o Nordeste e além...
+            Planeje suas próximas aventuras com a Paradise Turismo!
           </h2>
           <div className="w-full h-px bg-gray-200" />
 
           <p className="text-gray-600 leading-relaxed text-sm">
-            Planeje suas próximas férias com a Paradise e explore o São João na Paraíba, 
-            o Festival de Inverno de Garanhuns, Triunfo, Areia, Campina Grande, Cabaceiras, Boqueirão, São Miguel do Gostoso e muito mais:{" "}
-            <strong>Sua agência especializada em experiências autênticas e roteiros exclusivos.</strong>
+            Descubra não apenas nossas incríveis excursões regionais, mas também eventos imperdíveis como o São João na Paraíba, o Festival de Inverno de Garanhuns, e destinos encantadores como Triunfo e São Miguel do Gostoso.
           </p>
 
-          <div className="space-y-2">
+          <p className="text-gray-600 leading-relaxed text-sm">
+            Nossos roteiros vão muito além, abrangendo experiências nacionais e internacionais que vão te surpreender!
+          </p>
+
+          <p className="text-gray-600 leading-relaxed text-sm">
+            Na Paradise, somos especialistas em criar experiências autênticas e roteiros exclusivos.
+          </p>
+
+          <div className="space-y-4">
             <h3 className="text-base font-bold text-[#1A1A1A]">
-              Uma Diversidade Cultural e Natureza Exuberante
+              Diversidade Cultural e Natureza Exuberante
             </h3>
             <p className="text-gray-600 leading-relaxed text-sm">
-              O Nordeste brasileiro oferece um mundo de possibilidades. É uma vitrine de biodiversidade, 
-              culturas vibrantes e maravilhas naturais. Viajar com a Paradise é uma experiência repleta 
-              de descobertas fascinantes e paisagens apaixonantes.
+              Exploramos a rica Diversidade Cultural e a Natureza Exuberante do Nordeste brasileiro, além de realizar viagens incríveis pelo Brasil e pelo mundo.
+            </p>
+            <p className="text-gray-600 leading-relaxed text-sm">
+              Viajar com a Paradise é embarcar em uma jornada repleta de descobertas fascinantes e paisagens de tirar o fôlego.
             </p>
           </div>
 
-          <div className="space-y-2">
+          <div className="space-y-4">
             <h3 className="text-base font-bold text-[#1A1A1A]">
               Compromisso com a Qualidade e Hospitalidade
             </h3>
             <p className="text-gray-600 leading-relaxed text-sm">
-              Nossos roteiros são cuidadosamente selecionados para oferecer o melhor em conforto e 
-              autenticidade. Com guias especialistas e parcerias com os melhores estabelecimentos, 
-              preparamos cada detalhe para superar suas expectativas.
+              Nosso compromisso é com a Qualidade e a Hospitalidade.
+            </p>
+            <p className="text-gray-600 leading-relaxed text-sm">
+              Selecionamos cuidadosamente nossos roteiros para garantir o máximo de conforto e autenticidade. Com guias especializados e parcerias com os melhores estabelecimentos, preparamos cada detalhe para superar todas as suas expectativas.
             </p>
           </div>
 
-          <div className="space-y-3">
-            <h3 className="text-base font-bold text-[#1A1A1A]">Estatísticas Chave</h3>
-            <ul className="space-y-2 text-sm text-gray-700 pl-5 list-disc">
-              <li>+ 500 Expedições realizadas</li>
-              <li>+ 10.000 Passageiros satisfeitos</li>
-              <li>+ 50 Destinos exclusivos no Nordeste</li>
-            </ul>
-          </div>
+          <p className="text-[#5BC0BE] font-bold text-lg italic">
+            Sejam todos bem-vindos à Paradise Turismo e Eventos! Vamos juntos criar memórias inesquecíveis!
+          </p>
 
           <div className="flex justify-center pt-4">
             <Button 
