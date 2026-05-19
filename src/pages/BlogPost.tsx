@@ -202,7 +202,7 @@ const BLOG_POSTS_DATA: Record<string, any> = {
   },
   "5": {
     id: 5,
-    title: "Excursão Rodoviária ao Vale do Catimbau: Uma Aventura Inesquecível com a Paradise Turismo",
+    title: "Excursão Rodoviária ao Vale do Catimbau: Trilhas de muitas memórias!",
     category: "Aventura",
     date: "28 a 29.09.2024",
     author: "Paradise Turismo",
