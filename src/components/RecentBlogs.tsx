@@ -9,7 +9,7 @@ const blogs = [
   {
     id: 1,
     title: "São João da Paradise Turismo: Uma festa imperdível!",
-    date: "20 a 24.06.2026",
+    date: "20 a 24.06.2025",
     author: "Paradise Turismo",
     image: blogSaoJoaoCover,
   },

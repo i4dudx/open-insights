@@ -16,7 +16,7 @@ const BLOG_POSTS = [
     title: "São João da Paradise Turismo: Uma festa imperdível!",
     excerpt: "Explore o roteiro completo de 05 dias por Ingá, Alagoa Grande, Areia, Bananeiras e o Parque do Povo.",
     author: "Paradise Turismo",
-    date: "20 a 24.06.2026",
+    date: "20 a 24.06.2025",
     category: "Evento",
     image: blogSaoJoaoCover,
   },
