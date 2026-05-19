@@ -437,7 +437,7 @@ const DEFAULT_POST = {
 };
 
 const RECENT_POSTS = [
-  { id: 1, title: "São João da Paradise Turismo", date: "2026/2027", image: blogSaoJoao3 },
+  { id: 1, title: "São João da Paradise Turismo: Uma festa imperdível!", date: "2026/2027", image: blogSaoJoao3 },
   { id: 4, title: "Carnaval no Velho Chico", date: "Fev 2026", image: blogVelhoChico1 },
   { id: 9, title: "Natal Luz Gramado", date: "Nov 2025", image: gramado1 },
 ];
