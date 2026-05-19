@@ -112,7 +112,7 @@ const BLOG_POSTS_DATA: Record<string, any> = {
   },
   "3": {
     id: 3,
-    title: "Excursão Aérea a Lisboa e Norte de Portugal: Uma Aventura Inesquecível!",
+    title: "Excursão Aérea a Lisboa e Norte de Portugal: Um roteiro encantador!",
     category: "Internacional",
     date: "13 a 20.04.2019",
     author: "Paradise Turismo",
