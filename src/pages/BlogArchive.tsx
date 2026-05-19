@@ -31,7 +31,7 @@ const BLOG_POSTS = [
   },
   {
     id: 3,
-    title: "Excursão Aérea a Lisboa e Norte de Portugal: Uma Aventura Inesquecível!",
+    title: "Excursão Aérea a Lisboa e Norte de Portugal: Um roteiro encantador!",
     excerpt: "Uma jornada inesquecível pelas terras lusitanas, explorando o melhor de Lisboa e do Norte de Portugal.",
     author: "Paradise Turismo",
     date: "13 a 20.04.2019",
