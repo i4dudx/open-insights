@@ -178,7 +178,7 @@ const About = () => {
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-8">
-                <p className="text-white font-medium text-lg">Gestão técnica orientada por especialistas da UNICAP e profissionais experientes.</p>
+                <p className="text-white font-medium text-lg">Gestão técnica orientada por especialistas e profissionais experientes.</p>
               </div>
             </div>
 
