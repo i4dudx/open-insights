@@ -233,12 +233,14 @@ const About = () => {
               className="lg:col-span-2 space-y-8"
             >
               <h3 className="text-4xl font-serif font-bold text-foreground">Visão de Futuro e Posicionamento!</h3>
-              <p className="text-slate-600 text-lg leading-relaxed">
-                Nosso objetivo é expandir nossa atuação através de soluções digitais inovadoras, consolidando nossa marca como uma referência em experiências culturais e sustentáveis no Nordeste, em todo o Brasil e além das nossas fronteiras.
-              </p>
-              <p className="text-slate-600 text-lg leading-relaxed">
-                Como uma empresa madura, somos guiados por métricas de desempenho e pela busca incessante de novas oportunidades de mercado, sempre comprometidos com o desenvolvimento do nosso setor.
-              </p>
+              <div className="space-y-4">
+                <p className="text-slate-600 text-lg leading-relaxed">
+                  Nosso objetivo é expandir nossa atuação através de soluções digitais inovadoras, consolidando nossa marca como uma referência em experiências culturais e sustentáveis no Nordeste, em todo o Brasil e além das nossas fronteiras.
+                </p>
+                <p className="text-slate-600 text-lg leading-relaxed">
+                  Como uma empresa madura, somos guiados por métricas de desempenho e pela busca incessante de novas oportunidades de mercado, sempre comprometidos com o desenvolvimento do nosso setor.
+                </p>
+              </div>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <div className="space-y-3">
                   <h4 className="text-xl font-bold text-primary flex items-center gap-2">
