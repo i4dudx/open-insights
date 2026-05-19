@@ -22,7 +22,7 @@ import gramado4 from "@/assets/gramado-4.png";
 const BLOG_POSTS_DATA: Record<string, any> = {
   "1": {
     id: 1,
-    title: "São João na Paraíba 2026 – Ano VIII: Uma Festa Junina Inesquecível!",
+    title: "São João da Paradise Turismo: Uma festa imperdível!",
     category: "Evento",
     date: "20 a 24 de Junho de 2026",
     author: "Paradise Turismo",
