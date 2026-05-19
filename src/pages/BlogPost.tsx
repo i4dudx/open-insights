@@ -245,7 +245,7 @@ const BLOG_POSTS_DATA: Record<string, any> = {
   },
   "6": {
     id: 6,
-    title: "Excursão Aérea ao Chile: Uma Viagem que Encantou!",
+    title: "Excursão Aérea ao Chile: Uma experiência maravilhosa!",
     category: "Internacional",
     date: "Janeiro de 2017",
     author: "Paradise Turismo",

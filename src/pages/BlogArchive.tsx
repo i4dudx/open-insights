@@ -58,7 +58,7 @@ const BLOG_POSTS = [
   },
   {
     id: 6,
-    title: "Excursão Aérea ao Chile: Uma Viagem que Encantou!",
+    title: "Excursão Aérea ao Chile: Uma experiência maravilhosa!",
     excerpt: "Relembre os momentos mágicos vividos em Santiago do Chile nesta excursão memorável de janeiro de 2017.",
     author: "Paradise Turismo",
     date: "Janeiro de 2017",
