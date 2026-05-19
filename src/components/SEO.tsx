@@ -18,7 +18,7 @@ export const SEO = ({
   twitterHandle = "@ParadiseTurismo",
 }: SEOProps) => {
   const siteName = "Paradise Turismo";
-  const fullTitle = title ? `${title} | ${siteName}` : `${siteName} | Experiências de Viagem Memoráveis`;
+  const fullTitle = title ? `${title} | ${siteName}` : `${siteName} | Viagens Memoráveis`;
   const defaultDescription = "A Paradise Turismo conecta você às melhores experiências de viagem no Nordeste e no mundo. Roteiros exclusivos e seguros.";
 
   return (
