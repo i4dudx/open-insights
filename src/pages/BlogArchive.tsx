@@ -13,7 +13,7 @@ import gramadoCover from "@/assets/gramado-1.png";
 const BLOG_POSTS = [
   {
     id: 1,
-    title: "São João na Paraíba 2026 – Ano VIII: Uma Festa Junina Inesquecível!",
+    title: "São João da Paradise Turismo: Uma festa imperdível!",
     excerpt: "Explore o roteiro completo de 05 dias por Ingá, Alagoa Grande, Areia, Bananeiras e o Parque do Povo.",
     author: "Paradise Turismo",
     date: "20 a 24.06.2026",
