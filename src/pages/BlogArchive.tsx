@@ -49,7 +49,7 @@ const BLOG_POSTS = [
   },
   {
     id: 5,
-    title: "Excursão Rodoviária ao Vale do Catimbau: Uma Aventura Inesquecível",
+    title: "Excursão Rodoviária ao Vale do Catimbau: Trilhas de muitas memórias!",
     excerpt: "Explore as formações rochosas e a beleza natural única do Vale do Catimbau com a Paradise Turismo.",
     author: "Paradise Turismo",
     date: "28 a 29.09.2024",
