@@ -29,6 +29,10 @@ import catimbau4 from "@/assets/catimbau-4.png";
 import aracaju1 from "@/assets/aracaju-1.png";
 import aracaju2 from "@/assets/aracaju-2.png";
 import aracaju3 from "@/assets/aracaju-3.png";
+import chile1 from "@/assets/chile-1.png";
+import chile2 from "@/assets/chile-2.png";
+import chile3 from "@/assets/chile-3.png";
+import chile4 from "@/assets/chile-4.png";
 
 const BLOG_POSTS_DATA: Record<string, any> = {
   "1": {
@@ -205,12 +209,8 @@ const BLOG_POSTS_DATA: Record<string, any> = {
     category: "Internacional",
     date: "Janeiro de 2017",
     author: "Paradise Turismo",
-    featuredImage: "https://images.unsplash.com/photo-1512100356956-c12872638f59?q=80&w=2000&auto=format&fit=crop",
-    gallery: [
-      "https://images.unsplash.com/photo-1506477331477-33d6d8b3dc85?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1582967788606-a171c1080cb0?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?q=80&w=1000&auto=format&fit=crop"
-    ],
+    featuredImage: chile1,
+    gallery: [chile1, chile2, chile3, chile4],
     content: [
       {
         type: "p",
