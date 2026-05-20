@@ -21,15 +21,6 @@ const BLOG_POSTS = [
     image: blogSaoJoaoCover,
   },
   {
-    id: 2,
-    title: "Excursão Aérea pela Europa: Uma Aventura Inesquecível!",
-    excerpt: "Lisboa, Madri, Paris, Bruxelas e Amsterdam em um roteiro épico realizado em setembro de 2018.",
-    author: "Paradise Turismo",
-    date: "10 a 23.09.2018",
-    category: "Internacional",
-    image: "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&w=1000&auto=format&fit=crop",
-  },
-  {
     id: 3,
     title: "Excursão Aérea a Lisboa e Norte de Portugal: Um roteiro encantador!",
     excerpt: "Uma jornada inesquecível pelas terras lusitanas, explorando o melhor de Lisboa e do Norte de Portugal.",
