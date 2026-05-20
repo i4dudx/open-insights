@@ -12,6 +12,7 @@ import gramadoCover from "@/assets/gramado-1.png";
 import portugalCover from "@/assets/portugal-1.png";
 import catimbauCover from "@/assets/catimbau-1.png";
 import aracajuCover from "@/assets/aracaju-1.png";
+import chileCover from "@/assets/chile-1.png";
 
 const BLOG_POSTS = [
   {
@@ -57,7 +58,7 @@ const BLOG_POSTS = [
     author: "Paradise Turismo",
     date: "Janeiro de 2017",
     category: "Internacional",
-    image: "https://images.unsplash.com/photo-1512100356956-c12872638f59?q=80&w=1000&auto=format&fit=crop",
+    image: chileCover,
   },
   {
     id: 7,
