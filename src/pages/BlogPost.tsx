@@ -26,6 +26,9 @@ import catimbau1 from "@/assets/catimbau-1.png";
 import catimbau2 from "@/assets/catimbau-2.png";
 import catimbau3 from "@/assets/catimbau-3.png";
 import catimbau4 from "@/assets/catimbau-4.png";
+import aracaju1 from "@/assets/aracaju-1.png";
+import aracaju2 from "@/assets/aracaju-2.png";
+import aracaju3 from "@/assets/aracaju-3.png";
 
 const BLOG_POSTS_DATA: Record<string, any> = {
   "1": {
@@ -249,12 +252,8 @@ const BLOG_POSTS_DATA: Record<string, any> = {
     category: "Nacional",
     date: "18 a 21.04.2025",
     author: "Paradise Turismo",
-    featuredImage: "https://images.unsplash.com/photo-1582967788606-a171c1080cb0?q=80&w=2000&auto=format&fit=crop",
-    gallery: [
-      "https://images.unsplash.com/photo-1506477331477-33d6d8b3dc85?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1582967788606-a171c1080cb0?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?q=80&w=1000&auto=format&fit=crop"
-    ],
+    featuredImage: aracaju1,
+    gallery: [aracaju1, aracaju2, aracaju3],
     content: [
       {
         type: "p",
