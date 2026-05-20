@@ -9,6 +9,7 @@ import { Footer } from "@/components/Footer";
 import blogSaoJoaoCover from "@/assets/blog-sao-joao-3.png";
 import blogVelhoChicoCover from "@/assets/blog-velho-chico-1.png";
 import gramadoCover from "@/assets/gramado-1.png";
+import portugalCover from "@/assets/portugal-1.png";
 
 const BLOG_POSTS = [
   {
@@ -27,7 +28,7 @@ const BLOG_POSTS = [
     author: "Paradise Turismo",
     date: "13 a 20.04.2019",
     category: "Internacional",
-    image: "https://images.unsplash.com/photo-1555881400-74d7acaacd8b?q=80&w=1000&auto=format&fit=crop",
+    image: portugalCover,
   },
   {
     id: 4,

@@ -18,6 +18,10 @@ import gramado1 from "@/assets/gramado-1.png";
 import gramado2 from "@/assets/gramado-2.png";
 import gramado3 from "@/assets/gramado-3.png";
 import gramado4 from "@/assets/gramado-4.png";
+import portugal1 from "@/assets/portugal-1.png";
+import portugal2 from "@/assets/portugal-2.png";
+import portugal3 from "@/assets/portugal-3.png";
+import portugal4 from "@/assets/portugal-4.png";
 
 const BLOG_POSTS_DATA: Record<string, any> = {
   "1": {
@@ -69,12 +73,8 @@ const BLOG_POSTS_DATA: Record<string, any> = {
     category: "Internacional",
     date: "13 a 20.04.2019",
     author: "Paradise Turismo",
-    featuredImage: "https://images.unsplash.com/photo-1555881400-74d7acaacd8b?q=80&w=2000&auto=format&fit=crop",
-    gallery: [
-      "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1543349689-9a4d426bee8e?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1534351590666-13e3e96b5017?q=80&w=1000&auto=format&fit=crop"
-    ],
+    featuredImage: portugal1,
+    gallery: [portugal2, portugal3, portugal4],
     content: [
       {
         type: "p",
