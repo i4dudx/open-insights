@@ -63,53 +63,6 @@ const BLOG_POSTS_DATA: Record<string, any> = {
       }
     ]
   },
-  "2": {
-    id: 2,
-    title: "Excursão Aérea pela Europa: Uma Aventura Inesquecível!",
-    category: "Internacional",
-    date: "10 a 23.09.2018",
-    author: "Paradise Turismo",
-    featuredImage: "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&w=2000&auto=format&fit=crop",
-    gallery: [
-      "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1543349689-9a4d426bee8e?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1534351590666-13e3e96b5017?q=80&w=1000&auto=format&fit=crop"
-    ],
-    content: [
-      {
-        type: "p",
-        text: "No dia 10 de setembro de 2018, um grupo animado da Paradise Turismo deu início a uma jornada mágica pela Europa, com destino a Lisboa, Madri, Paris, Bruxelas e Amsterdam. A empolgação era palpável no aeroporto, onde os sorrisos e a expectativa se misturavam ao som de malas rodando. A aventura prometia ser intensa e cheia de descobertas!"
-      },
-      {
-        type: "p",
-        text: "Durante a viagem, cada cidade trouxe uma nova história para contar. Em Lisboa, as colinas e os miradouros encantaram o grupo, que se deliciou com os famosos pastéis de nata. Em Madri, a energia vibrante da cidade foi contagiante, com visitas ao Museu do Prado e ao Parque do Retiro. Paris, a “Cidade Luz”, fez todos se apaixonarem novamente, especialmente durante um passeio romântico pelo Sena e uma visita à Torre Eiffel. Bruxelas surpreendeu com sua arquitetura deslumbrante e o sabor inconfundível do chocolate belga, enquanto Amsterdam cativou com seus canais pitorescos e bicicletas por toda parte."
-      },
-      {
-        type: "p",
-        text: "As emoções foram intensas e variadas. O grupo se uniu em risadas e encantamento, compartilhando momentos de êxtase diante das belezas europeias. Cada parada era uma nova oportunidade de criar memórias, e os laços de amizade se fortaleceram ao longo do caminho. A sensação de estar em lugares tão icônicos e diferentes gerou uma mistura de alegria e gratidão."
-      },
-      {
-        type: "quote",
-        text: "A Torre Eiffel, inicialmente criticada, se tornou um dos símbolos mais amados do mundo."
-      },
-      {
-        type: "h2",
-        text: "Curiosidades e Momentos Especiais"
-      },
-      {
-        type: "p",
-        text: "Curiosidades não faltam! Descobrimos que a Torre Eiffel, inicialmente criticada, se tornou um dos símbolos mais amados do mundo. Em Bruxelas, a famosa estátua do Manneken Pis surpreendeu a todos, enquanto em Amsterdam, a história das casas de comerciantes e os museus de arte contemporânea deixaram todos intrigados."
-      },
-      {
-        type: "p",
-        text: "Os momentos especiais foram muitos: desde as fotos em grupo em frente a monumentos icônicos até as noites animadas onde todos compartilharam histórias e risadas. Um dos pontos altos foi o cruzeiro pelo Sena em Paris, onde o grupo se maravilhou com as luzes da cidade refletidas nas águas, criando uma atmosfera mágica."
-      },
-      {
-        type: "p",
-        text: "Ao final da viagem, o grupo retornou com a certeza de que essa experiência foi muito mais do que uma simples excursão; foi uma verdadeira jornada de autodescoberta e conexão. As memórias criadas, as amizades formadas e as emoções vividas ficarão eternamente guardadas em seus corações. Sem dúvida, uma viagem que será lembrada e recontada por muitos anos!"
-      }
-    ]
-  },
   "3": {
     id: 3,
     title: "Excursão Aérea a Lisboa e Norte de Portugal: Um roteiro encantador!",
