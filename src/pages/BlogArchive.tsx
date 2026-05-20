@@ -11,6 +11,7 @@ import blogVelhoChicoCover from "@/assets/blog-velho-chico-1.png";
 import gramadoCover from "@/assets/gramado-1.png";
 import portugalCover from "@/assets/portugal-1.png";
 import catimbauCover from "@/assets/catimbau-1.png";
+import aracajuCover from "@/assets/aracaju-1.png";
 
 const BLOG_POSTS = [
   {
@@ -65,7 +66,7 @@ const BLOG_POSTS = [
     author: "Paradise Turismo",
     date: "18 a 21.04.2025",
     category: "Nacional",
-    image: "https://images.unsplash.com/photo-1582967788606-a171c1080cb0?q=80&w=1000&auto=format&fit=crop",
+    image: aracajuCover,
   },
   {
     id: 8,
