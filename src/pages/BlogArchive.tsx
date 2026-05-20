@@ -10,6 +10,7 @@ import blogSaoJoaoCover from "@/assets/blog-sao-joao-3.png";
 import blogVelhoChicoCover from "@/assets/blog-velho-chico-1.png";
 import gramadoCover from "@/assets/gramado-1.png";
 import portugalCover from "@/assets/portugal-1.png";
+import catimbauCover from "@/assets/catimbau-1.png";
 
 const BLOG_POSTS = [
   {
@@ -46,7 +47,7 @@ const BLOG_POSTS = [
     author: "Paradise Turismo",
     date: "28 a 29.09.2024",
     category: "Aventura",
-    image: "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?q=80&w=1000&auto=format&fit=crop",
+    image: catimbauCover,
   },
   {
     id: 6,
