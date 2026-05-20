@@ -33,6 +33,10 @@ import chile1 from "@/assets/chile-1.png";
 import chile2 from "@/assets/chile-2.png";
 import chile3 from "@/assets/chile-3.png";
 import chile4 from "@/assets/chile-4.png";
+import italia1 from "@/assets/italia-1.png";
+import italia2 from "@/assets/italia-2.png";
+import italia3 from "@/assets/italia-3.png";
+import italia4 from "@/assets/italia-4.png";
 
 const BLOG_POSTS_DATA: Record<string, any> = {
   "1": {
@@ -295,12 +299,8 @@ const BLOG_POSTS_DATA: Record<string, any> = {
     category: "Internacional",
     date: "12 a 21 de Abril de 2024",
     author: "Paradise Turismo",
-    featuredImage: "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?q=80&w=2000&auto=format&fit=crop",
-    gallery: [
-      "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1543349689-9a4d426bee8e?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1534351590666-13e3e96b5017?q=80&w=1000&auto=format&fit=crop"
-    ],
+    featuredImage: italia2,
+    gallery: [italia1, italia3, italia4],
     content: [
       {
         type: "p",
