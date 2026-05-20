@@ -13,6 +13,7 @@ import portugalCover from "@/assets/portugal-1.png";
 import catimbauCover from "@/assets/catimbau-1.png";
 import aracajuCover from "@/assets/aracaju-1.png";
 import chileCover from "@/assets/chile-1.png";
+import italiaCover from "@/assets/italia-2.png";
 
 const BLOG_POSTS = [
   {
@@ -76,7 +77,7 @@ const BLOG_POSTS = [
     author: "Paradise Turismo",
     date: "12 a 21.04.2024",
     category: "Internacional",
-    image: "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?q=80&w=1000&auto=format&fit=crop",
+    image: italiaCover,
   },
   {
     id: 9,
