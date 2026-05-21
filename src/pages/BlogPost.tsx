@@ -571,7 +571,7 @@ const BlogPost = () => {
               <h3 className="text-2xl font-bold">Siga nossas Redes</h3>
               <p className="text-white/80 text-sm">Acompanhe nossos roteiros em tempo real e fique por dentro de todas as novidades.</p>
               <div className="flex justify-center gap-4">
-                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="w-12 h-12 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors">
+                <a href="https://www.instagram.com/paradiseturismoofc" target="_blank" rel="noopener noreferrer" className="w-12 h-12 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors">
                   <Instagram size={24} />
                 </a>
                 <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="w-12 h-12 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors">
