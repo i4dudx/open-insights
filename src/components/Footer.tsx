@@ -71,7 +71,7 @@ export const Footer = () => {
             <h4 className="font-bold text-xs uppercase tracking-widest text-[#00C896]">Siga-nos</h4>
             <div className="flex gap-3">
               {[
-                { Icon: Instagram, href: "https://www.instagram.com/paradise_turismo/" },
+                { Icon: Instagram, href: "https://www.instagram.com/paradiseturismoofc/" },
                 { Icon: Facebook, href: "#" },
                 { Icon: Mail, href: "mailto:paradiseturismo1@gmail.com" }
               ].map(({ Icon, href }, i) => (
