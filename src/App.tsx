@@ -13,6 +13,9 @@ import DestinationsLandingPage from "./pages/DestinationsLandingPage.tsx";
 import Itineraries from "./pages/Itineraries.tsx";
 import Testimonials from "./pages/Testimonials.tsx";
 import Contact from "./pages/Contact.tsx";
+import Privacy from "./pages/Privacy.tsx";
+import Terms from "./pages/Terms.tsx";
+import Support from "./pages/Support.tsx";
 import ScrollToTop from "./components/ScrollToTop.tsx";
 
 const queryClient = new QueryClient();
