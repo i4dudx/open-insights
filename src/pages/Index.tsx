@@ -55,7 +55,7 @@ const Index = () => {
       "closes": "18:00"
     },
     "sameAs": [
-      "https://www.instagram.com/paradise.turismo"
+      "https://www.instagram.com/paradiseturismoofc"
     ]
   };
 
