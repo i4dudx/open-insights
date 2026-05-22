@@ -69,7 +69,7 @@ export const PopularPackages = () => {
         {/* Grid */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
           {packages.map((pkg, index) => {
-            const isAvailable = pkg.title === "São João na Paraíba Ano VIII" || pkg.title === "Foz do Iguaçu (Aérea)";
+            const isAvailable = pkg.slug === "sao-joao-paraiba" || pkg.slug === "foz-do-iguacu";
             
             return (
               <motion.div
