@@ -110,7 +110,7 @@ const faqData = [
   },
   {
     question: "Quais são as formas de pagamento?",
-    answer: "Aceitamos PIX, boleto bancário e cartões de crédito em até 10x sem juros (dependendo do pacote)."
+    answer: "Aceitamos PIX, boleto bancário e cartões de crédito em até 12x (consulte condições de parcelamento)."
   },
   {
     question: "O seguro viagem está incluso?",
@@ -421,7 +421,7 @@ const DestinationDetail = () => {
                   )}
                   {slug?.includes('foz') && (
                     <span className="text-[10px] md:text-xs font-bold mt-2 block opacity-90 uppercase tracking-wider">
-                      Sinal de R$499,00 + 10x R$250,00 nos cartões de crédito
+                      Sinal de R$499,00 + em até 12x nos cartões de crédito
                     </span>
                   )}
                 </div>
