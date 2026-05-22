@@ -421,7 +421,7 @@ const DestinationDetail = () => {
                   )}
                   {slug?.includes('foz') && (
                     <span className="text-[10px] md:text-xs font-bold mt-2 block opacity-90 uppercase tracking-wider">
-                      Sinal de R$499,00 + 10x R$250,00 nos cartões de crédito
+                      Sinal de R$499,00 + em até 12x nos cartões de crédito
                     </span>
                   )}
                 </div>
