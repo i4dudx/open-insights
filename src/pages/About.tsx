@@ -67,7 +67,7 @@ const About = () => {
           <div className="hidden lg:flex items-center gap-8 text-white/90">
             <Link to="/" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Início</Link>
             <Link to="/about" className="text-primary text-sm font-bold tracking-wider uppercase transition-colors">Sobre Nós</Link>
-            <a href="/#packages" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</a>
+            <Link to="/destinos" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Destinos</Link>
             <Link to="/blog" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Blog</Link>
             <Link to="/contato" className="hover:text-white text-sm font-semibold tracking-wider uppercase transition-colors">Contato</Link>
           </div>
@@ -97,7 +97,7 @@ const About = () => {
           >
             <div className="flex flex-col gap-6 text-center">
               {["Início", "Sobre Nós", "Destinos", "Blog", "Contato"].map((item) => {
-                const to = item === "Início" ? "/" : item === "Sobre Nós" ? "/about" : item === "Blog" ? "/blog" : item === "Contato" ? "/contato" : "/#packages";
+                const to = item === "Início" ? "/" : item === "Sobre Nós" ? "/about" : item === "Blog" ? "/blog" : item === "Contato" ? "/contato" : "/destinos";
                 return <Link key={item} to={to} className="text-white text-lg font-semibold uppercase tracking-wider">{item}</Link>
               })}
               <Button 
