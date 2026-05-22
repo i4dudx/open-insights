@@ -35,7 +35,7 @@ const Contact = () => {
         <div className="hidden lg:flex items-center gap-8">
           <Link to="/" className="text-gray-600 hover:text-primary font-medium transition-colors">Início</Link>
           <Link to="/about" className="text-gray-600 hover:text-primary font-medium transition-colors">Sobre</Link>
-          <Link to="/roteiros" className="text-gray-600 hover:text-primary font-medium transition-colors">Calendário</Link>
+          <Link to="/destinos" className="text-gray-600 hover:text-primary font-medium transition-colors">Destinos</Link>
           <Link to="/blog" className="text-gray-600 hover:text-primary font-medium transition-colors">Blog</Link>
         </div>
         <Button asChild className="rounded-full px-6">

@@ -126,7 +126,7 @@ const BlogArchive = () => {
           <Link to="/blog" className="text-primary text-sm font-bold tracking-wider uppercase flex items-center gap-1">
             Blog <ChevronDown size={14} />
           </Link>
-          <Link to="/" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Contato</Link>
+          <Link to="/contato" className="text-foreground/80 hover:text-primary text-sm font-semibold tracking-wider uppercase transition-colors">Contato</Link>
         </div>
 
         <div className="hidden lg:flex items-center gap-3">
