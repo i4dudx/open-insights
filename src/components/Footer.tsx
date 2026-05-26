@@ -20,7 +20,7 @@ export const Footer = () => {
             <div className="flex flex-wrap gap-x-8 gap-y-3">
               <div className="flex items-center gap-2 text-white/70 hover:text-[#00C896] transition-colors cursor-pointer group text-sm">
                 <Mail size={16} />
-                <span>paradiseturismo1@gmail.com</span>
+                <span>contato@viagensparadise.com.br</span>
               </div>
               <div className="flex items-center gap-2 text-white/70 hover:text-[#00C896] transition-colors cursor-pointer group text-sm">
                 <Phone size={16} />
@@ -73,7 +73,7 @@ export const Footer = () => {
               {[
                 { Icon: Instagram, href: "https://www.instagram.com/paradiseturismoofc/" },
                 { Icon: Facebook, href: "#" },
-                { Icon: Mail, href: "mailto:paradiseturismo1@gmail.com" }
+                { Icon: Mail, href: "mailto:contato@viagensparadise.com.br" }
               ].map(({ Icon, href }, i) => (
                 <a 
                   key={i} 
