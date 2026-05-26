@@ -97,7 +97,7 @@ const Terms = () => {
           <section>
             <h2 className="text-2xl font-bold text-[#003366] mb-3">8. Contato</h2>
             <p>
-              Dúvidas sobre estes termos podem ser enviadas para paradiseturismo1@gmail.com ou pelo telefone
+              Dúvidas sobre estes termos podem ser enviadas para contato@viagensparadise.com.br ou pelo telefone
               (81) 98229-6400.
             </p>
           </section>

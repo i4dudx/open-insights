@@ -91,7 +91,7 @@ const Privacy = () => {
               Para exercer seus direitos ou esclarecer dúvidas sobre esta política, entre em contato:
             </p>
             <ul className="list-disc pl-6 space-y-2 mt-3">
-              <li>E-mail: paradiseturismo1@gmail.com</li>
+              <li>E-mail: contato@viagensparadise.com.br</li>
               <li>Telefone: (81) 98229-6400</li>
             </ul>
           </section>

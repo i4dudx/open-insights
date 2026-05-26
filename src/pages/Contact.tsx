@@ -100,7 +100,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <h4 className="font-bold text-gray-900 mb-1">E-mail</h4>
-                  <p className="text-gray-600">paradiseturismo1@gmail.com</p>
+                  <p className="text-gray-600">contato@viagensparadise.com.br</p>
                 </div>
               </div>
 

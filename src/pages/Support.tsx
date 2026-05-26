@@ -10,7 +10,7 @@ const Support = () => {
   const faqs = [
     {
       q: "Como faço uma reserva?",
-      a: "Você pode reservar pelo WhatsApp (81) 98229-6400, pelo e-mail paradiseturismo1@gmail.com ou pelo formulário da página de contato. Nossa equipe responde em até 24h.",
+      a: "Você pode reservar pelo WhatsApp (81) 98229-6400, pelo e-mail contato@viagensparadise.com.br ou pelo formulário da página de contato. Nossa equipe responde em até 24h.",
     },
     {
       q: "Quais formas de pagamento são aceitas?",
@@ -82,14 +82,14 @@ const Support = () => {
           </a>
 
           <a
-            href="mailto:paradiseturismo1@gmail.com"
+            href="mailto:contato@viagensparadise.com.br"
             className="group p-6 rounded-2xl border border-border bg-card hover:border-[#00C896] hover:shadow-lg transition-all text-center"
           >
             <div className="w-12 h-12 mx-auto mb-4 rounded-full bg-[#00C896]/10 flex items-center justify-center group-hover:bg-[#00C896]/20 transition-colors">
               <Mail className="text-[#00C896]" size={22} />
             </div>
             <h3 className="font-bold text-[#003366] mb-1">E-mail</h3>
-            <p className="text-sm text-muted-foreground break-all">paradiseturismo1@gmail.com</p>
+            <p className="text-sm text-muted-foreground break-all">contato@viagensparadise.com.br</p>
           </a>
 
           <a
