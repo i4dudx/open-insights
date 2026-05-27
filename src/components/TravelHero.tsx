@@ -174,7 +174,7 @@ export const TravelHero = () => {
           {/* Item 1 */}
           <div className="flex items-center gap-6">
             <div className="text-white text-5xl lg:text-6xl font-serif font-bold leading-none shrink-0">
-              90%
+              <AnimatedCounter to={90} suffix="%" />
             </div>
             <div className="border-l border-white/30 pl-6">
               <h3 className="text-white text-lg lg:text-xl font-bold mb-2">
@@ -190,7 +190,7 @@ export const TravelHero = () => {
           {/* Divider for desktop */}
           <div className="flex items-center gap-6 md:border-l md:border-white/20 md:pl-10">
             <div className="text-white text-5xl lg:text-6xl font-serif font-bold leading-none shrink-0">
-              95%
+              <AnimatedCounter to={95} suffix="%" />
             </div>
             <div className="border-l border-white/30 pl-6">
               <h3 className="text-white text-lg lg:text-xl font-bold mb-2">
