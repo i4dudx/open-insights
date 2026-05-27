@@ -1,25 +1,46 @@
 import { Play, Star } from "lucide-react";
-import { motion } from "framer-motion";
+import { motion, useScroll, useTransform } from "framer-motion";
+import { useRef } from "react";
 import { Button } from "./ui/button";
+import { AnimatedCounter } from "./AnimatedCounter";
 import heroNoronha from "@/assets/hero-noronha.jpg";
 import fozDoIguacu from "@/assets/foz-do-iguacu.png";
 import heroCenterBeach from "@/assets/hero-center-beach.jpg";
 import serraDaCapivara from "@/assets/serra-da-capivara.png";
 
 export const TravelHero = () => {
+  const sectionRef = useRef<HTMLElement>(null);
+  const { scrollYProgress } = useScroll({
+    target: sectionRef,
+    offset: ["start start", "end start"],
+  });
+  const bgY = useTransform(scrollYProgress, [0, 1], ["0%", "30%"]);
+  const bgScale = useTransform(scrollYProgress, [0, 1], [1.05, 1.15]);
+  const contentY = useTransform(scrollYProgress, [0, 1], ["0%", "-8%"]);
+
   return (
-    <section className="relative bg-background pt-32 pb-32 lg:pt-48 lg:pb-48 overflow-hidden">
-      {/* Background Image (Fernando de Noronha) + Overlays */}
+    <section ref={sectionRef} className="relative bg-background pt-32 pb-32 lg:pt-48 lg:pb-48 overflow-hidden">
+      {/* Background Image (Fernando de Noronha) + Overlays - Parallax */}
       <div className="absolute inset-0 z-0">
-        <img
+        <motion.img
+          style={{ y: bgY, scale: bgScale }}
           src={heroNoronha}
           alt="Fernando de Noronha - Morro Dois Irmãos"
-          className="w-full h-full object-cover"
+          className="w-full h-full object-cover will-change-transform"
         />
         {/* Deep blue gradient overlay */}
         <div className="absolute inset-0 bg-gradient-to-b from-primary/85 via-primary/55 to-primary" />
         <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/40 to-transparent" />
+
+        {/* Soft sun glow */}
+        <div className="absolute top-10 right-16 w-40 h-40 rounded-full bg-yellow-200/40 blur-3xl animate-sun pointer-events-none" />
+        {/* Drifting clouds */}
+        <div className="absolute top-20 left-0 right-0 h-24 opacity-30 pointer-events-none animate-drift">
+          <div className="absolute left-[10%] top-2 w-40 h-10 rounded-full bg-white/60 blur-2xl" />
+          <div className="absolute left-[55%] top-6 w-56 h-12 rounded-full bg-white/50 blur-2xl" />
+        </div>
       </div>
+
 
       {/* Top: Headline + CTAs + Social proof */}
       <div className="relative z-10 max-w-7xl mx-auto px-6">
