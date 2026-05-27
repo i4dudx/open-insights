@@ -1,25 +1,46 @@
 import { Play, Star } from "lucide-react";
-import { motion } from "framer-motion";
+import { motion, useScroll, useTransform } from "framer-motion";
+import { useRef } from "react";
 import { Button } from "./ui/button";
+import { AnimatedCounter } from "./AnimatedCounter";
 import heroNoronha from "@/assets/hero-noronha.jpg";
 import fozDoIguacu from "@/assets/foz-do-iguacu.png";
 import heroCenterBeach from "@/assets/hero-center-beach.jpg";
 import serraDaCapivara from "@/assets/serra-da-capivara.png";
 
 export const TravelHero = () => {
+  const sectionRef = useRef<HTMLElement>(null);
+  const { scrollYProgress } = useScroll({
+    target: sectionRef,
+    offset: ["start start", "end start"],
+  });
+  const bgY = useTransform(scrollYProgress, [0, 1], ["0%", "30%"]);
+  const bgScale = useTransform(scrollYProgress, [0, 1], [1.05, 1.15]);
+  const contentY = useTransform(scrollYProgress, [0, 1], ["0%", "-8%"]);
+
   return (
-    <section className="relative bg-background pt-32 pb-32 lg:pt-48 lg:pb-48 overflow-hidden">
-      {/* Background Image (Fernando de Noronha) + Overlays */}
+    <section ref={sectionRef} className="relative bg-background pt-32 pb-32 lg:pt-48 lg:pb-48 overflow-hidden">
+      {/* Background Image (Fernando de Noronha) + Overlays - Parallax */}
       <div className="absolute inset-0 z-0">
-        <img
+        <motion.img
+          style={{ y: bgY, scale: bgScale }}
           src={heroNoronha}
           alt="Fernando de Noronha - Morro Dois Irmãos"
-          className="w-full h-full object-cover"
+          className="w-full h-full object-cover will-change-transform"
         />
         {/* Deep blue gradient overlay */}
         <div className="absolute inset-0 bg-gradient-to-b from-primary/85 via-primary/55 to-primary" />
         <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/40 to-transparent" />
+
+        {/* Soft sun glow */}
+        <div className="absolute top-10 right-16 w-40 h-40 rounded-full bg-yellow-200/40 blur-3xl animate-sun pointer-events-none" />
+        {/* Drifting clouds */}
+        <div className="absolute top-20 left-0 right-0 h-24 opacity-30 pointer-events-none animate-drift">
+          <div className="absolute left-[10%] top-2 w-40 h-10 rounded-full bg-white/60 blur-2xl" />
+          <div className="absolute left-[55%] top-6 w-56 h-12 rounded-full bg-white/50 blur-2xl" />
+        </div>
       </div>
+
 
       {/* Top: Headline + CTAs + Social proof */}
       <div className="relative z-10 max-w-7xl mx-auto px-6">
@@ -49,14 +70,14 @@ export const TravelHero = () => {
           <div className="flex flex-wrap items-center gap-6">
             <Button 
               onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20as%20viagens.", "_blank")}
-              className="bg-secondary hover:bg-secondary/90 text-white rounded-full px-8 py-6 text-sm font-bold tracking-[0.15em] uppercase shadow-2xl shadow-secondary/40 transition-all hover:translate-y-[-2px]"
+              className="btn-shine bg-secondary hover:bg-secondary/90 text-white rounded-full px-8 py-6 text-sm font-bold tracking-[0.15em] uppercase shadow-2xl shadow-secondary/40 transition-all hover:-translate-y-0.5 hover:scale-[1.03]"
             >
               Saiba Mais
             </Button>
             <Button
               variant="outline"
               onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20reservar%20uma%20viagem.", "_blank")}
-              className="border-white/30 text-white bg-white/5 hover:bg-white/10 rounded-full px-8 py-6 text-sm font-bold tracking-[0.15em] uppercase backdrop-blur-md transition-all hover:translate-y-[-2px]"
+              className="btn-shine border-white/30 text-white bg-white/5 hover:bg-white/10 rounded-full px-8 py-6 text-sm font-bold tracking-[0.15em] uppercase backdrop-blur-md transition-all hover:-translate-y-0.5 hover:scale-[1.03]"
             >
               Reserve Sua Viagem
             </Button>
@@ -153,7 +174,7 @@ export const TravelHero = () => {
           {/* Item 1 */}
           <div className="flex items-center gap-6">
             <div className="text-white text-5xl lg:text-6xl font-serif font-bold leading-none shrink-0">
-              90%
+              <AnimatedCounter to={90} suffix="%" />
             </div>
             <div className="border-l border-white/30 pl-6">
               <h3 className="text-white text-lg lg:text-xl font-bold mb-2">
@@ -169,7 +190,7 @@ export const TravelHero = () => {
           {/* Divider for desktop */}
           <div className="flex items-center gap-6 md:border-l md:border-white/20 md:pl-10">
             <div className="text-white text-5xl lg:text-6xl font-serif font-bold leading-none shrink-0">
-              95%
+              <AnimatedCounter to={95} suffix="%" />
             </div>
             <div className="border-l border-white/30 pl-6">
               <h3 className="text-white text-lg lg:text-xl font-bold mb-2">
