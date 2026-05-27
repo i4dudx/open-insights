@@ -186,7 +186,7 @@ export const PopularPackages = () => {
           <div className="flex flex-wrap items-center justify-center gap-6">
             <Button 
               onClick={() => window.open("https://wa.me/5581982296400?text=Olá!%20Gostaria%20de%20tirar%20algumas%20dúvidas.", "_blank")}
-              className="bg-white hover:bg-slate-100 text-primary-dark font-bold px-8 py-6 rounded-md flex items-center gap-3 shadow-xl border border-border"
+              className="btn-shine bg-white hover:bg-slate-100 text-primary-dark font-bold px-8 py-6 rounded-md flex items-center gap-3 shadow-xl border border-border transition-transform hover:-translate-y-0.5"
             >
               <Phone size={20} className="fill-secondary text-secondary" />
               81- 982296400
@@ -195,7 +195,7 @@ export const PopularPackages = () => {
             <span className="text-foreground/30 font-bold">OU</span>
             
             <Link to="/destinos">
-              <Button className="bg-secondary hover:bg-secondary/90 text-white font-bold px-8 py-6 rounded-md shadow-xl uppercase tracking-wider">
+              <Button className="btn-shine bg-secondary hover:bg-secondary/90 text-white font-bold px-8 py-6 rounded-md shadow-xl uppercase tracking-wider transition-transform hover:-translate-y-0.5 hover:scale-[1.03]">
                 MAIS DESTINOS
               </Button>
             </Link>
