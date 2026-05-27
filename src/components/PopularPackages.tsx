@@ -80,7 +80,7 @@ export const PopularPackages = () => {
                 transition={{ delay: index * 0.1 }}
                 whileHover={isAvailable ? { y: -10 } : {}}
                 className={cn(
-                  "group rounded-2xl overflow-hidden shadow-2xl transition-all duration-300",
+                  "group rounded-2xl overflow-hidden shadow-xl bg-white card-premium",
                   !isAvailable && "cursor-default"
                 )}
               >
